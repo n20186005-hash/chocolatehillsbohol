@@ -1,0 +1,158 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE, ATTRACTION, ENTITY } from '../consts';
+import { getDictionary, localizePath, type LocaleCode } from '../i18n';
+import { getTopic, type TopicContent } from '../data/topics';
+
+const props = Astro.props as { topic: TopicContent };
+const topic = props.topic;
+const locale: LocaleCode = 'en';
+const t = getDictionary(locale);
+const currentPath = `/${topic.slug}/`;
+const homePath = localizePath('/', locale);
+
+const relatedTopics = topic.related
+  .map((slug) => getTopic(slug))
+  .filter((x): x is TopicContent => Boolean(x));
+
+const heroImage = ATTRACTION.aboutImage;
+const heroWebp = heroImage.replace(/\.jpe?g$/i, '-1400.webp');
+
+// JSON-LD：WebPage + BreadcrumbList + FAQPage（不含 aggregateRating）
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.breadcrumb.home, item: SITE.url ? new URL(homePath, SITE.url).href : homePath },
+    { '@type': 'ListItem', position: 2, name: topic.h1, item: SITE.url ? new URL(currentPath, SITE.url).href : currentPath },
+  ],
+};
+const webPageLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': SITE.url ? new URL(currentPath, SITE.url).href : currentPath,
+  name: topic.title,
+  description: topic.metaDescription,
+  inLanguage: 'en',
+  isPartOf: { '@type': 'WebSite', name: SITE.titleShort, url: SITE.url },
+  breadcrumb: breadcrumbLd,
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: 'en',
+  mainEntity: topic.faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<BaseLayout
+  locale={locale}
+  currentPath={currentPath}
+  title={topic.title}
+  description={topic.metaDescription}
+  alternates="en-only"
+  ogTitle={topic.title}
+  ogDescription={topic.metaDescription}
+>
+  <article class="bg-white">
+    <!-- Header / H1 -->
+    <header class="relative bg-chocolate-900 text-cream-50">
+      <div class="absolute inset-0 z-0 opacity-30">
+        <picture class="block w-full h-full">
+          <source srcset={heroWebp} type="image/webp" />
+          <img src={heroImage} alt={topic.h1} class="w-full h-full object-cover" width="1200" height="800" loading="eager" fetchpriority="high" decoding="async" />
+        </picture>
+        <div class="absolute inset-0 bg-gradient-to-b from-chocolate-950/70 to-chocolate-900"></div>
+      </div>
+      <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-16 md:py-20">
+        <nav aria-label="Breadcrumb" class="mb-6 text-sm text-cream-300">
+          <a href={homePath} class="hover:underline">{t.breadcrumb.home}</a>
+          <span class="mx-2 text-cream-500">›</span>
+          <span class="text-cream-100">{topic.h1}</span>
+        </nav>
+        <h1 class="text-3xl md:text-5xl font-display font-bold leading-tight">{topic.h1}</h1>
+        <p class="mt-4 text-cream-200 max-w-2xl leading-relaxed">{topic.intro}</p>
+      </div>
+    </header>
+
+    <!-- Body -->
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12 md:py-16 space-y-10">
+      {topic.sections.map((section) => (
+        <section id={section.id} class="scroll-mt-24">
+          <h2 class="text-2xl md:text-3xl font-display font-bold text-chocolate-900 mb-4">{section.heading}</h2>
+          {section.body.map((p) => (
+            <p class="text-chocolate-700 leading-relaxed mb-3">{p}</p>
+          ))}
+        </section>
+      ))}
+
+      <!-- FAQ -->
+      {topic.faqs.length > 0 && (
+        <section id="faq" class="scroll-mt-24">
+          <h2 class="text-2xl md:text-3xl font-display font-bold text-chocolate-900 mb-4">Frequently Asked Questions</h2>
+          <div class="space-y-3">
+            {topic.faqs.map((faq, i) => (
+              <div class="bg-cream-100 rounded-ch overflow-hidden shadow-hill">
+                <button
+                  class="faq-toggle w-full flex items-center justify-between px-6 py-4 text-left font-semibold text-chocolate-800 hover:text-chocolate-900 transition-colors"
+                  data-index={i}
+                  aria-expanded="false"
+                >
+                  <span class="pr-4">{faq.q}</span>
+                  <svg class="w-5 h-5 flex-shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
+                <div class="faq-answer hidden px-6 pb-4 text-sm text-chocolate-600 leading-relaxed">{faq.a}</div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <script>
+        document.querySelectorAll('.faq-toggle').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const answer = btn.nextElementSibling as HTMLElement;
+            const icon = btn.querySelector('svg')!;
+            const isOpen = !answer.classList.contains('hidden');
+            answer.classList.toggle('hidden', isOpen);
+            icon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(180deg)';
+            btn.setAttribute('aria-expanded', String(!isOpen));
+          });
+        });
+      </script>
+
+      <!-- Related -->
+      {relatedTopics.length > 0 && (
+        <section id="related" class="scroll-mt-24">
+          <h2 class="text-2xl md:text-3xl font-display font-bold text-chocolate-900 mb-4">Related Guides</h2>
+          <div class="grid sm:grid-cols-2 gap-4">
+            {relatedTopics.map((rel) => (
+              <a href={`/${rel.slug}/`} class="block bg-cream-50 rounded-ch shadow-hill p-5 hover:shadow-hill-lg hover:-translate-y-1 transition-all">
+                <h3 class="font-bold text-chocolate-800 mb-1">{rel.h1}</h3>
+                <p class="text-sm text-chocolate-600 leading-relaxed">{rel.metaDescription.slice(0, 110)}…</p>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <!-- Attribution / source line -->
+      <p class="text-xs text-chocolate-500 leading-relaxed border-t border-cream-200 pt-4">
+        {t.footer.reviewNote}
+      </p>
+    </div>
+  </article>
+</BaseLayout>
+
+<!-- Structured data -->
+<script is:inline type="application/ld+json" set:html={JSON.stringify(webPageLd)} />
+<script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+{topic.faqs.length > 0 && (
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+)}

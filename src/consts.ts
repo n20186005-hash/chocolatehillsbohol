@@ -54,10 +54,10 @@ export const ATTRACTION = {
   lng: 124.1674637,
   phone: '+63180018887777',
   rating: 4.5,
-  reviewCount: 10437,
+  reviewCount: 10448,
   reviewPlatform: 'Google Maps',
   /** 地图公开评分核对日期；数据为时间点快照 */
-  reviewSyncedAt: '2026-10-18',
+  reviewSyncedAt: '2026-10-27',
   hours: 'Confirm gate hours',
   hoursDays: 'Confirm locally',
   entranceFee: {

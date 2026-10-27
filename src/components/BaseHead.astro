@@ -7,10 +7,15 @@ const props = Astro.props as {
   currentPath: string;
   title: string;
   description: string;
+  /** 'full' 输出 en+fil+x-default；'en-only' 仅 en+x-default（用于尚无为 fil 翻译的专题页） */
+  alternates?: 'full' | 'en-only';
+  ogTitle?: string;
+  ogDescription?: string;
 };
 const locale = (props.locale ?? 'en') as LocaleCode;
 const t = getDictionary(locale);
 const currentPath = props.currentPath || '/';
+const alternates = props.alternates ?? 'full';
 
 // LCP 预加载：首屏 Hero 图的 WebP 版本（比 JPG 小约 50%）
 const heroWebp = ATTRACTION.heroImage.replace(/\.jpe?g$/i, '-1400.webp');
@@ -20,6 +25,9 @@ function alternateHref(target: LocaleCode): string {
   if (SITE.url) return new URL(rel, SITE.url).href;
   return rel;
 }
+
+const ogTitle = props.ogTitle ?? t._meta.ogTitle;
+const ogDescription = props.ogDescription ?? t._meta.ogDescription;
 ---
 
 <!-- Alpine.js (lightweight reactive framework for mobile nav toggle) -->
@@ -61,7 +69,11 @@ function alternateHref(target: LocaleCode): string {
 }
 
 <!-- Hreflang alternates (i18n SEO) -->
-<link rel="alternate" hreflang="fil" href={alternateHref('fil')} />
+{
+  alternates === 'full' && (
+    <link rel="alternate" hreflang="fil" href={alternateHref('fil')} />
+  )
+}
 <link rel="alternate" hreflang="en" href={alternateHref('en')} />
 <!-- x-default 指向英文版：国际游客（美/澳/日/新/德）搜索意图均为英文 -->
 <link rel="alternate" hreflang="x-default" href={alternateHref('en')} />
@@ -83,8 +95,8 @@ function alternateHref(target: LocaleCode): string {
     : <meta property="og:image" content="/gallery/chocolate-hills-1.jpg" />
 }
 <meta property="og:type" content="website" />
-<meta property="og:title" content={t._meta.ogTitle} />
-<meta property="og:description" content={t._meta.ogDescription} />
+<meta property="og:title" content={ogTitle} />
+<meta property="og:description" content={ogDescription} />
 <meta property="og:locale" content={t._meta.ogLocale} />
 <meta property="og:locale:alternate" content="fil_PH" />
 <meta property="og:locale:alternate" content="en_PH" />

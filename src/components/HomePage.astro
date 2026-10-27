@@ -12,6 +12,7 @@ import AudiencePlansSection from './AudiencePlansSection.astro';
 import ResponsibilitySection from './ResponsibilitySection.astro';
 import { ATTRACTION, ENTITY, SITE } from '../consts';
 import { getDictionary, localizePath, type LocaleCode } from '../i18n';
+import { TOPICS, TOPIC_GROUPS } from '../data/topics';
 
 const props = Astro.props as {
   locale: LocaleCode | string;
@@ -732,6 +733,38 @@ function replace(template: string, vars: Record<string, string | number>): strin
       });
     </script>
   </section>
+
+  <!-- 14.5 TRAVEL GUIDES HUB（32 个长尾专题互链；Phase 1 仅英文页，fil 版专题页在 Phase 2，故仅 en 首页展示） -->
+  {locale === 'en' && (
+  <section id="guides" class="py-16 md:py-20 bg-cream-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <span class="text-leaf-600 font-semibold text-sm uppercase tracking-wider">Travel Guides</span>
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-chocolate-900 mt-2">Plan Every Part of Your Visit</h2>
+        <p class="text-chocolate-600 mt-3 max-w-2xl mx-auto">In-depth, practical guides covering tickets, itineraries, nearby attractions, food and family trips around the Chocolate Hills.</p>
+      </div>
+      <div class="space-y-8">
+        {TOPIC_GROUPS.map((group) => (
+          <div>
+            <h3 class="font-bold text-chocolate-800 text-lg mb-1">{group.label}</h3>
+            <p class="text-sm text-chocolate-500 mb-4">{group.blurb}</p>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {TOPICS.filter((topic) => topic.group === group.key).map((topic) => (
+                <a
+                  href={`/${topic.slug}/`}
+                  class="block bg-white rounded-ch shadow-hill p-4 hover:shadow-hill-lg hover:-translate-y-1 transition-all"
+                >
+                  <h4 class="font-semibold text-chocolate-800 text-sm mb-1">{topic.h1}</h4>
+                  <p class="text-xs text-chocolate-600 leading-relaxed">{topic.metaDescription.slice(0, 90)}…</p>
+                </a>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+  )}
 
   <!-- 15. SOURCES & REFERENCES -->
   <SourcesSection locale={locale} />

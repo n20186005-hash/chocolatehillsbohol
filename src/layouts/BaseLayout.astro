@@ -11,6 +11,9 @@ const props = Astro.props as {
   currentPath?: string;
   title?: string;
   description?: string;
+  alternates?: 'full' | 'en-only';
+  ogTitle?: string;
+  ogDescription?: string;
 };
 const locale = (props.locale ?? 'en') as LocaleCode;
 const currentPath = props.currentPath ?? '/';
@@ -27,7 +30,7 @@ const description = props.description ?? t._meta.siteDescription;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <BaseHead locale={locale} currentPath={currentPath} title={title} description={description} />
+    <BaseHead locale={locale} currentPath={currentPath} title={title} description={description} alternates={props.alternates} ogTitle={props.ogTitle} ogDescription={props.ogDescription} />
     <GA4 />
     <!-- PWA: register service worker -->
     <script is:inline>
