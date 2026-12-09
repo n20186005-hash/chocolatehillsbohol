@@ -1,0 +1,54 @@
+---
+import AttractionOpening from './AttractionOpening.astro';
+import AttractionBasics from './AttractionBasics.astro';
+import AttractionTripEnd from './AttractionTripEnd.astro';
+import { attractionPlans } from '../data/attraction-plan';
+import AttractionAbout from './AttractionAbout.astro';
+import AttractionStory from './AttractionStory.astro';
+import { attractionNotes, attractionMap } from '../data/attraction-visit';
+import BaseLayout from '../layouts/BaseLayout.astro';
+const { locale } = Astro.props as {locale: 'en' | 'fil'};
+const fil = locale === 'fil';
+const title = fil ? 'Mag-aso Falls sa Antequera | Gabay sa Bohol' : 'Mag-aso Falls in Antequera | Bohol Visitor Guide';
+const description = fil ? 'Planuhin ang pagbisita sa Mag-aso Falls sa Antequera, Bohol, kasama ang mga paalala sa panahon at kaligtasan.' : 'Plan a visit to Mag-aso Falls in Antequera, Bohol, with weather and safety considerations.';
+const notes = attractionNotes['mag-aso-falls-antequera'];
+const plan = attractionPlans['mag-aso-falls-antequera'];
+const { search } = attractionMap(notes.mapTarget);
+const faq = [...(fil ? [
+['Nasaan ang Mag-aso Falls?', 'Nasa Antequera, Bohol ang talon. Isama ang Antequera at Bohol sa paghahanap sa mapa upang maiwasan ang ibang lugar na may katulad na pangalan.'],
+['Kailan at magkano ang pagpasok?', 'Magtanong sa Antequera Tourism sa 09983864520 tungkol sa oras, bayad at kasalukuyang kalagayan bago bumiyahe.'],
+['Ano ang dapat gawin kapag umuulan?', 'Maaaring mabilis magbago ang lagay ng tubig at maging madulas ang paligid. Ipagpaliban ang pagpunta kapag may malakas na ulan at sundin ang lokal na babala.'],
+['Maaari bang lumangoy?', 'Alamin muna sa tagapangasiwa kung pinapayagan at ligtas ang paglangoy sa araw ng pagbisita. Huwag pumasok sa malakas o hindi pamilyar na agos.'],
+['Ano ang dapat isuot at dalhin?', 'Magsuot ng sapatos na may kapit, magdala ng tubig at itago sa tuyong lalagyan ang elektronikong gamit. Iuwi ang sariling basura.'],
+['Ano pa ang matutuklasan sa Antequera?', 'Binabanggit din ng Bohol Tourism ang paghahabi ng basket bilang tradisyon ng bayan. Magtanong sa Antequera Tourism tungkol sa mga magagamit na pagbisita.'],
+['Saan hihingi ng impormasyon sa pagdating?', 'Ang pahina ng Bohol Tourism ay naglilista ng Antequera Tourism bilang lokal na kontak. Tanungin sila tungkol sa pasukan, mga patakaran at ligtas na ruta.'],
+] : [
+['Where is Mag-aso Falls?', 'The falls are in Antequera, Bohol. Include Antequera and Bohol in a map search to distinguish them from similarly named places.'],
+['When is it open and what does it cost?', 'Ask Antequera Tourism on 09983864520 about current hours, fees and site conditions before travelling.'],
+['What if it rains?', 'Water conditions can change quickly and surrounding surfaces can become slippery. Postpone during heavy rain and follow local warnings.'],
+['Can I swim?', 'Ask the site operator whether swimming is permitted and safe on the day. Stay out of strong or unfamiliar currents.'],
+['What should I wear and bring?', 'Wear shoes with grip, carry drinking water and protect electronics in a dry bag. Take your litter away with you.'],
+['What else can I discover in Antequera?', 'Bohol Tourism also highlights the town’s basket-weaving tradition. Ask Antequera Tourism about available visits.'],
+['Where can I ask about the approach?', 'Bohol Tourism lists Antequera Tourism as the local contact. Ask them about the entrance, site rules and a safe route.'],
+]), notes[locale].faq, ...plan[locale].faq];
+const faqLd = {'@context':'https://schema.org','@type':'FAQPage',inLanguage:locale,mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
+---
+<BaseLayout locale={locale} currentPath="/mag-aso-falls-antequera/" title={title} description={description} ogTitle={title} ogDescription={description} placePage={true} placeImage="/mag-aso-falls-wolfgang-hagele.jpg" placeImageWidth={1024} placeImageHeight={768} placeImageAlt={fil ? 'Mag-aso Falls sa Antequera' : 'Mag-aso Falls in Antequera'}>
+<article class="bg-white"><header class="bg-chocolate-900 text-cream-50"><div class="max-w-4xl mx-auto px-4 sm:px-6 py-16"><a class="underline" href={fil ? '/fil/' : '/'}>{fil ? 'Chocolate Hills: Tahanan' : 'Chocolate Hills: Home'}</a><h1 class="text-3xl md:text-5xl font-display font-bold mt-6">Mag-aso Falls</h1><p class="mt-4">Antequera, Bohol</p>
+        <AttractionOpening notes={notes} plan={plan} locale={locale} hero />
+      </div></header>
+<div class="max-w-3xl mx-auto px-4 sm:px-6 py-12 space-y-8 text-chocolate-700 leading-relaxed">
+<AttractionOpening notes={notes} plan={plan} locale={locale} />
+      <AttractionAbout notes={notes} locale={locale} />
+      <AttractionBasics notes={notes} plan={plan} locale={locale} />
+      <figure id="place-photos"><img src="/mag-aso-falls-wolfgang-hagele.jpg" alt={fil ? 'Talon at palanggana sa Mag-aso Falls, Antequera' : 'Waterfall and pool at Mag-aso Falls, Antequera'} width="1024" height="768" loading="eager" /><figcaption class="text-sm mt-2">{fil ? 'Larawan noong 2009' : 'Photo from 2009'}: <a class="underline" href="https://commons.wikimedia.org/wiki/File:Mag-aso_falls.jpg">Wolfgang Hägele / Wikimedia Commons</a>, <a class="underline" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> ({fil ? 'walang pagbabago' : 'unchanged'}).</figcaption></figure>
+      <AttractionStory notes={notes} plan={plan} locale={locale} />
+<section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Talon sa Antequera' : 'A waterfall in Antequera'}</h2><p class="mt-3">{fil ? 'Kabilang ang Mag-aso Falls sa mga tanawin ng Antequera na itinatampok ng Bohol Provincial Tourism Office. Maglaan ito ng hiwalay na hinto sa isang paglalakbay sa kanlurang bahagi ng isla. Ang larawan sa pahinang ito ay mula 2009; maaaring magbago ang paligid at pasilidad.' : 'The Bohol Provincial Tourism Office lists Mag-aso Falls among Antequera’s attractions. Allow it a separate stop when travelling through the western part of the island. The photograph on this page dates from 2009; surroundings and facilities can change.'}</p></section>
+<section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Bago bumiyahe' : 'Before you go'}</h2><p class="mt-3">{fil ? 'Makipag-ugnayan sa Antequera Tourism sa 09983864520 tungkol sa pagpasok, ruta at kundisyon ng tubig. Magsuot ng sapatos na may kapit at sundin ang mga lokal na babala, lalo na pagkatapos ng malakas na ulan.' : 'Contact Antequera Tourism on 09983864520 about access, the approach and water conditions. Wear shoes with grip and follow local warnings, especially after heavy rain.'}</p><p class="mt-3"><a class="underline font-semibold" href={search}>{fil ? 'Hanapin sa Google Maps' : 'Find it on Google Maps'}</a> · <a class="underline" href="https://tourism.bohol.gov.ph/visitbohol-antequera/">Antequera Tourism</a></p></section>
+<section id="place-faq">
+        <h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Mga madalas itanong' : 'Frequently asked questions'}</h2>{faq.map(([q,a]) => <details class="mt-3 bg-cream-100 rounded-ch p-4"><summary class="font-semibold cursor-pointer">{q}</summary><p class="mt-3">{a}</p></details>)}</section>
+<p class="text-sm border-t pt-4">{fil ? 'Sanggunian' : 'Source'}: <a class="underline" href="https://tourism.bohol.gov.ph/visitbohol-antequera/">Bohol Provincial Tourism Office</a> · <a class="underline" href={fil ? '/fil/national-museum-bohol/' : '/national-museum-bohol/'}>National Museum of the Philippines – Bohol</a></p>
+
+      <AttractionTripEnd notes={notes} plan={plan} locale={locale} />
+    </div></article><script is:inline type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+</BaseLayout>

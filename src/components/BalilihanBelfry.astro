@@ -1,0 +1,54 @@
+---
+import AttractionOpening from './AttractionOpening.astro';
+import AttractionBasics from './AttractionBasics.astro';
+import AttractionTripEnd from './AttractionTripEnd.astro';
+import { attractionPlans } from '../data/attraction-plan';
+import AttractionAbout from './AttractionAbout.astro';
+import AttractionStory from './AttractionStory.astro';
+import { attractionNotes, attractionMap } from '../data/attraction-visit';
+import BaseLayout from '../layouts/BaseLayout.astro';
+const { locale } = Astro.props as {locale: 'en' | 'fil'};
+const fil = locale === 'fil';
+const title = fil ? 'Kampanaryo ng Balilihan | Gabay sa Bohol' : 'Balilihan Belfry | Bohol Visitor Guide';
+const description = fil ? 'Kilalanin ang makasaysayang kampanaryo ng Balilihan sa Bohol at planuhin ang pagbisita sa burol ng Del Carmen Norte.' : 'Discover the historic Balilihan Belfry in Bohol and plan a visit to the hill in Del Carmen Norte.';
+const notes = attractionNotes['balilihan-belfry'];
+const plan = attractionPlans['balilihan-belfry'];
+const { search } = attractionMap(notes.mapTarget);
+const faq = [...(fil ? [
+['Nasaan ang kampanaryo?', 'Nasa Del Carmen Norte, Balilihan, Bohol ang makasaysayang tore sa burol ng Our Lady of Mount Carmel. Gamitin ang buong pangalan sa mapa bago bumiyahe.'],
+['Bakit ito mahalaga?', 'Ayon sa NHCP, ginamit ang kampanaryo bilang himpilan ng mga puwersang Espanyol, Pilipino, Amerikano at Hapones. May historical marker ito mula 1953.'],
+['Ano ang koneksiyon nito sa simbahan?', 'Ang tore ay kampanaryo ng lumang simbahan. Itinatala ng NHCP na nakaligtas ito sa bagyong sumira sa simbahan noong 1863.'],
+['Maaari bang umakyat sa tore?', 'Magtanong sa mga lokal na tagapangasiwa kung may pinapayagang pagpasok; huwag ipagpalagay na bukas ang loob o akyatin ang istruktura nang walang pahintulot.'],
+['Kailan ito bukas at may bayad ba?', 'Bago bumiyahe, magtanong sa Balilihan o Bohol Provincial Tourism Office tungkol sa kasalukuyang pasukan, oras at anumang bayad.'],
+['Ano ang dapat tandaan sa pagkuha ng litrato?', 'Manatili sa mga pinapayagang lugar at huwag humawak o umakyat sa makasaysayang bato. Igalang ang mga lokal na aktibidad sa paligid.'],
+['Ano pa ang maaaring isama sa biyahe?', 'Magplano ng hiwalay na hinto sa Mag-aso Falls sa kalapit na Antequera at alamin muna ang kondisyon ng tubig at pagpasok.'],
+] : [
+['Where is the belfry?', 'The historic tower stands on Our Lady of Mount Carmel Hill in Del Carmen Norte, Balilihan, Bohol. Search its full name on the map before travelling.'],
+['Why is it significant?', 'NHCP records its use as a guard post by Spanish, Filipino, American and Japanese forces. A historical marker was installed in 1953.'],
+['How is it connected to the church?', 'The tower was a belfry for the old church. NHCP records that it survived the 1863 storm that destroyed the church.'],
+['Can I climb the tower?', 'Ask local caretakers whether entry is permitted; do not assume the interior is open or climb the structure without permission.'],
+['When is it open and is there a fee?', 'Before travelling, ask Balilihan or the Bohol Provincial Tourism Office about the current approach, hours and any charge.'],
+['What should photographers keep in mind?', 'Stay in permitted areas and avoid touching or climbing historic masonry. Respect local activity around the site.'],
+['What else can I combine with the trip?', 'Plan a separate stop at Mag-aso Falls in nearby Antequera and check water conditions and access before leaving.'],
+]), notes[locale].faq, ...plan[locale].faq];
+const faqLd = {'@context':'https://schema.org','@type':'FAQPage',inLanguage:locale,mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
+---
+<BaseLayout locale={locale} currentPath="/balilihan-belfry/" title={title} description={description} ogTitle={title} ogDescription={description} placePage={true} placeImage="/balilihan-belfry-bhanproud.jpg" placeImageWidth={690} placeImageHeight={829} placeImageAlt={fil ? 'Kampanaryo ng Balilihan' : 'Balilihan Belfry'}>
+<article class="bg-white"><header class="bg-chocolate-900 text-cream-50"><div class="max-w-4xl mx-auto px-4 sm:px-6 py-16"><a class="underline" href={fil ? '/fil/' : '/'}>{fil ? 'Chocolate Hills: Tahanan' : 'Chocolate Hills: Home'}</a><h1 class="text-3xl md:text-5xl font-display font-bold mt-6">{fil ? 'Kampanaryo ng Balilihan' : 'Balilihan Belfry'}</h1><p class="mt-4">Del Carmen Norte, Balilihan, Bohol</p>
+        <AttractionOpening notes={notes} plan={plan} locale={locale} hero />
+      </div></header>
+<div class="max-w-3xl mx-auto px-4 sm:px-6 py-12 space-y-8 text-chocolate-700 leading-relaxed">
+<AttractionOpening notes={notes} plan={plan} locale={locale} />
+      <AttractionAbout notes={notes} locale={locale} />
+      <AttractionBasics notes={notes} plan={plan} locale={locale} />
+      <figure id="place-photos"><img src="/balilihan-belfry-bhanproud.jpg" alt={fil ? 'Makasaysayang kampanaryo sa Balilihan, Bohol' : 'Historic belfry in Balilihan, Bohol'} width="690" height="829" loading="eager" /><figcaption class="text-sm mt-2">{fil ? 'Larawan' : 'Photo'}: <a class="underline" href="https://commons.wikimedia.org/wiki/File:Balilihan_watchtower_%26_belfry_in_Bohol.jpg">Bhanproud / Wikimedia Commons</a> ({fil ? 'inilaan sa pampublikong domeyn; walang pagbabago' : 'released into the public domain; unchanged'}).</figcaption></figure>
+      <AttractionStory notes={notes} plan={plan} locale={locale} />
+<section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Kampanaryo at himpilang bantay' : 'A belfry and guard post'}</h2><p class="mt-3">{fil ? 'Nasa burol ng Our Lady of Mount Carmel sa Del Carmen Norte ang kampanaryo. Ayon sa National Historical Commission of the Philippines, nakaligtas ito sa bagyo noong 1863 at kalaunan ay ginamit bilang himpilang bantay ng iba’t ibang puwersa. May historical marker ito mula 1953.' : 'The belfry stands on Our Lady of Mount Carmel Hill in Del Carmen Norte. The National Historical Commission of the Philippines records its survival of the 1863 storm and its later use as a guard post by several forces. It has a historical marker dating from 1953.'}</p></section>
+<section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Bago bumiyahe' : 'Before you go'}</h2><p class="mt-3">{fil ? 'Makipag-ugnayan sa lokal na turismo tungkol sa ruta at kasalukuyang pagpasok bago umalis. Igalang ang istruktura at manatili sa mga lugar na pinapayagan ng tagapangasiwa.' : 'Contact local tourism about the approach and current access before leaving. Respect the structure and stay in areas permitted by the caretakers.'}</p><p class="mt-3"><a class="underline font-semibold" href={search}>{fil ? 'Hanapin sa Google Maps' : 'Find it on Google Maps'}</a> · <a class="underline" href="https://tourism.bohol.gov.ph/">Bohol Tourism</a></p></section>
+<section id="place-faq">
+        <h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Mga madalas itanong' : 'Frequently asked questions'}</h2>{faq.map(([q,a]) => <details class="mt-3 bg-cream-100 rounded-ch p-4"><summary class="font-semibold cursor-pointer">{q}</summary><p class="mt-3">{a}</p></details>)}</section>
+<p class="text-sm border-t pt-4">{fil ? 'Mga sanggunian' : 'Sources'}: <a class="underline" href="https://philhistoricsites.nhcp.gov.ph/registry_database/balilihan-belfry/">NHCP</a> · <a class="underline" href="https://ppdo.bohol.gov.ph/ppdofiles/Profile/SocioEconomicProfile/EconomicDevelopment/TourismProfile2025.pdf">Bohol PPDO</a> · <a class="underline" href={fil ? '/fil/mag-aso-falls-antequera/' : '/mag-aso-falls-antequera/'}>Mag-aso Falls</a></p>
+
+      <AttractionTripEnd notes={notes} plan={plan} locale={locale} />
+    </div></article><script is:inline type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+</BaseLayout>

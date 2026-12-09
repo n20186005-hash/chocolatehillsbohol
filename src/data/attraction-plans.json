@@ -1,0 +1,1708 @@
+{
+  "loboc-church": {
+    "type": "church",
+    "en": {
+      "tagline": "A riverside parish with a layered stone frontage",
+      "hours": "Visit the nave between services and contact San Pedro Apostol Parish for the day’s entry schedule.",
+      "fees": "Ask at the parish about donations or a separate heritage visit. Book a Loboc River cruise separately.",
+      "advice": "Bring a light layer that covers your shoulders and leave the middle aisle clear while people are praying.",
+      "stay": "Stay in Loboc if the church and river are your first stops the next morning. Tagbilaran suits a visit after arriving by ferry.",
+      "steps": [
+        "Start at the parish forecourt to see the front in context.",
+        "Move to the side to see how the porch sits in front of the stone wall.",
+        "Ask at the door about the nave, then return to your driver before heading to the river."
+      ],
+      "faq": [
+        [
+          "Where can I wait if Mass is still on?",
+          "Stay in the public forecourt and ask the parish when visitors may come in."
+        ],
+        [
+          "Can the same drop-off serve the cruise?",
+          "Give your driver the parish first and the operator’s confirmed boarding site second. They are two separate stops."
+        ]
+      ],
+      "hoursShort": "Interior access around parish services",
+      "highlight": "Portico, stone masonry and the public forecourt on Loay Interior Road.",
+      "notice": "Keep services and access routes clear. Ask parish staff before taking photos indoors or entering a side chapel.",
+      "address": "Loay Interior Road, Loboc, Bohol"
+    },
+    "fil": {
+      "tagline": "Parokya sa tabing-ilog na may batong portiko at makasaysayang harapan",
+      "hours": "Dumaan sa loob sa pagitan ng mga misa. Alamin ang oras ng pagpasok sa Parokya ni San Pedro Apostol.",
+      "fees": "Itanong sa parokya ang donasyon o hiwalay na pagbisita para sa kasaysayan. Ipareserba nang hiwalay ang paglalayag sa Ilog Loboc.",
+      "advice": "Magdala ng pantakip sa balikat at panatilihing maluwag ang gitnang pasilyo habang may nagdarasal.",
+      "stay": "Manatili sa Loboc kung simbahan at ilog ang unang hinto kinabukasan. Maginhawa ang Tagbilaran kung bagong dating mula sa pantalan.",
+      "steps": [
+        "Magsimula sa bakuran upang makita ang buong harapan.",
+        "Lumipat sa gilid upang makita ang portiko sa unahan ng batong pader.",
+        "Magtanong sa pinto tungkol sa loob at saka bumalik sa drayber bago pumunta sa ilog."
+      ],
+      "faq": [
+        [
+          "Saan maghihintay kung may misa pa?",
+          "Manatili sa pampublikong bakuran at itanong kung kailan puwedeng pumasok ang bisita."
+        ],
+        [
+          "Iisa ba ang babaan para sa simbahan at cruise?",
+          "Ibigay muna sa drayber ang pangalan ng parokya, saka ang sakayan na kinumpirma ng operator. Magkaibang hinto ang mga ito."
+        ]
+      ],
+      "hoursShort": "Pagpasok ayon sa oras ng parokya",
+      "highlight": "Portiko, batong pader at pampublikong bakuran sa Loay Interior Road.",
+      "notice": "Huwag humarang sa mga serbisyo at daanan. Magpaalam bago kumuha ng larawan sa loob o pumasok sa kapilya sa gilid.",
+      "address": "Loay Interior Road, Loboc, Bohol"
+    }
+  },
+  "sipatan-hanging-bridge": {
+    "type": "bridge",
+    "en": {
+      "tagline": "Two woven crossings above a wooded river valley",
+      "hours": "Go in daylight. Ask bridge staff which span is open and when they stop admitting visitors on the day of your trip.",
+      "fees": "Ask whether a crossing fee applies to the pair and whether someone staying on the bank can reach the viewing area separately.",
+      "advice": "Take photos from the landing. On the span keep a hand available for support and let other people pass before moving again.",
+      "stay": "Loboc works for a river-and-bridge day. Stay in Carmen if you intend to start with Chocolate Hills and visit Sevilla on the way back.",
+      "steps": [
+        "Check in at the public bank and see both spans from the ground.",
+        "Walk across only the span that staff open for your group.",
+        "Use the assigned return crossing or stay at the landing until staff give directions."
+      ],
+      "faq": [
+        [
+          "Can someone stay behind without losing the group?",
+          "Choose a fixed meeting point on the public bank with staff before the group starts across."
+        ],
+        [
+          "Do the two ends use the same pickup road?",
+          "Tell the driver which bank staff direct you to use and confirm the return pickup there."
+        ]
+      ],
+      "hoursShort": "Daylight crossing with on-site instructions",
+      "highlight": "Twin spans, woven decking and views across the river.",
+      "notice": "Follow the direction and spacing given by staff on the span. Keep large bags clear of the rail and stop for photos only on land.",
+      "address": "Ewon–Lobgob, Sevilla, Bohol"
+    },
+    "fil": {
+      "tagline": "Dalawang hinabing tulay sa ibabaw ng lambak ng ilog",
+      "hours": "Pumunta habang maliwanag. Itanong sa kawani kung aling tulay ang bukas at kung hanggang anong oras pinapapasok ang bisita.",
+      "fees": "Itanong kung ano ang bayad sa pagtawid sa dalawang tulay at kung hiwalay ang pagpasok sa tanawan sa pampang.",
+      "advice": "Kumuha ng larawan mula sa dulo ng tulay. Habang tumatawid, maglaan ng isang kamay na panghawak at magbigay ng daan sa iba.",
+      "stay": "Magandang base ang Loboc para sa ilog at tulay. Manatili sa Carmen kung uunahin ang Chocolate Hills at dadaan sa Sevilla sa pabalik.",
+      "steps": [
+        "Magtanong sa pampublikong pampang at tingnan ang dalawang tulay mula sa lupa.",
+        "Tumawid lamang sa tulay na bukas para sa grupo.",
+        "Gamitin ang itinakdang balikang tulay o maghintay sa dulo hanggang maituro ang daan."
+      ],
+      "faq": [
+        [
+          "Puwede bang may maiwan nang hindi mahihiwalay sa grupo?",
+          "Magtakda ng tagpuan sa pampublikong pampang sa tulong ng kawani bago tumawid."
+        ],
+        [
+          "Iisa ba ang daan ng sundo sa magkabilang dulo?",
+          "Sabihin sa drayber kung aling pampang ang itinuro ng kawani at doon itakda ang sundo."
+        ]
+      ],
+      "hoursShort": "Pagtawid sa liwanag ayon sa tagubilin",
+      "highlight": "Magkapares na tulay, hinabing tuntungan at tanaw sa ilog.",
+      "notice": "Sundin ang direksiyon at pagitan na itinuro ng kawani sa tulay. Ilayo ang malaking bag sa rehas at huminto para kumuha ng larawan sa lupa lamang.",
+      "address": "Ewon–Lobgob, Sevilla, Bohol"
+    }
+  },
+  "clarin-ancestral-house": {
+    "type": "house",
+    "en": {
+      "tagline": "A family house that puts Loay’s history at room scale",
+      "hours": "Arrange the interior visit with the caretaker through Loay Tourism before travelling. Begin with the exterior if you only have a short roadside stop.",
+      "fees": "Ask the caretaker whether your arranged visit includes a hosted walkthrough and whether there is a contribution for the house.",
+      "advice": "Keep the photo of the old interior as context. During the visit leave furniture and any objects on display in place.",
+      "stay": "Base yourself in Loay or Loboc if you want time for a house visit around the caretaker’s schedule and a second heritage stop the same day.",
+      "steps": [
+        "Start at the public frontage and find the house marker.",
+        "Meet the caretaker before entering any part of the house.",
+        "View the rooms in the order they open them, then step back outside to meet your ride."
+      ],
+      "faq": [
+        [
+          "Should I use the Clarin municipality as my destination?",
+          "Enter Poblacion, Loay, Bohol alongside the house name to keep the route in the correct town."
+        ],
+        [
+          "Can a group photograph the rooms as part of a visit?",
+          "Request permission for an interior photo when arranging the tour. Keep any large equipment outside unless the caretaker accepts it."
+        ]
+      ],
+      "hoursShort": "Arrange an interior visit",
+      "highlight": "Domestic rooms, period furniture and the house’s position in old Loay.",
+      "notice": "Keep all rooms as you found them and enter only the spaces opened by the caretaker.",
+      "address": "Poblacion, Loay, Bohol"
+    },
+    "fil": {
+      "tagline": "Bahay-pamilya na nagpapakita ng kasaysayan ng Loay sa bawat silid",
+      "hours": "Itakda sa tagapangasiwa sa tulong ng turismo ng Loay ang pagtingin sa loob bago bumiyahe. Unahin ang labas kung sandali lamang ang hinto.",
+      "fees": "Itanong sa tagapangasiwa kung kasama ang paglilibot sa loob at kung may ambag para sa bahay.",
+      "advice": "Gamitin bilang sanggunian ang lumang larawan ng loob. Sa pagbisita, huwag galawin ang muwebles at anumang nakadispley.",
+      "stay": "Mamalagi sa Loay o Loboc kung nais isabay ang bahay sa ibang pook pangkasaysayan ayon sa oras ng tagapangasiwa.",
+      "steps": [
+        "Magsimula sa pampublikong harapan at hanapin ang pananda.",
+        "Makipagkita sa tagapangasiwa bago pumasok.",
+        "Sundan ang pagkakasunod-sunod ng mga bukas na silid at saka lumabas para sa sundo."
+      ],
+      "faq": [
+        [
+          "Sa bayan ba ng Clarin dapat bumiyahe?",
+          "Ilagay ang Poblacion, Loay, Bohol katabi ng pangalan ng bahay upang mapunta sa tamang bayan."
+        ],
+        [
+          "Puwede bang kunan ng litrato ng grupo ang loob?",
+          "Magtanong tungkol sa litrato habang nag-aayos ng pagbisita. Iwan sa labas ang malalaking kagamitan maliban kung pinapayagan."
+        ]
+      ],
+      "hoursShort": "Isaayos ang pagpasok sa loob",
+      "highlight": "Mga silid ng pamilya, lumang muwebles at puwesto ng bahay sa lumang Loay.",
+      "notice": "Iwanang maayos ang mga silid at pumasok lamang sa bahaging binuksan ng tagapangasiwa.",
+      "address": "Poblacion, Loay, Bohol"
+    }
+  },
+  "national-museum-bohol": {
+    "type": "museum",
+    "en": {
+      "tagline": "Bohol’s heritage inside the former provincial capitol",
+      "hours": "Monday to Sunday, 9:00 a.m.–6:00 p.m. See the regional museum’s visitor notices for holiday arrangements.",
+      "fees": "General admission is free. Use the National Museum reservation portal to arrange a group visit and read the regional visitor rules.",
+      "advice": "Keep an ID and booking details handy. Read the gallery signs before using a camera and leave the flash off.",
+      "stay": "Choose central Tagbilaran for the museum and a ferry connection. If staying on Panglao, allow a separate drive across to the Old Capitol Complex.",
+      "steps": [
+        "View the symmetry of the former capitol from public ground.",
+        "Enter through the visitor reception and ask which exhibits are open.",
+        "Make Pagbanhaw a priority for restored churches and towers, then return to the Old Capitol entrance."
+      ],
+      "faq": [
+        [
+          "What is the easiest landmark to tell a tricycle driver?",
+          "Say the Old Capitol Complex at Carlos P. Garcia Avenue and J.S. Torralba Street, not a government office at the new capitol."
+        ],
+        [
+          "Can I photograph a display label for later reading?",
+          "Read the gallery sign and, where allowed, take a handheld photo without flash. Keep aisles clear while reading it."
+        ]
+      ],
+      "hoursShort": "Daily, 9:00 a.m.–6:00 p.m.",
+      "highlight": "Napoleon Abueva’s sculpture, Bohol’s natural history and the Pagbanhaw gallery.",
+      "notice": "Follow the signs for baggage, photography and circulation. Let visitors move freely through exhibition doorways.",
+      "address": "Old Capitol Complex, corner of Carlos P. Garcia Avenue and J.S. Torralba Street, Tagbilaran City, Bohol"
+    },
+    "fil": {
+      "tagline": "Pamana ng Bohol sa loob ng dating kapitolyo",
+      "hours": "Lunes hanggang Linggo, 9:00 n.u.–6:00 n.h. Tingnan ang anunsiyo ng rehiyonal na museo para sa mga pista opisyal.",
+      "fees": "Libre ang karaniwang pagpasok. Gamitin ang portal ng National Museum para sa pagbisita ng grupo at mga patakaran ng rehiyonal na museo.",
+      "advice": "Ihanda ang ID at detalye ng reserbasyon. Basahin ang mga karatula sa galeriya bago kumuha ng litrato at patayin ang flash.",
+      "stay": "Pumili ng tuluyan sa sentro ng Tagbilaran para sa museo at pantalan. Kung nasa Panglao, maglaan ng oras sa hiwalay na biyahe patungo sa lumang kapitolyo.",
+      "steps": [
+        "Tingnan ang simetriya ng lumang kapitolyo mula sa pampublikong lugar.",
+        "Dumaan sa tanggapan ng mga bisita at alamin ang mga bukas na eksibit.",
+        "Unahin ang Pagbanhaw kung interesado sa mga simbahan at tore, saka bumalik sa bungad ng kapitolyo."
+      ],
+      "faq": [
+        [
+          "Anong palatandaan ang madaling sabihin sa nagmamaneho ng traysikel?",
+          "Sabihin ang lumang kapitolyo sa Carlos P. Garcia Avenue at J.S. Torralba Street, sa halip na tanggapan sa bagong kapitolyo."
+        ],
+        [
+          "Puwede bang kunan ang etiketa ng eksibit para mabasa mamaya?",
+          "Basahin ang karatula ng galeriya at kung pinapayagan ay kumuha nang walang flash. Huwag humarang sa pasilyo."
+        ]
+      ],
+      "hoursShort": "Araw-araw, 9:00 n.u.–6:00 n.h.",
+      "highlight": "Eskultura ni Napoleon Abueva, likas na kasaysayan ng Bohol at galeriya ng Pagbanhaw.",
+      "notice": "Sundin ang karatula para sa mga bag, larawan at daanan. Panatilihing maluwag ang mga pintuan ng galeriya.",
+      "address": "Lumang Kapitolyo, kanto ng Carlos P. Garcia Avenue at J.S. Torralba Street, Lungsod ng Tagbilaran, Bohol"
+    },
+    "source": "https://reservation.nationalmuseum.gov.ph/reservation/book/region-museum"
+  },
+  "mag-aso-falls-antequera": {
+    "type": "waterfall",
+    "en": {
+      "tagline": "An inland waterfall dropping into a rock basin",
+      "hours": "Use a daylight window for the descent and ascent. Contact Antequera Tourism before setting off after rain and follow on-site closures.",
+      "fees": "Ask at the public approach about admission and parking separately. Check the water rules even if the path to the viewing area is open.",
+      "advice": "Wear shoes with grip and carry drinking water for the climb back. Keep bags away from the wet edge of the basin.",
+      "stay": "Antequera shortens the morning journey to the falls. Tagbilaran is a practical base when you also need a ferry or several separate stops.",
+      "steps": [
+        "Ask for the public vehicle approach to Mag-aso Falls.",
+        "At the start of the descent, check the route and set your turnaround.",
+        "Photograph from the allowed viewpoint and return uphill before the lower path loses daylight."
+      ],
+      "faq": [
+        [
+          "Can I let the driver leave while I visit?",
+          "Agree on a fixed pickup time at the upper approach. Add time for the uphill walk and keep the driver’s contact."
+        ],
+        [
+          "What if the basin is not open for swimming?",
+          "Make the allowed overlook your destination. You can see the water and rock basin without entering the pool."
+        ]
+      ],
+      "hoursShort": "Daylight access and trail conditions",
+      "highlight": "A rocky basin, a wall of spray and the climb back through the trees.",
+      "notice": "Stop before a barrier, flooded step or slippery rock. Treat an open trail and permission to enter water as separate things.",
+      "address": "Antequera, Bohol"
+    },
+    "fil": {
+      "tagline": "Talong bumabagsak sa batuhang palanggana",
+      "hours": "Pumunta habang maliwanag para sa pagbaba at pag-akyat. Makipag-ugnayan sa turismo ng Antequera pagkatapos ng ulan at sundin ang pagsasara sa lugar.",
+      "fees": "Itanong nang hiwalay sa pasukan ang bayad sa pagpasok at paradahan. Alamin ang patakaran sa tubig kahit bukas ang daan sa tanawan.",
+      "advice": "Magsuot ng sapatos na may kapit at magdala ng tubig para sa paakyat na balik. Ilayo ang bag sa basang gilid ng palanggana.",
+      "stay": "Mas maikli ang biyahe sa talon kung nasa Antequera. Maginhawa ang Tagbilaran kung may sasakyang barko o iba pang hinto sa araw na iyon.",
+      "steps": [
+        "Alamin ang daan ng sasakyan patungong Mag-aso Falls.",
+        "Sa itaas ng pababang landas, suriin ang daan at magtakda ng babalikan.",
+        "Kumuha ng litrato sa tanawan at bumalik paakyat habang maliwanag pa."
+      ],
+      "faq": [
+        [
+          "Puwede bang paalisin ang drayber habang bumibisita?",
+          "Magtakda ng oras ng sundo sa mataas na pasukan. Maglaan ng oras sa paakyat at itabi ang contact ng drayber."
+        ],
+        [
+          "Paano kung bawal lumangoy sa palanggana?",
+          "Gawing destinasyon ang pinapayagang tanawan. Makikita ang tubig at bato nang hindi lumulusong."
+        ]
+      ],
+      "hoursShort": "Pagdaan sa liwanag at kondisyon ng landas",
+      "highlight": "Batuhang palanggana, tilamsik at paakyat na daan sa pagitan ng mga puno.",
+      "notice": "Huminto bago ang harang, binahang hagdan o madulas na bato. Magkaiba ang pagkabukas ng landas at pahintulot na lumusong.",
+      "address": "Antequera, Bohol"
+    }
+  },
+  "loay-holy-trinity-church": {
+    "type": "church",
+    "en": {
+      "tagline": "A portico and a detached belfry in a working parish",
+      "hours": "Plan the church interior around the Holy Trinity Parish schedule. See the exterior first if a service or parish activity is underway.",
+      "fees": "Ask the parish about donations or any arranged heritage tour. Treat nearby heritage visits as separate stops.",
+      "advice": "Give worshippers room at the covered entrance. A quiet outside visit still lets you compare the church with the detached tower.",
+      "stay": "Loay puts the parish, Clarin house and Sandugo marker within one town itinerary. Loboc suits a night that also includes a river visit.",
+      "steps": [
+        "Alight at the agreed point near Cailing Road.",
+        "See the covered entrance from the forecourt before walking toward the detached belfry.",
+        "Return to the church doorway if the parish has opened the nave."
+      ],
+      "faq": [
+        [
+          "Where can I frame the church and tower together?",
+          "Test the angle from public ground along the side of the forecourt. Use two photos if a single frame would put you in the road."
+        ],
+        [
+          "Which church name should I give my driver?",
+          "Use Holy Trinity Parish Church in Loay or Simbahan ng Santisima Trinidad and add Cailing Road."
+        ]
+      ],
+      "hoursShort": "Interior access around parish services",
+      "highlight": "An entrance portico, the stone facade behind it and a separate bell tower.",
+      "notice": "Keep services and access routes clear. Ask parish staff before taking photos indoors or entering a side chapel.",
+      "address": "Cailing Road, Loay, Bohol"
+    },
+    "fil": {
+      "tagline": "Portiko at hiwalay na kampanaryo sa aktibong parokya",
+      "hours": "Iayon ang pagtingin sa loob sa iskedyul ng Parokya ng Santisima Trinidad. Unahing tingnan ang labas kung may serbisyo o gawain.",
+      "fees": "Itanong sa parokya ang donasyon o nakatakdang paglilibot. Magkakahiwalay na hinto ang ibang pook pangkasaysayan.",
+      "advice": "Magbigay-daan sa mga nagsisimba sa may bubong na pasukan. Makikita pa rin ang kaibahan ng simbahan at hiwalay na kampanaryo mula sa labas.",
+      "stay": "Pumili ng Loay para sa simbahan, Bahay ng Clarin at pananda ng Sandugo. Pumili ng Loboc kung kasama rin ang pagbisita sa ilog.",
+      "steps": [
+        "Bumaba sa napagkasunduang puwesto malapit sa Cailing Road.",
+        "Tingnan muna ang natatakpang pasukan mula sa bakuran bago lumapit sa hiwalay na kampanaryo.",
+        "Bumalik sa pinto ng simbahan kung bukas ang loob."
+      ],
+      "faq": [
+        [
+          "Saan kuhanan nang magkasama ang simbahan at tore?",
+          "Subukan ang anggulo mula sa pampublikong gilid ng bakuran. Kumuha nang magkahiwalay kung kailangan sanang tumayo sa kalsada."
+        ],
+        [
+          "Anong pangalan ng simbahan ang sasabihin sa drayber?",
+          "Gamitin ang Holy Trinity Parish Church sa Loay o Simbahan ng Santisima Trinidad at idagdag ang Cailing Road."
+        ]
+      ],
+      "hoursShort": "Pagpasok ayon sa oras ng parokya",
+      "highlight": "Portiko sa pasukan, batong harapan sa likod nito at hiwalay na kampanaryo.",
+      "notice": "Huwag humarang sa mga serbisyo at daanan. Magpaalam bago kumuha ng larawan sa loob o pumasok sa kapilya sa gilid.",
+      "address": "Cailing Road, Loay, Bohol"
+    }
+  },
+  "balilihan-belfry": {
+    "type": "tower",
+    "en": {
+      "tagline": "A historic stone lookout on an inland hill",
+      "hours": "Choose daylight for the hill approach and return. Balilihan Tourism can direct you to the public route and discuss access to the grounds.",
+      "fees": "Ask the municipality whether a charge applies to the grounds or an arranged heritage visit before planning any interior access.",
+      "advice": "Keep to the open path. The tower’s position and marker can be studied from outside without climbing the structure.",
+      "stay": "Base yourself in Balilihan if pairing the belfry with Camugao Falls. Antequera works when the route also includes Mag-aso Falls.",
+      "steps": [
+        "Begin at the authorized approach in Del Carmen Norte.",
+        "Read the marker and look at the stone base from the open grounds.",
+        "Look back toward town and retrace your path downhill."
+      ],
+      "faq": [
+        [
+          "Does a quick visit require entering the tower?",
+          "The marker and view across town explain the lookout from outside. Use the open grounds as your stop."
+        ],
+        [
+          "Where should someone who tires on slopes wait?",
+          "Ask the local contact for a stable, permitted waiting spot by the hill approach and set a reunion time."
+        ]
+      ],
+      "hoursShort": "Daylight visit to the grounds",
+      "highlight": "The stone base, upper openings and line of sight back toward town.",
+      "notice": "The public grounds may be accessible independently of the masonry. Do not climb ledges or cross a barrier to reach an upper level.",
+      "address": "Del Carmen Norte, Balilihan, Bohol"
+    },
+    "fil": {
+      "tagline": "Makasaysayang batong bantayan sa burol sa loob ng isla",
+      "hours": "Pumunta habang maliwanag para sa pag-akyat at pagbaba. Maituturo ng turismo ng Balilihan ang pampublikong ruta at pagpasok sa bakuran.",
+      "fees": "Itanong sa bayan kung may bayad sa bakuran o nakatakdang pagbisita bago magplanong pumasok sa loob.",
+      "advice": "Manatili sa bukas na daan. Mapag-aaralan ang puwesto ng tore at ang pananda mula sa labas nang hindi umaakyat.",
+      "stay": "Mamalagi sa Balilihan kung isasabay ang kampanaryo at Camugao Falls. Maginhawa ang Antequera kung kasama rin ang Mag-aso Falls.",
+      "steps": [
+        "Magsimula sa pinapayagang daan sa Del Carmen Norte.",
+        "Basahin ang pananda at tingnan ang batong pundasyon mula sa bakuran.",
+        "Lumingon sa bayan at bumalik sa parehong daan pababa."
+      ],
+      "faq": [
+        [
+          "Kailangan bang pumasok sa tore kung sandali lang ang hinto?",
+          "Mula sa labas, naipapaliwanag ng pananda at tanaw sa bayan ang gamit ng bantayan. Gamitin ang bukas na bakuran bilang hinto."
+        ],
+        [
+          "Saan maghihintay ang madaling mapagod sa dalisdis?",
+          "Itanong ang matatag at pinapayagang hintayan malapit sa paakyat na daan at magtakda ng oras ng pagkikita."
+        ]
+      ],
+      "hoursShort": "Pagbisita sa bakuran habang maliwanag",
+      "highlight": "Batong pundasyon, mga siwang sa itaas at tanaw pabalik sa bayan.",
+      "notice": "Maaaring bukas ang bakuran kahit hiwalay ang pasok sa tore. Huwag umakyat sa nakausling bato o lumampas sa harang.",
+      "address": "Del Carmen Norte, Balilihan, Bohol"
+    }
+  },
+  "camugao-falls": {
+    "type": "waterfall",
+    "en": {
+      "tagline": "A steep path to a waterfall enclosed by rock walls",
+      "hours": "Use daylight for both legs of the walk. Check the approach with Balilihan Tourism before leaving San Isidro, especially after heavy rain.",
+      "fees": "Ask the San Isidro caretaker about admission and any parking or guide charges. Check pool access separately from trail access.",
+      "advice": "Bring grippy shoes and leave room in your schedule for the climb out. A short lookout visit works better than a rushed descent for a group with mixed fitness.",
+      "stay": "Stay in Balilihan if combining the falls with the belfry. Pick Tagbilaran as a base when the falls are one stop on a wider inland circuit.",
+      "steps": [
+        "Meet the approved approach from the barangay road.",
+        "Take the permitted stairs only as far as the current public lookout or basin access.",
+        "Return by the same route and allow a slower pace on the climb."
+      ],
+      "faq": [
+        [
+          "How long is the approach on foot?",
+          "The provincial inventory describes about 400 metres from the barangay road. Allow time for the steep, rocky stretch in both directions."
+        ],
+        [
+          "How can I fit the falls and belfry into one outing?",
+          "Put the waterfall first while there is plenty of daylight for the return climb, then use a separate pickup point for the belfry."
+        ]
+      ],
+      "hoursShort": "Daylight access and trail conditions",
+      "highlight": "Steep steps, enclosing rock walls and a vertical drop into the basin.",
+      "notice": "Stop before a barrier, flooded step or slippery rock. Treat an open trail and permission to enter water as separate things.",
+      "address": "San Isidro, Balilihan, Bohol"
+    },
+    "fil": {
+      "tagline": "Matarik na daan sa talong napalilibutan ng batong pader",
+      "hours": "Maglaan ng liwanag para sa pagbaba at pag-akyat. Alamin sa turismo ng Balilihan ang daan bago umalis mula sa San Isidro, lalo na pagkatapos ng malakas na ulan.",
+      "fees": "Itanong sa tagapangasiwa sa San Isidro ang bayad sa pagpasok, paradahan o gabay. Alamin nang hiwalay ang paglusong at pagdaan sa landas.",
+      "advice": "Magdala ng sapatos na may kapit at maglaan ng oras sa pabalik na pag-akyat. Mas angkop ang maikling pagtingin mula sa tanawan kaysa pagmamadali pababa kung magkakaiba ang kakayahan ng grupo.",
+      "stay": "Pumili ng Balilihan kung isasabay ang talon at kampanaryo. Pumili ng Tagbilaran kung isa lang itong hinto sa mas malawak na biyahe sa loob ng isla.",
+      "steps": [
+        "Dumaan sa pinapayagang pasukan mula sa kalsada ng barangay.",
+        "Gamitin ang pinapayagang hagdan hanggang sa bukas na tanawan o daan sa palanggana.",
+        "Bumalik sa parehong ruta at dahan-dahan sa pag-akyat."
+      ],
+      "faq": [
+        [
+          "Gaano kalayo ang lalakarin?",
+          "Humigit-kumulang 400 metro mula sa kalsada ng barangay ayon sa talaan ng lalawigan. Maglaan ng oras para sa matarik at mabatong bahagi sa dalawang direksiyon."
+        ],
+        [
+          "Paano maisasabay ang talon at kampanaryo?",
+          "Unahin ang talon habang maliwanag pa para sa pabalik na akyat, saka gumamit ng hiwalay na babaan sa kampanaryo."
+        ]
+      ],
+      "hoursShort": "Pagdaan sa liwanag at kondisyon ng landas",
+      "highlight": "Matarik na hagdan, mga batong pader at tuwid na bagsak sa palanggana.",
+      "notice": "Huminto bago ang harang, binahang hagdan o madulas na bato. Magkaiba ang pagkabukas ng landas at pahintulot na lumusong.",
+      "address": "San Isidro, Balilihan, Bohol"
+    }
+  },
+  "punta-cruz-watchtower": {
+    "type": "tower",
+    "en": {
+      "tagline": "A triangular stone tower looking out from the coast",
+      "hours": "Visit the grounds in daylight. Ask Maribojoc Tourism about public access and any separate entry arrangement for the tower itself.",
+      "fees": "Ask about charges for the grounds or a guided heritage visit and whether the upper tower is included in any booking.",
+      "advice": "Stay on the permitted grounds. Let the rock around the tower show the coast’s history without walking onto uneven reef surfaces.",
+      "stay": "Maribojoc makes sense for a coastal visit and Holy Cross Church on the same day. Stay in Loon if you are continuing north the following morning.",
+      "steps": [
+        "Start at the main approach to the tower grounds.",
+        "Follow the public path far enough to see a second side of the triangular tower.",
+        "Compare the shore from the visitor area and return to the same point for your ride."
+      ],
+      "faq": [
+        [
+          "Can I understand the shape without going inside?",
+          "Yes. View the structure from two allowed angles and notice where two walls meet at a corner."
+        ],
+        [
+          "Which location goes first in the driver’s directions?",
+          "Give Barangay Punta Cruz with the tower name. Use a separate destination for Holy Cross Parish in Maribojoc town."
+        ]
+      ],
+      "hoursShort": "Daylight visit to the grounds",
+      "highlight": "A triangular plan, small lookout openings and a shoreline reshaped in 2013.",
+      "notice": "The public grounds may be accessible independently of the masonry. Do not climb ledges or cross a barrier to reach an upper level.",
+      "address": "Barangay Punta Cruz, Maribojoc, Bohol"
+    },
+    "fil": {
+      "tagline": "Tatsulok na batong tore na nakatanaw sa dagat",
+      "hours": "Bumisita sa bakuran habang maliwanag. Itanong sa turismo ng Maribojoc ang kasalukuyang pagpasok sa bakuran at kung hiwalay ang pagpasok sa tore.",
+      "fees": "Itanong ang bayad sa bakuran o ginagabayang pagbisita at kung kasama ang itaas ng tore sa reserbasyon.",
+      "advice": "Manatili sa pinapayagang bakuran. Pagmasdan ang batong nakapalibot sa tore nang hindi naglalakad sa lubak ng bahura.",
+      "stay": "Maginhawa ang Maribojoc kung isasabay ang baybayin at Simbahan ng Banal na Krus. Pumili ng Loon kung tutuloy pahilaga kinabukasan.",
+      "steps": [
+        "Magsimula sa pangunahing daan papunta sa bakuran.",
+        "Sundan ang pampublikong landas hanggang makita ang isa pang panig ng tatsulok na tore.",
+        "Ihambing ang baybayin mula sa tanawan at bumalik sa parehong sunduan."
+      ],
+      "faq": [
+        [
+          "Makikita ba ang tatsulok na hugis kahit hindi pumasok?",
+          "Oo. Tingnan mula sa dalawang pinapayagang anggulo at hanapin ang sulok na tagpuan ng dalawang pader."
+        ],
+        [
+          "Anong lokasyon ang unang ibibigay sa drayber?",
+          "Banggitin ang Barangay Punta Cruz kasama ang pangalan ng tore. Gumamit ng ibang destinasyon para sa Simbahan ng Banal na Krus sa kabayanan."
+        ]
+      ],
+      "hoursShort": "Pagbisita sa bakuran habang maliwanag",
+      "highlight": "Tatsulok na plano, maliliit na siwang at baybaying nagbago noong 2013.",
+      "notice": "Maaaring bukas ang bakuran kahit hiwalay ang pasok sa tore. Huwag umakyat sa nakausling bato o lumampas sa harang.",
+      "address": "Barangay Punta Cruz, Maribojoc, Bohol"
+    }
+  },
+  "loon-coral-garden": {
+    "type": "coast",
+    "en": {
+      "tagline": "An uplifted shoreline where the former seabed meets the sea",
+      "hours": "Use the coastal path in daylight and ask Loon Tourism which public approach is open.",
+      "fees": "Use the municipal office for visitor charges or guided access under the park’s conservation rules.",
+      "advice": "Keep feet and tripods off the plant mats. Bring water and a hat for the open shore.",
+      "stay": "Choose Loon for the coast and the restored parish church. Maribojoc is a useful alternative for two coastal heritage stops.",
+      "steps": [
+        "Start at the access identified by the town.",
+        "Follow the public path to a point that shows the raised shelf and the new shoreline.",
+        "Turn inland on the same path before reaching wet or uneven rock."
+      ],
+      "faq": [
+        [
+          "Can I use the Punta Cruz Watchtower pin?",
+          "Use Loon Coral Garden for this stop. Punta Cruz is a different site in Maribojoc."
+        ],
+        [
+          "Where does the terrace’s reddish colour come from?",
+          "Look at the patches of low sea purslane. The plants’ colour changes with conditions, so look at the uplifted rock as well."
+        ]
+      ],
+      "hoursShort": "Daylight visit via the public path",
+      "highlight": "Former intertidal rock, sea purslane and the new waterline below the terrace.",
+      "notice": "Keep to the park’s public route, leave the vegetation and rock in place, and turn back before a wet crossing.",
+      "address": "Song-on to Canhangdon Occidental, Loon, Bohol"
+    },
+    "fil": {
+      "tagline": "Nakaangat na dating sahig-dagat sa gilid ng kasalukuyang baybayin",
+      "hours": "Dumaan habang maliwanag at itanong sa turismo ng Loon kung aling pampublikong daan ang bukas.",
+      "fees": "Itanong sa tanggapan ng bayan ang bayad sa pagbisita o paggabay sa ilalim ng patakaran ng parke.",
+      "advice": "Huwag tapakan o patungan ng tripod ang mga halaman. Magdala ng tubig at sombrero para sa lantad na baybayin.",
+      "stay": "Pumili ng Loon para sa baybayin at naibalik na simbahan. Mainam ang Maribojoc bilang alternatibo kung dalawang pook sa baybayin ang balak.",
+      "steps": [
+        "Magsimula sa daang itinuro ng bayan.",
+        "Sundan ang pampublikong landas hanggang matanaw ang nakaangat na bato at bagong linya ng dagat.",
+        "Bumalik bago umabot sa basa o lubak na bato."
+      ],
+      "faq": [
+        [
+          "Puwede bang gamitin ang pin ng Punta Cruz Watchtower?",
+          "Gamitin ang Loon Coral Garden para rito. Nasa ibang lugar sa Maribojoc ang Punta Cruz."
+        ],
+        [
+          "Saan galing ang mapulang kulay ng lupa?",
+          "Pansinin ang mabababang halamang gumagapang. Nagbabago ang kulay nito, kaya tingnan din ang nakaangat na bato."
+        ]
+      ],
+      "hoursShort": "Pagbisita sa liwanag sa pampublikong landas",
+      "highlight": "Batong dating inaabot ng taib, gumagapang na halaman at bagong linya ng tubig sa ibaba.",
+      "notice": "Manatili sa pampublikong ruta, huwag kumuha ng halaman o bato at bumalik bago tumawid sa basang bahagi.",
+      "address": "Song-on to Canhangdon Occidental, Loon, Bohol"
+    }
+  },
+  "can-umantad-falls": {
+    "type": "waterfall",
+    "en": {
+      "tagline": "A river dropping across the exposed layers of the Carmen Formation",
+      "hours": "Plan a daylight visit through the Candijay approach. After heavy rain ask the municipal tourism desk about trail and viewing access.",
+      "fees": "Ask whether the waterfall entry, a local transfer and a separate terraces stop carry different charges.",
+      "advice": "Bring shoes with grip and let the group member who walks slowest set the pace. Use the overlook rather than the wet basin if footing is poor.",
+      "stay": "Stay in Candijay for an early waterfall visit. Anda is useful if you are combining Candijay with a day on the southeast coast.",
+      "steps": [
+        "Start at the authorized Cadapdapan approach.",
+        "Follow staff directions to the first open viewpoint and compare the rock layers.",
+        "Return along that route before arranging a separate stop at Canawa or the rice terraces."
+      ],
+      "faq": [
+        [
+          "What feature can I see without descending to the water?",
+          "Use the open viewpoint to compare bands in the rock on either side of the fall."
+        ],
+        [
+          "How do I avoid using the rice terrace pin by mistake?",
+          "Give the driver Can-umantad Falls, Cadapdapan, and confirm the final waterfall drop-off."
+        ]
+      ],
+      "hoursShort": "Daylight access and trail conditions",
+      "highlight": "The Cadapdapan River, pale sediment bands and a layered cliff.",
+      "notice": "Stop before a barrier, flooded step or slippery rock. Treat an open trail and permission to enter water as separate things.",
+      "address": "Cadapdapan, Candijay, Bohol"
+    },
+    "fil": {
+      "tagline": "Ilog na bumabagsak sa lantad na suson ng Carmen Formation",
+      "hours": "Bumisita habang maliwanag mula sa daan ng Candijay. Pagkatapos ng malakas na ulan, itanong sa turismo ng bayan ang daan sa tanawan.",
+      "fees": "Itanong kung magkakahiwalay ang bayad sa pasukan ng talon, lokal na sasakyan at hinto sa palayan.",
+      "advice": "Magdala ng sapatos na may kapit at sundan ang bilis ng pinakamabagal maglakad. Gamitin ang tanawan sa halip na lumapit sa palanggana kung mahina ang tuntungan.",
+      "stay": "Piliin ang Candijay para maagang makarating sa talon. Mainam ang Anda kung susundan ito ng araw sa timog-silangang baybayin.",
+      "steps": [
+        "Magsimula sa pinapayagang daan sa Cadapdapan.",
+        "Sundin ang kawani patungo sa unang bukas na tanawan at ihambing ang mga suson ng bato.",
+        "Bumalik sa landas bago mag-ayos ng hiwalay na hinto sa Canawa o palayan."
+      ],
+      "faq": [
+        [
+          "Ano ang makikita kahit hindi bumaba sa tubig?",
+          "Mula sa bukas na tanawan, ihambing ang mga suson sa magkabilang tabi ng talon."
+        ],
+        [
+          "Paano maiiwasang gamitin ang pin ng palayan?",
+          "Sabihin ang Can-umantad Falls, Cadapdapan, at tiyakin ang babaan para sa talon."
+        ]
+      ],
+      "hoursShort": "Pagdaan sa liwanag at kondisyon ng landas",
+      "highlight": "Ilog ng Cadapdapan, mapuputlang suson ng latak at patung-patong na bangin.",
+      "notice": "Huminto bago ang harang, binahang hagdan o madulas na bato. Magkaiba ang pagkabukas ng landas at pahintulot na lumusong.",
+      "address": "Cadapdapan, Candijay, Bohol"
+    }
+  },
+  "canawa-cold-spring": {
+    "type": "spring",
+    "en": {
+      "tagline": "A circular natural basin at the end of a stepped approach",
+      "hours": "Choose daylight to assess the steps, basin rim and exit before entering any permitted water area.",
+      "fees": "Ask at the entrance whether viewing and pool use follow different fee or changing-area arrangements.",
+      "advice": "Keep a dry pair of shoes for the walk back. Treat the unmarked natural basin as deep water.",
+      "stay": "Base in Candijay for Canawa and Can-umantad on one outing. Consider Anda if you need an early start for the cave pools another day.",
+      "steps": [
+        "Arrive at the public steps and read the on-site directions.",
+        "Look across the circular basin before deciding whether to enter the water.",
+        "Use the approved exit and meet your driver at the original drop-off."
+      ],
+      "faq": [
+        [
+          "Is the natural basin the same as the built approach?",
+          "The approach has constructed steps and walls, while the central basin has a natural curved edge."
+        ],
+        [
+          "What should a non-swimmer plan to do?",
+          "Use the dry viewing point indicated by staff and keep out of the access path for swimmers."
+        ]
+      ],
+      "hoursShort": "Daylight viewing and pool access",
+      "highlight": "A rounded natural basin set against the straight built steps.",
+      "notice": "Stay within the water entry and exit authorized by staff. Keep other visitors’ use of the steps clear.",
+      "address": "Candijay, Bohol"
+    },
+    "fil": {
+      "tagline": "Likas na bilog na palanggana sa dulo ng hagdan",
+      "hours": "Pumunta habang maliwanag upang masuri ang hagdan, gilid at labasan bago lumusong sa pinapayagang bahagi.",
+      "fees": "Itanong sa pasukan kung magkaiba ang bayad o ayos ng bihisan para sa manonood at gagamit ng pool.",
+      "advice": "Maghanda ng tuyong sapatos sa pabalik. Ituring na malalim ang pool na walang tanda ng lalim.",
+      "stay": "Mamalagi sa Candijay kung isasabay ang Canawa at Can-umantad. Pumili ng Anda kung kailangang maaga sa ibang araw para sa mga pool sa yungib.",
+      "steps": [
+        "Dumating sa pampublikong hagdan at basahin ang tagubilin.",
+        "Tingnan ang bilog na palanggana bago magpasiyang lumusong.",
+        "Gamitin ang pinapayagang labasan at sumakay muli sa dating babaan."
+      ],
+      "faq": [
+        [
+          "Bahagi ba ng likas na palanggana ang sementadong daan?",
+          "May ginawang hagdan at pader sa daan. Likas ang bilog na gilid ng pangunahing pool."
+        ],
+        [
+          "Ano ang gagawin ng hindi marunong lumangoy?",
+          "Gamitin ang tuyong tanawang itinuro ng kawani at huwag humarang sa daanan ng lumalangoy."
+        ]
+      ],
+      "hoursShort": "Pagtingin sa liwanag at pagpasok sa pool",
+      "highlight": "Bilog na likas na pool sa tabi ng tuwid na hagdang ginawa ng tao.",
+      "notice": "Dumaan lamang sa pasukan at labasan sa tubig na pinapayagan ng kawani. Huwag harangan ang hagdan.",
+      "address": "Candijay, Bohol"
+    }
+  },
+  "cabagnow-cave-pool": {
+    "type": "pool",
+    "en": {
+      "tagline": "A limestone opening with water below its irregular rim",
+      "hours": "Visit during daylight and go first to the Bacong entry point operated under Anda’s recreational-access ordinance.",
+      "fees": "Municipal Ordinance 18-09-22 regulates entry and fees. Use the Anda tourism desk for the current fee and any separate rule for viewing or swimming.",
+      "advice": "Check how you would leave the water before deciding to enter. Keep children away from the irregular rim.",
+      "stay": "Stay in Anda for a flexible visit to Cabagnow and Combento. Book your own return transport if your lodging is away from the center.",
+      "steps": [
+        "Check in at the Bacong entrance.",
+        "From dry ground find the allowed viewpoint and inspect the exit before any swim.",
+        "Return by the marked approach and change or pack gear away from the edge."
+      ],
+      "faq": [
+        [
+          "Can I budget for viewing and swimming in the same way?",
+          "Tell the entrance staff which activity you plan so they can apply the relevant conditions under the ordinance."
+        ],
+        [
+          "Should I arrange Cabagnow and Combento as one ticket?",
+          "Treat them as separate destinations and confirm entry at each one."
+        ]
+      ],
+      "hoursShort": "Daylight viewing and pool access",
+      "highlight": "An irregular limestone rim, shaded walls and water below.",
+      "notice": "Avoid jumping from the rim. Only enter via the approved route, and know how to exit before getting in.",
+      "address": "Barangay Bacong, Anda, Bohol"
+    },
+    "fil": {
+      "tagline": "Bungad na apog na may tubig sa ilalim ng hindi pantay na gilid",
+      "hours": "Bumisita habang maliwanag at dumaan muna sa pasukan sa Bacong na saklaw ng ordinansa ng Anda.",
+      "fees": "Saklaw ng Ordinansa 18-09-22 ang pagpasok at bayad. Itanong sa turismo ng Anda ang kasalukuyang halaga at kung hiwalay ang patakaran sa pagtingin at paglangoy.",
+      "advice": "Alamin kung paano aahon bago magpasiyang lumusong. Ilayo ang mga bata sa hindi pantay na gilid.",
+      "stay": "Mamalagi sa Anda para madaling baguhin ang oras ng Cabagnow at Combento. Mag-ayos ng sundo kung malayo sa sentro ang tuluyan.",
+      "steps": [
+        "Magparehistro sa pasukan sa Bacong.",
+        "Mula sa tuyong lupa, hanapin ang tanawan at tingnan ang labasan bago lumangoy.",
+        "Bumalik sa minarkahang daan at ligpitin ang mga gamit malayo sa gilid."
+      ],
+      "faq": [
+        [
+          "Pareho ba ang paghahanda para sa pagtingin at paglangoy?",
+          "Sabihin sa kawani kung ano ang balak gawin upang maipaliwanag nila ang kaukulang tuntunin ng ordinansa."
+        ],
+        [
+          "Iisang tiket ba para sa Cabagnow at Combento?",
+          "Magkaibang lugar ang mga ito. Alamin ang pagpasok sa bawat isa."
+        ]
+      ],
+      "hoursShort": "Pagtingin sa liwanag at pagpasok sa pool",
+      "highlight": "Hindi pantay na gilid na apog, mga pader na malilim at tubig sa ibaba.",
+      "notice": "Huwag tumalon mula sa gilid. Dumaan lamang sa pinapayagang pasukan at alamin ang pag-ahon bago lumusong.",
+      "address": "Barangay Bacong, Anda, Bohol"
+    }
+  },
+  "combento-cave-pool": {
+    "type": "pool",
+    "en": {
+      "tagline": "A separate Anda pool tucked between limestone and water",
+      "hours": "Make this a daylight stop and check the current approach with Anda Tourism before a visit after rain.",
+      "fees": "Check Combento’s own admission and water-use arrangements. A payment at another Anda pool does not settle the visit here.",
+      "advice": "Keep hands free on wet rock. Leave a gap at the pool edge so others can enter and exit comfortably.",
+      "stay": "Anda town is convenient when visiting several pools at different times. Leave the overnight location separate from the drop-off at each pool.",
+      "steps": [
+        "Give your driver the Combento name explicitly.",
+        "Use the dry approach first to see where limestone meets the pool.",
+        "Follow the route back to the agreed pickup without climbing over the rim."
+      ],
+      "faq": [
+        [
+          "Do I need footwear for the dry part as well?",
+          "Yes. The approach can have uneven limestone, so wear shoes with grip before reaching the water."
+        ],
+        [
+          "Can a driver wait at the pool itself?",
+          "Arrange a pickup at the public vehicle approach rather than asking a vehicle to continue to the water."
+        ]
+      ],
+      "hoursShort": "Daylight viewing and pool access",
+      "highlight": "The low overhanging rock and shifting reflections in the pool.",
+      "notice": "Avoid jumping from the rim. Only enter via the approved route, and know how to exit before getting in.",
+      "address": "Anda, Bohol"
+    },
+    "fil": {
+      "tagline": "Hiwalay na pool sa Anda na napapaligiran ng apog",
+      "hours": "Bumisita habang maliwanag at itanong sa turismo ng Anda ang daan pagkatapos umulan.",
+      "fees": "Alamin ang sariling bayad at patakaran sa tubig ng Combento. Hiwalay ang bayad sa ibang pool sa Anda.",
+      "advice": "Panatilihing malaya ang mga kamay sa basang bato. Magbigay ng puwang sa gilid upang makalusong at makaahon ang iba.",
+      "stay": "Maginhawa ang kabayanan ng Anda kung iba-iba ang oras ng pagpunta sa mga pool. Huwag gamitin ang address ng tuluyan bilang babaan sa bawat pool.",
+      "steps": [
+        "Banggitin sa drayber ang pangalang Combento.",
+        "Unahin ang tuyong daan upang makita ang pinagtagpuan ng apog at tubig.",
+        "Bumalik sa sunduan nang hindi umaakyat sa gilid ng pool."
+      ],
+      "faq": [
+        [
+          "Kailangan ba ng sapatos kahit sa tuyong daan?",
+          "Oo. May hindi pantay na bato sa daan, kaya magsuot ng sapatos na may kapit bago marating ang tubig."
+        ],
+        [
+          "Puwede bang maghintay ang drayber sa mismong pool?",
+          "Magtakda ng sundo sa pampublikong daan ng sasakyan sa halip na papuntahin ito sa tabi ng tubig."
+        ]
+      ],
+      "hoursShort": "Pagtingin sa liwanag at pagpasok sa pool",
+      "highlight": "Mababang nakausling bato at nagbabagong repleksiyon sa pool.",
+      "notice": "Huwag tumalon mula sa gilid. Dumaan lamang sa pinapayagang pasukan at alamin ang pag-ahon bago lumusong.",
+      "address": "Anda, Bohol"
+    }
+  },
+  "princess-manan-aw-cave": {
+    "type": "cave",
+    "en": {
+      "tagline": "A guided limestone chamber in the Cagongcagong cave system",
+      "hours": "Arrange the time through Alicia Tourism and work around the authorized guide’s entry slot and conditions in the cave.",
+      "fees": "Ask what the visit includes for guiding, lights and protective equipment before paying. Plan the ridge park as a separate trip.",
+      "advice": "Use the guide’s equipment briefing and keep your hands off the formations. Tell the guide if anyone is uncomfortable in a closed space.",
+      "stay": "Use Alicia as your base for an early guide meeting or for adding the ridge walk on another day.",
+      "steps": [
+        "Meet your guide in Cagongcagong and check equipment at the entrance.",
+        "Follow the named route and pause where the guide can point out the floor and ceiling formations.",
+        "Turn back with the group and return all issued gear before leaving."
+      ],
+      "faq": [
+        [
+          "Is a phone flashlight enough for the visit?",
+          "Use the light specified by the guide and keep your hands free on the trail. Carry a phone as backup or for photos."
+        ],
+        [
+          "Can I enter a neighbouring cave if this one is closed?",
+          "Ask for another approved activity through Alicia Tourism. Each opening has its own access and guide arrangements."
+        ]
+      ],
+      "hoursShort": "Arrange a visit with an authorized guide",
+      "highlight": "Eroded limestone passages and formations built by mineral drips.",
+      "notice": "Enter with the authorized guide, keep the group within sight, and leave rocks, wildlife and archaeological material untouched.",
+      "address": "Cagongcagong, Alicia, Bohol"
+    },
+    "fil": {
+      "tagline": "Yungib na apog na may gabay sa sistema ng Cagongcagong",
+      "hours": "Itakda ang oras sa turismo ng Alicia at sundin ang oras ng gabay at kondisyon ng yungib.",
+      "fees": "Alamin kung kasama sa bayad ang gabay, ilaw at kagamitang pangkaligtasan. Hiwalay na biyahe ang parke sa gulod.",
+      "advice": "Sundin ang tagubilin tungkol sa kagamitan at huwag hawakan ang mga pormasyon. Sabihin sa gabay kung may hindi komportable sa masikip na lugar.",
+      "stay": "Mamalagi sa Alicia para sa maagang tagpuan ng gabay o sa hiwalay na araw ng paglalakad sa gulod.",
+      "steps": [
+        "Makipagkita sa gabay sa Cagongcagong at suriin ang kagamitan sa pasukan.",
+        "Sundan ang ruta at huminto kung saan maituturo ang mga pormasyon sa sahig at kisame.",
+        "Bumalik kasama ng grupo at isauli ang kagamitan bago umalis."
+      ],
+      "faq": [
+        [
+          "Sapat ba ang ilaw ng telepono?",
+          "Gamitin ang ilaw na itinakda ng gabay at panatilihing malaya ang kamay. Gamitin ang telepono bilang reserba o panglitrato."
+        ],
+        [
+          "Puwede bang pumasok sa katabing yungib kung sarado ito?",
+          "Magtanong sa turismo ng Alicia tungkol sa ibang pinapayagang aktibidad. May sariling patakaran at gabay ang bawat bungad."
+        ]
+      ],
+      "hoursShort": "Pagbisitang may awtorisadong gabay",
+      "highlight": "Mga daang inukit ng tubig sa apog at pormasyong naipon mula sa patak na may mineral.",
+      "notice": "Pumasok kasama ng awtorisadong gabay, huwag mawalay sa grupo at huwag galawin ang bato, hayop o kagamitang pangkasaysayan.",
+      "address": "Cagongcagong, Alicia, Bohol"
+    }
+  },
+  "alicia-panoramic-park": {
+    "type": "ridge",
+    "en": {
+      "tagline": "Cogon ridges and a wide eastern Bohol horizon",
+      "hours": "Use your guide’s agreed start time and ask which ridge route is open before planning a dawn departure.",
+      "fees": "Ask for a breakdown of the registration, guide and vehicle amounts. A tour package and park admission are different items.",
+      "advice": "Carry water and sun cover and agree on a turnaround. Choose the allowed lower viewpoint if strong wind makes the ridge unsuitable.",
+      "stay": "Stay in Alicia before an early guide meeting. Set your ride the previous evening rather than relying on a last-minute transfer to Cambaol.",
+      "steps": [
+        "Check in at the guide’s meeting point in Cambaol.",
+        "Climb at a steady pace to an approved shoulder with views of several ridges.",
+        "Turn at the agreed point and return to the registration area with the guide."
+      ],
+      "faq": [
+        [
+          "What should I ask before planning sunrise?",
+          "Ask about the first permitted start, the meeting place and whether the guide supplies a light or asks you to bring one."
+        ],
+        [
+          "How can I keep the day manageable if I hike slowly?",
+          "Give the guide your walking pace and ask for a shorter approved route. Keep the rest of the day flexible."
+        ]
+      ],
+      "hoursShort": "Start time arranged with the guide",
+      "highlight": "Grassy shoulders, overlapping ridges and views over Cambaol.",
+      "notice": "Keep to the approved ridge line and follow the guide’s turnaround instructions before weather or visibility deteriorates.",
+      "address": "Barangay Cambaol, Alicia, Bohol"
+    },
+    "fil": {
+      "tagline": "Mga gulod na may kugon at malawak na tanaw sa silangan ng Bohol",
+      "hours": "Sundin ang napagkasunduang oras sa gabay at alamin kung aling ruta ang bukas bago bumiyahe nang madaling araw.",
+      "fees": "Hingin nang hiwalay ang bayad sa pagpaparehistro, gabay at sasakyan. Magkaiba ang bayad sa package at pagpasok sa parke.",
+      "advice": "Magdala ng tubig at panangga sa araw at magkasundo kung saan babalik. Gumamit ng pinapayagang mababang tanawan kung malakas ang hangin.",
+      "stay": "Mamalagi sa Alicia bago ang maagang tagpuan. Ayusin ang sakay sa gabi bago bumiyahe sa halip na maghanap agad ng sasakyan papuntang Cambaol.",
+      "steps": [
+        "Magparehistro sa tagpuan ng gabay sa Cambaol.",
+        "Umakyat nang tuloy-tuloy hanggang sa pinapayagang bahagi na tanaw ang magkakasunod na gulod.",
+        "Bumalik sa napagkasunduang puwesto at sundan ang gabay pabalik sa pagpaparehistro."
+      ],
+      "faq": [
+        [
+          "Ano ang itatanong bago magplano para sa pagsikat ng araw?",
+          "Alamin ang unang pinapayagang oras, tagpuan at kung nagbibigay ang gabay ng ilaw o kailangang magdala."
+        ],
+        [
+          "Paano magplano kung mabagal ako maglakad?",
+          "Sabihin sa gabay ang iyong bilis at itanong ang mas maikling pinapayagang ruta. Huwag siksikin ang iskedyul."
+        ]
+      ],
+      "hoursShort": "Oras na itinakda ng gabay",
+      "highlight": "Mga bahaging may kugon, magkakapatong na gulod sa tanaw at malawak na pagtanaw sa Cambaol.",
+      "notice": "Manatili sa pinapayagang ruta sa gulod at sundin ang tagubilin kung kailan babalik bago lumala ang panahon o lumabo ang tanaw.",
+      "address": "Barangay Cambaol, Alicia, Bohol"
+    }
+  },
+  "inabanga-rupture-site": {
+    "type": "geology",
+    "en": {
+      "tagline": "A visible step in the land left by the 2013 earthquake",
+      "hours": "Use a daylight stop and ask Inabanga Tourism for the available public viewpoint.",
+      "fees": "Ask the municipal tourism office about a guided interpretation if you want more than a roadside view. Use only the approved public approach.",
+      "advice": "Keep off the exposed face and adjoining farmland. Step away if the ground is wet or traffic leaves no safe room to stand.",
+      "stay": "Use Inabanga for a short geology visit, or Loon if the next day focuses on the earthquake’s coastal effects.",
+      "steps": [
+        "Check the drop-off with the municipal contact.",
+        "View the break from the allowed side and use fields or trees to judge the scale.",
+        "Return to the vehicle without following the fracture across private land."
+      ],
+      "faq": [
+        [
+          "Is the rupture the same thing as a landslide?",
+          "The geopark identifies this as a ground rupture from the earthquake. Compare the relative height on each side from a safe viewpoint."
+        ],
+        [
+          "What is the simplest companion stop for understanding the quake?",
+          "Compare Loon Coral Garden, a coastal terrace uplifted by the same event, as a separate visit."
+        ]
+      ],
+      "hoursShort": "Daylight viewing from public ground",
+      "highlight": "An abrupt change in ground level visible in the inland landscape.",
+      "notice": "Leave the exposure intact. Maintain a clear gap from traffic, private boundaries and loose material.",
+      "address": "Inabanga, Bohol"
+    },
+    "fil": {
+      "tagline": "Nakikitang pagbabago ng taas ng lupang iniwan ng lindol noong 2013",
+      "hours": "Pumunta habang maliwanag at itanong sa turismo ng Inabanga ang bukas na pampublikong tanawan.",
+      "fees": "Magtanong sa turismo ng bayan tungkol sa gabay kung nais ng mas detalyadong pagtingin. Gamitin lamang ang pinapayagang pampublikong daan.",
+      "advice": "Lumayo sa lantad na gilid at katabing sakahan. Umalis kung basa ang lupa o walang ligtas na puwesto dahil sa trapiko.",
+      "stay": "Pumili ng Inabanga para sa maikling pagtingin sa bitak o Loon kung baybayin naman ang susunod na hinto.",
+      "steps": [
+        "Tiyakin ang babaan sa tanggapan ng bayan.",
+        "Tingnan ang bitak mula sa pinapayagang panig at ihambing sa mga bukid o puno ang sukat.",
+        "Bumalik sa sasakyan nang hindi sumusunod sa bitak papasok sa pribadong lupa."
+      ],
+      "faq": [
+        [
+          "Pareho ba ang bitak at pagguho ng lupa?",
+          "Tinutukoy ito ng geopark bilang bitak mula sa lindol. Ihambing ang taas sa magkabilang panig mula sa ligtas na tanawan."
+        ],
+        [
+          "Anong ibang hinto ang makatutulong upang maunawaan ang lindol?",
+          "Ihambing sa Coral Garden ng Loon, na nakaangat dahil sa parehong lindol. Hiwalay ang pagbisita roon."
+        ]
+      ],
+      "hoursShort": "Tanaw mula sa pampublikong daan habang maliwanag",
+      "highlight": "Biglang pagbabago ng taas ng lupa na makikita sa tanawin sa loob ng isla.",
+      "notice": "Huwag galawin ang nakalitaw na bato. Lumayo sa trapiko, hangganan ng pribadong lupa at nakaluwag na lupa o bato.",
+      "address": "Inabanga, Bohol"
+    }
+  },
+  "batungay-cave": {
+    "type": "cave",
+    "en": {
+      "tagline": "A northern cave with rock chambers and underground pools",
+      "hours": "Arrange the visit with Trinidad Tourism to get an authorized guide, meeting time and permitted route.",
+      "fees": "Ask the local contact for guiding and equipment costs separately. Include your return ride in the day’s budget.",
+      "advice": "Tell the guide about trouble on wet ground or in narrow spaces. Follow any restrictions around places with cultural uses.",
+      "stay": "Use Trinidad as a base if the guide meeting is early. A longer approach from another town works better after setting a fixed pickup.",
+      "steps": [
+        "Meet the guide and check your lights and footwear.",
+        "Follow the approved dry walking line and stop where staff direct you to view formations.",
+        "Return as one group without using the pools as a shortcut."
+      ],
+      "faq": [
+        [
+          "Should I bring a change of clothes?",
+          "Pack a dry layer for the ride back and ask the guide whether the approved route stays dry."
+        ],
+        [
+          "What if part of the cave is used for a local tradition?",
+          "Stay in areas the guide opens for visitors and ask before photographing anything connected with the traditional use."
+        ]
+      ],
+      "hoursShort": "Arrange a visit with an authorized guide",
+      "highlight": "Uneven ceilings, underground water and places with traditional uses.",
+      "notice": "Enter with the authorized guide, keep the group within sight, and leave rocks, wildlife and archaeological material untouched.",
+      "address": "Trinidad, Bohol"
+    },
+    "fil": {
+      "tagline": "Yungib sa hilaga na may mga silid na bato at pool sa ilalim ng lupa",
+      "hours": "Ayusin ang pagbisita sa turismo ng Trinidad upang malaman ang awtorisadong gabay, oras ng tagpuan at pinapayagang ruta.",
+      "fees": "Itanong nang hiwalay ang bayad sa gabay at kagamitan. Isama sa badyet ang sakay pauwi.",
+      "advice": "Sabihin sa gabay kung may nahihirapan sa basa o makipot na lugar. Sundin ang patakaran sa mga bahaging ginagamit para sa tradisyon.",
+      "stay": "Mamalagi sa Trinidad kung maaga ang tagpuan. Kung manggagaling sa ibang bayan, mas mabuting magtakda muna ng oras ng sundo.",
+      "steps": [
+        "Makipagkita sa gabay at suriin ang ilaw at sapatos.",
+        "Sundan ang pinapayagang tuyong daan at huminto sa itinurong puwesto upang makita ang bato.",
+        "Bumalik bilang isang grupo nang hindi dumaraan sa mga pool."
+      ],
+      "faq": [
+        [
+          "Dapat ba akong magdala ng pamalit?",
+          "Magdala ng tuyong kasuotan para sa biyahe pauwi at alamin sa gabay kung tuyo ang aprubadong ruta."
+        ],
+        [
+          "Paano kung ginagamit sa tradisyon ang isang bahagi?",
+          "Manatili sa bahaging binuksan ng gabay para sa bisita at magpaalam bago kunan ang anumang kaugnay ng tradisyon."
+        ]
+      ],
+      "hoursShort": "Pagbisitang may awtorisadong gabay",
+      "highlight": "Hindi pantay na kisame, tubig sa ilalim ng lupa at mga bahaging ginagamit sa tradisyon.",
+      "notice": "Pumasok kasama ng awtorisadong gabay, huwag mawalay sa grupo at huwag galawin ang bato, hayop o kagamitang pangkasaysayan.",
+      "address": "Trinidad, Bohol"
+    }
+  },
+  "lamanok-point": {
+    "type": "heritage",
+    "en": {
+      "tagline": "A limestone shore with fossil traces and burial heritage",
+      "hours": "Book the time through an Anda heritage guide and plan around the agreed crossing and tide window.",
+      "fees": "Ask for separate details for guiding, crossing and site admission. Take the name of the confirmed Badiang meeting point with you.",
+      "advice": "Wear shoes that grip limestone and keep both hands free when boarding. Let the guide set limits around artifacts and burial areas.",
+      "stay": "Stay in Anda if your departure is fixed by the tide. Treat a Candijay waterfall visit as a separate block later in the day or the following day.",
+      "steps": [
+        "Check with the guide at the Badiang meeting point and agree on the return crossing.",
+        "See the shoreline features from the authorized route before entering any area associated with burials.",
+        "Come back with the guide at the agreed tide and board from the designated point."
+      ],
+      "faq": [
+        [
+          "Is a tight connection after the guided visit a good idea?",
+          "Leave a buffer after the return crossing. The agreed tide window and boarding procedure take priority over a later booking."
+        ],
+        [
+          "Can the fossil stop be separated from the burial visit?",
+          "Ask the guide about a permitted shoreline-only route if someone wishes to stay out of the burial areas."
+        ]
+      ],
+      "hoursShort": "Guided visit timed to the tide",
+      "highlight": "Shells in limestone, tidal notches and traces of earlier inhabitants.",
+      "notice": "Keep objects where they lie and ask the guide before photographing any burial site or traditional object.",
+      "address": "Badiang, Anda, Bohol"
+    },
+    "fil": {
+      "tagline": "Baybaying apog na may bakas ng fossil at mga sinaunang libingan",
+      "hours": "Itakda ang oras sa gabay ng pamanang lugar sa Anda at sundin ang napagkasunduang tawid at oras ng taib.",
+      "fees": "Hingin nang hiwalay ang detalye ng gabay, tawid at bayad sa lugar. Itabi ang pangalan ng kumpirmadong tagpuan sa Badiang.",
+      "advice": "Magsuot ng sapatos na may kapit sa apog at panatilihing malaya ang dalawang kamay sa pagsakay. Sundin ang gabay tungkol sa mga kagamitan at libingan.",
+      "stay": "Mamalagi sa Anda kung nakabatay sa taib ang pag-alis. Maglaan ng hiwalay na oras o araw para sa talon sa Candijay.",
+      "steps": [
+        "Makipagkita sa gabay sa Badiang at itakda ang pabalik na tawid.",
+        "Tingnan ang baybayin mula sa pinapayagang daan bago lumapit sa lugar ng libingan.",
+        "Bumalik kasama ng gabay sa napagkasunduang oras at sumakay sa itinakdang puwesto."
+      ],
+      "faq": [
+        [
+          "Mainam bang magtakda agad ng kasunod na sakay?",
+          "Maglaan ng palugit pagkatapos tumawid pabalik. Unahin ang napagkasunduang oras ng tubig at pagsakay kaysa sa kasunod na reserbasyon."
+        ],
+        [
+          "Puwede bang tingnan ang fossil nang hindi pumupunta sa libingan?",
+          "Itanong sa gabay kung may pinapayagang ruta sa baybayin lamang kung may gustong lumayo sa libingan."
+        ]
+      ],
+      "hoursShort": "Ginagabayang pagbisita ayon sa taib",
+      "highlight": "Kabibeng nakabaon sa apog, mga uka ng taib at bakas ng sinaunang nanirahan.",
+      "notice": "Huwag galawin ang mga bagay at magpaalam sa gabay bago kunan ang libingan o kagamitang ginagamit sa tradisyon.",
+      "address": "Badiang, Anda, Bohol"
+    }
+  },
+  "loay-sandugo-site": {
+    "type": "marker",
+    "en": {
+      "tagline": "A coastal marker linked to the 1565 Sandugo",
+      "hours": "Make the marker a daylight stop. Ask Loay Tourism for public access and whether commemorative events affect the approach.",
+      "fees": "Use Loay Tourism for any guided interpretation or related event charges. The Tagbilaran monument belongs to a different stop.",
+      "advice": "Choose a safe drop-off. Read the marker from the public approach and stay clear of the road edge while photographing.",
+      "stay": "Stay in Loay or Loboc for several stops along this stretch. Tagbilaran suits a separate visit to the Friendship Park monument.",
+      "steps": [
+        "Begin at the public Hinawanan approach.",
+        "Read the marker before viewing the figures with the bay in view.",
+        "Return to the agreed pickup instead of trying to reach the waterline."
+      ],
+      "faq": [
+        [
+          "Can I see the historical account without taking a boat?",
+          "Yes. The public marker is the land stop for reading about the event and its bay setting."
+        ],
+        [
+          "Why does the route not point to Friendship Park?",
+          "That park is in Tagbilaran. For this site enter Loay Blood Compact Site and Hinawanan Bay."
+        ]
+      ],
+      "hoursShort": "Daylight visit to the marker",
+      "highlight": "The historical marker, commemorative figures and Hinawanan Bay.",
+      "notice": "Read the marker from public ground and keep the roadside clear. Leave displays and commemorative objects in place.",
+      "address": "Hinawanan Bay, Loay, Bohol"
+    },
+    "fil": {
+      "tagline": "Pananda sa baybayin na kaugnay ng Sandugo noong 1565",
+      "hours": "Tingnan ang pananda habang maliwanag. Itanong sa turismo ng Loay ang pagpasok at kung may paggunita na nakaaapekto sa daan.",
+      "fees": "Magtanong sa turismo ng Loay tungkol sa gabay o bayad sa kaugnay na pagtitipon. Hiwalay na hinto ang bantayog sa Tagbilaran.",
+      "advice": "Pumili ng ligtas na babaan. Basahin ang pananda mula sa pampublikong daan at lumayo sa gilid ng kalsada habang naglilitrato.",
+      "stay": "Mamalagi sa Loay o Loboc para sa ilang hinto sa bahaging ito. Maginhawa ang Tagbilaran para sa hiwalay na pagtingin sa bantayog sa Friendship Park.",
+      "steps": [
+        "Magsimula sa pampublikong daan sa Hinawanan.",
+        "Basahin ang pananda bago tingnan ang mga rebulto at look.",
+        "Bumalik sa sunduan sa halip na tumuloy sa gilid ng tubig."
+      ],
+      "faq": [
+        [
+          "Malalaman ba ang kasaysayan nang hindi sumasakay ng bangka?",
+          "Oo. Nasa lupa ang pampublikong panandang nagpapaliwanag sa pangyayari at sa look."
+        ],
+        [
+          "Bakit hindi sa Friendship Park ang ruta?",
+          "Nasa Tagbilaran ang parkeng iyon. Para rito, gamitin ang Loay Blood Compact Site at Hinawanan Bay."
+        ]
+      ],
+      "hoursShort": "Pagtingin sa pananda habang maliwanag",
+      "highlight": "Panandang pangkasaysayan, mga rebulto at Look ng Hinawanan.",
+      "notice": "Basahin ang pananda mula sa pampublikong lugar at panatilihing maluwag ang kalsada. Huwag galawin ang mga nakadispley o gamit sa paggunita.",
+      "address": "Look ng Hinawanan, Loay, Bohol"
+    }
+  },
+  "rajah-sikatuna-protected-landscape": {
+    "type": "forest",
+    "en": {
+      "tagline": "Protected inland forest where limestone shapes trails and habitats",
+      "hours": "Agree on the registration and return times with DENR protected-area staff before leaving for a walk.",
+      "fees": "Ask which activity requires registration, a guide or a fee, and whether equipment is supplied. Treat the roadside forest as a separate stop.",
+      "advice": "Wear closed shoes and carry your own water. For birdwatching use binoculars and listen before moving on.",
+      "stay": "Bilar is a useful base for a morning walk. Loboc is convenient if you are continuing south and can arrange a morning ride to registration.",
+      "steps": [
+        "Register at the entry named by protected-area staff.",
+        "Follow the permitted forest walk and pause where the trail allows quiet observation.",
+        "Leave by the route agreed at check-in and check out with staff if requested."
+      ],
+      "faq": [
+        [
+          "Can I spend the whole visit looking for birds?",
+          "Tell the guide that observation is the priority and choose a walk with time for quiet stops instead of aiming for distance."
+        ],
+        [
+          "Where do I go if my map pin shows only the reserve boundary?",
+          "Ask for the active Bilar registration point. A protected-landscape pin can mark a wide area rather than a usable entrance."
+        ]
+      ],
+      "hoursShort": "Register with protected-area staff",
+      "highlight": "Limestone forest, bird habitat and the watershed around the trails.",
+      "notice": "Use permitted routes and keep wildlife wild. Avoid feeding animals or playing calls to draw birds closer.",
+      "address": "Bilar visitor approach, Bohol"
+    },
+    "fil": {
+      "tagline": "Protektadong kagubatan sa loob ng isla na hinubog ng apog",
+      "hours": "Itakda sa kawani ng DENR ang oras ng pagpaparehistro at pagbabalik bago maglakad.",
+      "fees": "Itanong kung aling aktibidad ang nangangailangan ng pagpaparehistro, gabay o bayad at kung may kagamitan. Hiwalay na hinto ang kagubatan sa kalsada.",
+      "advice": "Magsuot ng saradong sapatos at magdala ng sariling tubig. Para sa pagmamasid ng ibon, gumamit ng binocular at makinig bago magpatuloy.",
+      "stay": "Mainam na base ang Bilar para sa lakad sa umaga. Maginhawa ang Loboc kung tutuloy patimog at makapag-aayos ng maagang sakay sa pagpaparehistro.",
+      "steps": [
+        "Magparehistro sa pasukang itinuro ng kawani.",
+        "Sundan ang pinapayagang landas at huminto kung saan puwedeng magmasid nang tahimik.",
+        "Lumabas sa napagkasunduang ruta at magpaalam kung hinihingi ng kawani."
+      ],
+      "faq": [
+        [
+          "Puwede bang ituon ang buong pagbisita sa mga ibon?",
+          "Sabihin sa gabay na pagmamasid ang prayoridad at pumili ng lakad na may oras sa tahimik na hinto sa halip na malayong ruta."
+        ],
+        [
+          "Saan pupunta kung hangganan lang ng reserba ang nasa mapa?",
+          "Hingin ang kasalukuyang lugar ng pagpaparehistro sa Bilar. Malawak na lugar ang maaaring tinutukoy ng pin, sa halip na pasukan."
+        ]
+      ],
+      "hoursShort": "Magparehistro sa kawani ng protektadong lugar",
+      "highlight": "Kagubatan sa apog, tirahan ng mga ibon at pinagmumulan ng tubig sa paligid ng mga landas.",
+      "notice": "Gumamit ng pinapayagang mga ruta. Huwag pakainin ang mga hayop o magpatugtog ng tawag upang lumapit ang mga ibon.",
+      "address": "Daan para sa mga bisita sa Bilar, Bohol"
+    }
+  },
+  "balicasag-island": {
+    "type": "island",
+    "en": {
+      "tagline": "A reef-fringed island reached by boat from Panglao",
+      "hours": "Use the departure and return slots agreed with the authorized operator. Follow their decision about sea conditions on the day.",
+      "fees": "Ask for an itemized quote for the boat, approved marine activity, gear, guide and any environmental or local charges.",
+      "advice": "Wear a properly fitted life jacket and keep clear of the reef with fins and camera equipment. Agree on a dry option before boarding if someone plans to stay out of the water.",
+      "stay": "Stay on Panglao near your operator’s actual boarding area. Confirm transport from your accommodation when arranging an early boat.",
+      "steps": [
+        "Meet the crew at the confirmed Panglao pier and review the booking inclusions.",
+        "On arrival, join only the approved shore or reef activity and follow its boundaries.",
+        "Return to the assigned landing and check in with the crew before the ride back."
+      ],
+      "faq": [
+        [
+          "What should I confirm if a package just says island hopping?",
+          "Ask whether it names Balicasag as a stop and lists the activity, meeting pier and return time as separate items."
+        ],
+        [
+          "Can my group split between diving and a shore visit?",
+          "Ask the operator before booking. Agree on separate activity requirements and a common meeting time for the return boat."
+        ]
+      ],
+      "hoursShort": "Arrange a boat departure and return",
+      "highlight": "A ring of shallow water around the island and marine life by the reef.",
+      "notice": "Use the designated entry and exit from the water. Keep your feet, fins and equipment clear of coral and give wildlife room to surface.",
+      "address": "Balicasag Island, municipality of Panglao, Bohol"
+    },
+    "fil": {
+      "tagline": "Islang napalilibutan ng bahura at nararating sa bangka mula sa Panglao",
+      "hours": "Sundin ang oras ng alis at balik na itinakda ng awtorisadong operator at ang pasiya nila tungkol sa kondisyon ng dagat.",
+      "fees": "Hingin ang hiwalay na halaga ng bangka, pinapayagang aktibidad, kagamitan, gabay at anumang lokal o pangkalikasang bayad.",
+      "advice": "Magsuot ng tamang salbabida at ilayo sa bahura ang palikpik at kamera. Pag-usapan bago sumakay ang gagawin ng sinumang mananatili sa labas ng tubig.",
+      "stay": "Mamalagi sa Panglao malapit sa mismong sakayan ng operator. Isaayos ang sakay mula sa tuluyan kung maaga ang bangka.",
+      "steps": [
+        "Makipagkita sa tripulante sa kumpirmadong pantalan sa Panglao at repasuhin ang kasama sa reserbasyon.",
+        "Sa pagdating, sumali lamang sa pinapayagang aktibidad sa dalampasigan o bahura.",
+        "Bumalik sa itinakdang daungan at magpaalam sa tripulante bago ang biyahe pauwi."
+      ],
+      "faq": [
+        [
+          "Ano ang itatanong kung island hopping lang ang nakasulat?",
+          "Itanong kung nakapangalan ang Balicasag, aktibidad, pantalan at oras ng pagbabalik."
+        ],
+        [
+          "Puwede bang magkahiwalay ang sisid at mananatili sa pampang?",
+          "Itanong sa operator bago magpareserba. Pagkasunduan ang kailangang ayusin sa bawat aktibidad at ang oras ng tagpuan para sa bangka pauwi."
+        ]
+      ],
+      "hoursShort": "Isaayos ang alis at balik ng bangka",
+      "highlight": "Mababaw na tubig sa paligid ng isla at yamang-dagat sa bahura.",
+      "notice": "Gamitin ang itinalagang pasukan at labasan sa tubig. Ilayo ang mga paa, palikpik at kagamitan sa korales at bigyan ng puwang ang mga hayop na umaahon.",
+      "address": "Isla ng Balicasag, bayan ng Panglao, Bohol"
+    }
+  },
+  "banacon-island-mangrove-forest": {
+    "type": "mangrove",
+    "en": {
+      "tagline": "Mangrove channels and tidal flats in Getafe’s forest reserve",
+      "hours": "Use Getafe Tourism to arrange a permitted boat time. The crew sets the route and any landing around the tide.",
+      "fees": "Ask about the boat rate, any guide fee and whether an authorized landing is included. Confirm the price of the return trip before leaving mainland Getafe.",
+      "advice": "Wear a life jacket and carry sun cover and water. Stay on the boat or the authorized landing rather than walking into soft mud or root beds.",
+      "stay": "Getafe works well for an early departure near the port. Set your ride back from the landing if staying elsewhere on the north coast.",
+      "steps": [
+        "Find the mainland boarding point agreed with Getafe Tourism.",
+        "Follow the crew into permitted channels and look for the roots as water levels change.",
+        "Return in the agreed tide window and use the named pickup on the mainland."
+      ],
+      "faq": [
+        [
+          "Can I plan to land on whichever bank is closest?",
+          "Use only a landing approved by the crew and local authorities. Much of the shore is soft mud or habitat."
+        ],
+        [
+          "Should I book another transfer immediately after the boat ride?",
+          "Leave a buffer for the tide-dependent return and meet your road transfer at the named mainland point."
+        ]
+      ],
+      "hoursShort": "Boat times follow the tide",
+      "highlight": "Mangrove roots, narrow boat channels and tidal mudflats.",
+      "notice": "Follow the boat crew’s instructions around channels and landings. Keep feet and paddles away from exposed roots.",
+      "address": "Banacon Island, Getafe, Bohol"
+    },
+    "fil": {
+      "tagline": "Mga kanal ng bakawan at latian sa reserba ng Getafe",
+      "hours": "Ayusin ang pinapayagang oras ng bangka sa turismo ng Getafe. Itinatakda ng tripulante ang daan at daungan ayon sa taib.",
+      "fees": "Itanong ang halaga ng bangka, gabay at kung kasama ang awtorisadong daungan. Tiyakin ang bayad sa balikan bago umalis sa Getafe.",
+      "advice": "Magsuot ng salbabida at magdala ng panangga sa araw at tubig. Manatili sa bangka o pinapayagang daungan sa halip na lumakad sa putik o ugat.",
+      "stay": "Maginhawa ang Getafe kung maaga ang alis malapit sa pantalan. Magtakda ng sundo sa daungan kung sa ibang bahagi ng hilagang baybayin mamamalagi.",
+      "steps": [
+        "Hanapin ang sakayang napagkasunduan sa turismo ng Getafe.",
+        "Sundan ang tripulante sa pinapayagang kanal at pansinin ang mga ugat habang nagbabago ang taas ng tubig.",
+        "Bumalik sa itinakdang oras ng taib at pumunta sa napagkasunduang sunduan."
+      ],
+      "faq": [
+        [
+          "Puwede ba akong dumaong sa pinakamalapit na pampang?",
+          "Gamitin lamang ang daungang pinapayagan ng tripulante at lokal na pamahalaan. Maraming bahagi ang malambot na putik o tirahan ng mga hayop."
+        ],
+        [
+          "Dapat bang magreserba agad ng kasunod na sasakyan?",
+          "Maglaan ng palugit para sa pabalik na biyahe na nakabatay sa taib. Magpasundo sa napagkasunduang lugar sa pangunahing isla."
+        ]
+      ],
+      "hoursShort": "Ayon sa taib ang oras ng bangka",
+      "highlight": "Mga ugat ng bakawan, makikitid na kanal ng bangka at putikang inaabot ng taib.",
+      "notice": "Sundin ang tripulante sa kanal at daungan. Ilayo ang paa at sagwan sa nakalitaw na ugat.",
+      "address": "Isla ng Banacon, Getafe, Bohol"
+    }
+  },
+  "alicia-schist-outcrop": {
+    "type": "geology",
+    "en": {
+      "tagline": "Thin rock planes exposed beside the Cayacay road",
+      "hours": "Choose bright daylight and ask Alicia Tourism for a safe public stopping point before setting off.",
+      "fees": "Ask whether a local guide can interpret the rock if you want a longer visit. Keep the public roadside stop separate from a ticketed ridge walk.",
+      "advice": "Stay well clear of moving traffic and loose rock. Use a photo or binoculars instead of approaching the cut.",
+      "stay": "Base in Alicia to see the outcrop, ridge park or cave on separate visits.",
+      "steps": [
+        "Get the approved stopping location for Cayacay.",
+        "From a protected spot look for repeated planes in the exposed rock.",
+        "Return to your vehicle without crossing a blind bend or disturbing the outcrop."
+      ],
+      "faq": [
+        [
+          "Does the hike into the ridge park pass this outcrop?",
+          "Plan separate destinations. The outcrop is in Cayacay and the park begins in Cambaol."
+        ],
+        [
+          "What should I do if no safe pull-off is available?",
+          "Continue driving and ask the town office for another safe way to see or learn about the rock. Do not stop in the traffic lane."
+        ]
+      ],
+      "hoursShort": "Daylight viewing from public ground",
+      "highlight": "Thin recurring planes in exposed rock on the side of the road.",
+      "notice": "Leave the exposure intact. Maintain a clear gap from traffic, private boundaries and loose material.",
+      "address": "Cayacay, Alicia, Bohol"
+    },
+    "fil": {
+      "tagline": "Maninipis na suson ng batong nakalitaw sa tabi ng kalsada sa Cayacay",
+      "hours": "Pumunta habang maliwanag at alamin sa turismo ng Alicia ang ligtas na hintuan bago umalis.",
+      "fees": "Magtanong tungkol sa gabay kung gusto ng mas mahabang pagbisita. Hiwalay sa tiket ng paglalakad sa gulod ang pampublikong hinto sa kalsada.",
+      "advice": "Lumayo sa trapiko at nakaluwag na bato. Gumamit ng larawan o binocular sa halip na lumapit sa hiwa.",
+      "stay": "Mamalagi sa Alicia kung bibisitahin nang hiwalay ang nakalitaw na bato, parke sa gulod o yungib.",
+      "steps": [
+        "Alamin ang pinapayagang hintuan sa Cayacay.",
+        "Mula sa ligtas na puwesto, hanapin ang paulit-ulit na suson sa lantad na bato.",
+        "Bumalik sa sasakyan nang hindi tumatawid sa delikadong kurbada o ginagalaw ang bato."
+      ],
+      "faq": [
+        [
+          "Madaanan ba ito sa pag-akyat sa parke ng gulod?",
+          "Magkaibang destinasyon ang mga ito. Nasa Cayacay ang bato at sa Cambaol nagsisimula ang parke."
+        ],
+        [
+          "Ano ang gagawin kung walang ligtas na hintuan?",
+          "Magpatuloy at magtanong sa tanggapan ng bayan kung may ibang ligtas na paraan upang makita o matutuhan ang tungkol sa bato. Huwag huminto sa linya ng trapiko."
+        ]
+      ],
+      "hoursShort": "Tanaw mula sa pampublikong daan habang maliwanag",
+      "highlight": "Paulit-ulit na maninipis na suson sa lantad na bato sa tabi ng kalsada.",
+      "notice": "Huwag galawin ang nakalitaw na bato. Lumayo sa trapiko, hangganan ng pribadong lupa at nakaluwag na lupa o bato.",
+      "address": "Cayacay, Alicia, Bohol"
+    }
+  },
+  "santa-monica-church-alburquerque": {
+    "type": "church",
+    "en": {
+      "tagline": "A historic church and convent joined by an arcaded passage",
+      "hours": "Ask Santa Monica Parish for a quiet interval between services when the nave is open to visitors.",
+      "fees": "Use the parish office for donations and any special arrangements for an interior or heritage visit.",
+      "advice": "Use indoor voices and avoid the entrance passage when people are gathering for Mass.",
+      "stay": "Tagbilaran and Loay are practical bases on either side of Alburquerque. Choose Loay when the day also includes Holy Trinity Church.",
+      "steps": [
+        "Begin facing the church from the public side of the plaza.",
+        "Follow the exterior toward the arches connecting to the convent.",
+        "If allowed, step inside and locate the ceiling paintings from the nave without disrupting services."
+      ],
+      "faq": [
+        [
+          "Can I see the connecting archway when the convent is closed?",
+          "Use the authorized exterior viewpoint between the buildings. Entry to the convent is separate from viewing the arches."
+        ],
+        [
+          "What can I ask the parish before bringing students?",
+          "Ask which parts are open to a group, how long they can spend inside and whether a service overlaps the visit."
+        ]
+      ],
+      "hoursShort": "Interior access around parish services",
+      "highlight": "An arcaded link to the convent and ceiling paintings attributed to Ray Francia.",
+      "notice": "Keep services and access routes clear. Ask parish staff before taking photos indoors or entering a side chapel.",
+      "address": "Tagbilaran East Road, Alburquerque, Bohol"
+    },
+    "fil": {
+      "tagline": "Makasaysayang simbahan at kumbento na magkadugtong sa mga arko",
+      "hours": "Itanong sa Parokya ng Santa Monica kung kailan bukas ang loob sa pagitan ng mga serbisyo.",
+      "fees": "Magtanong sa parokya tungkol sa donasyon at anumang kaayusan sa pagtingin sa loob o paglilibot.",
+      "advice": "Magsalita nang mahina at iwasang humarang sa pasukan kapag nagtitipon para sa misa.",
+      "stay": "Maginhawang base ang Tagbilaran at Loay sa magkabilang panig ng Alburquerque. Piliin ang Loay kung kasama ang Simbahan ng Santisima Trinidad.",
+      "steps": [
+        "Magsimula sa pampublikong bahagi ng liwasan na nakaharap sa simbahan.",
+        "Sundan ang labas patungo sa mga arko ng kumbento.",
+        "Kung pinapayagan, pumasok at tingnan ang mga pintura sa kisame nang hindi nakaaabala."
+      ],
+      "faq": [
+        [
+          "Makikita ba ang mga arko kung sarado ang kumbento?",
+          "Gamitin ang pinapayagang tanawan sa pagitan ng mga gusali. Hiwalay ang pagpasok sa kumbento sa pagtingin sa mga arko."
+        ],
+        [
+          "Ano ang itatanong bago magsama ng mga estudyante?",
+          "Itanong kung aling bahagi ang bukas sa grupo, gaano katagal maaaring manatili sa loob at kung may kasabay na serbisyo."
+        ]
+      ],
+      "hoursShort": "Pagpasok ayon sa oras ng parokya",
+      "highlight": "Mga arkong patungo sa kumbento at pintura sa kisame na gawa ni Ray Francia.",
+      "notice": "Huwag humarang sa mga serbisyo at daanan. Magpaalam bago kumuha ng larawan sa loob o pumasok sa kapilya sa gilid.",
+      "address": "Tagbilaran East Road, Alburquerque, Bohol"
+    }
+  },
+  "dauis-assumption-church": {
+    "type": "church",
+    "en": {
+      "tagline": "An Assumption shrine with a layered facade facing the plaza",
+      "hours": "Plan a visit between services with the Dauis shrine-parish. Use the plaza as your first stop when the nave is in use.",
+      "fees": "Ask at the parish about offerings and any hosted visit. Confirm which areas the visit covers before arranging a group.",
+      "advice": "Treat the paved forecourt as a shared access space and step aside when groups enter or leave.",
+      "stay": "Dauis works for a town-and-city itinerary that also uses bridges to Tagbilaran. Stay in Panglao town if your next morning begins there.",
+      "steps": [
+        "Alight at the approved plaza approach.",
+        "Take in the front and covered arches before asking parish staff about interior access.",
+        "Return to the plaza for the pickup rather than waiting in the passage."
+      ],
+      "faq": [
+        [
+          "What can a group see together without entering?",
+          "The approach from the plaza shows the arches and upper facade in one short exterior stop."
+        ],
+        [
+          "Do I use the island name or town name for pickup?",
+          "Give the driver Dauis town and the Assumption shrine. Panglao Island alone covers more than one municipality."
+        ]
+      ],
+      "hoursShort": "Interior access around parish services",
+      "highlight": "Arches at plaza level, a decorated upper front and the historic parish precinct.",
+      "notice": "Keep services and access routes clear. Ask parish staff before taking photos indoors or entering a side chapel.",
+      "address": "Dauis town center, Panglao Island, Bohol"
+    },
+    "fil": {
+      "tagline": "Dambana ng Mahal na Birhen na may mga arko sa tapat ng liwasan",
+      "hours": "Itakda ang pagbisita sa pagitan ng mga serbisyo sa parokya ng Dauis. Unahin ang liwasan kapag ginagamit ang loob ng simbahan.",
+      "fees": "Itanong sa parokya ang abuloy at ginagabayang pagbisita. Alamin muna kung aling bahagi ang kasama bago magsama ng grupo.",
+      "advice": "Magbigay-daan sa sementadong bakuran kapag may grupong papasok o lalabas.",
+      "stay": "Maginhawa ang Dauis kung isasabay ang Tagbilaran sa kabilang tulay. Pumili ng bayan ng Panglao kung doon ang unang hinto kinabukasan.",
+      "steps": [
+        "Bumaba sa pinapayagang daan sa liwasan.",
+        "Tingnan ang harapan at silong ng mga arko bago magtanong tungkol sa loob.",
+        "Bumalik sa liwasan para sa sundo sa halip na maghintay sa pasukan."
+      ],
+      "faq": [
+        [
+          "Ano ang makikita ng grupo nang hindi pumapasok?",
+          "Makikita mula sa liwasan ang mga arko at itaas na harapan sa isang maikling hinto."
+        ],
+        [
+          "Isla o bayan ba ang sasabihin sa sundo?",
+          "Sabihin ang bayan ng Dauis at dambana ng Assumption. Higit sa isang bayan ang saklaw ng Isla ng Panglao."
+        ]
+      ],
+      "hoursShort": "Pagpasok ayon sa oras ng parokya",
+      "highlight": "Mga arko sa antas ng liwasan, palamuti sa itaas at makasaysayang bakuran.",
+      "notice": "Huwag humarang sa mga serbisyo at daanan. Magpaalam bago kumuha ng larawan sa loob o pumasok sa kapilya sa gilid.",
+      "address": "Kabayanan ng Dauis, Isla ng Panglao, Bohol"
+    }
+  },
+  "dimiao-church": {
+    "type": "church",
+    "en": {
+      "tagline": "Paired towers and carved stone in a historic parish precinct",
+      "hours": "See the exterior during the day. Ask the parish about interior visits between services or community events.",
+      "fees": "Use the parish to ask about donations or guided access to areas inside the church grounds.",
+      "advice": "Take time to look at the carving at the center of the facade after seeing both towers together.",
+      "stay": "Choose Dimiao or Loay if the south coast churches are your priority. Valencia suits a route continuing farther east.",
+      "steps": [
+        "Find a safe stop on the parish side of the main road.",
+        "See the paired towers from the open approach and examine the center facade.",
+        "Ask what remains of the historic grounds can be viewed, then return to the drop-off."
+      ],
+      "faq": [
+        [
+          "What can I look for if the historic enclosure is hard to identify?",
+          "Start with the church’s visible stonework. Ask the parish which parts of the enclosure still stand and where there is a public view."
+        ],
+        [
+          "How much of the outing should I reserve for the exterior?",
+          "Keep the exterior as a short first stop. Allow separate time for an interior visit arranged with the parish."
+        ]
+      ],
+      "hoursShort": "Interior access around parish services",
+      "highlight": "Twin towers, relief carving and the setting of a former enclosed precinct.",
+      "notice": "Keep services and access routes clear. Ask parish staff before taking photos indoors or entering a side chapel.",
+      "address": "Tagbilaran East Road, Dimiao, Bohol"
+    },
+    "fil": {
+      "tagline": "Magkatabing kampanaryo at batong inukit sa makasaysayang parokya",
+      "hours": "Tingnan ang labas habang maliwanag. Alamin sa parokya kung kailan maaaring pumasok sa pagitan ng mga serbisyo o pagtitipon.",
+      "fees": "Magtanong sa parokya tungkol sa donasyon o paggabay sa mga bahagi ng bakuran ng simbahan.",
+      "advice": "Matapos makita ang dalawang kampanaryo, pagmasdan nang mas matagal ang inukit sa gitna ng harapan.",
+      "stay": "Pumili ng Dimiao o Loay kung mga simbahan sa timog ang prayoridad. Maginhawa ang Valencia kung tutuloy pasilangan.",
+      "steps": [
+        "Humanap ng ligtas na hintuan sa panig ng parokya.",
+        "Tingnan ang pares ng kampanaryo mula sa bukas na daan at suriin ang gitnang harapan.",
+        "Itanong kung aling labi ng makasaysayang bakuran ang puwedeng makita at saka bumalik sa babaan."
+      ],
+      "faq": [
+        [
+          "Ano ang titingnan kung mahirap matukoy ang lumang bakuran?",
+          "Unahin ang nakikitang batong harapan. Itanong kung aling bahagi ng bakuran ang naroon pa at saan ito makikita mula sa pampublikong lugar."
+        ],
+        [
+          "Gaano katagal ang dapat ilaan sa labas?",
+          "Gawing maikling unang hinto ang labas. Maglaan ng hiwalay na oras para sa pagpasok ayon sa parokya."
+        ]
+      ],
+      "hoursShort": "Pagpasok ayon sa oras ng parokya",
+      "highlight": "Dalawang tore, mga ukit na nakaumbok at paligid ng dating bakurang may pader.",
+      "notice": "Huwag humarang sa mga serbisyo at daanan. Magpaalam bago kumuha ng larawan sa loob o pumasok sa kapilya sa gilid.",
+      "address": "Tagbilaran East Road, Dimiao, Bohol"
+    }
+  },
+  "loon-church": {
+    "type": "church",
+    "en": {
+      "tagline": "A broad restored facade that tells the story of the 2013 earthquake",
+      "hours": "Ask Our Lady of Light Parish for a visit between services and plan to start from the public forecourt.",
+      "fees": "Contact the parish about donations and permission for a guided heritage or school visit.",
+      "advice": "Allow time to take in the width of the rebuilt front before trying to find details from an archive photo.",
+      "stay": "Stay in Loon to pair the church and uplifted coast. Maribojoc suits a second day focused on restored buildings.",
+      "steps": [
+        "Begin in the forecourt with a full view of the restored facade.",
+        "Move to an allowed side position to look at the doorway and stonework.",
+        "Ask at the entrance about the nave or return outside to meet your driver."
+      ],
+      "faq": [
+        [
+          "What tells the reconstruction story if the doors are closed?",
+          "Compare the tower positions and entrance with dated exterior images from before and after restoration."
+        ],
+        [
+          "How can I combine church and coast without waiting around for a ride?",
+          "Agree on two pickup locations or keep one driver for both. Confirm access at each location separately."
+        ]
+      ],
+      "hoursShort": "Interior access around parish services",
+      "highlight": "Restored towers and a broad facade that can be compared with dated photographs.",
+      "notice": "Keep services and access routes clear. Ask parish staff before taking photos indoors or entering a side chapel.",
+      "address": "Loon town center, Bohol"
+    },
+    "fil": {
+      "tagline": "Malapad na naibalik na harapang sumasalamin sa lindol noong 2013",
+      "hours": "Itanong sa Parokya ng Mahal na Birhen ng Liwanag ang pagbisita sa pagitan ng mga serbisyo at magsimula sa pampublikong bakuran.",
+      "fees": "Magtanong sa parokya tungkol sa donasyon at pahintulot para sa pagbisita ng grupo o paaralan.",
+      "advice": "Maglaan ng oras upang makita ang lapad ng muling itinayong harapan bago maghanap ng mga detalye mula sa lumang larawan.",
+      "stay": "Mamalagi sa Loon upang maisabay ang simbahan at nakaangat na baybayin. Mainam ang Maribojoc para sa ikalawang araw na nakatuon sa mga naibalik na gusali.",
+      "steps": [
+        "Magsimula sa bakuran na may buong tanaw sa naibalik na harapan.",
+        "Lumipat sa pinapayagang gilid upang makita ang pintuan at bato.",
+        "Magtanong tungkol sa loob o lumabas upang salubungin ang sundo."
+      ],
+      "faq": [
+        [
+          "Ano ang makatutulong sa pag-unawa sa muling pagtatayo kung sarado ang pinto?",
+          "Ihambing ang puwesto ng mga kampanaryo at pasukan sa mga larawang may petsa bago at matapos ang pagpapanumbalik."
+        ],
+        [
+          "Paano pagsasabayin ang simbahan at baybayin nang hindi naghihintay ng sakay?",
+          "Magtakda ng dalawang sunduan o gumamit ng iisang drayber. Alamin nang hiwalay ang pagpasok sa bawat lugar."
+        ]
+      ],
+      "hoursShort": "Pagpasok ayon sa oras ng parokya",
+      "highlight": "Naibalik na mga tore at malapad na harapang maihahambing sa mga larawang may petsa.",
+      "notice": "Huwag humarang sa mga serbisyo at daanan. Magpaalam bago kumuha ng larawan sa loob o pumasok sa kapilya sa gilid.",
+      "address": "Kabayanan ng Loon, Bohol"
+    }
+  },
+  "maribojoc-holy-cross-church": {
+    "type": "church",
+    "en": {
+      "tagline": "A reconstructed diocesan shrine beside the town center",
+      "hours": "Ask the Holy Cross parish about access between services. View the rebuilt church from public ground before approaching the doors.",
+      "fees": "Ask the parish about donations and a special heritage visit. A separate coastal stop follows the site rules at Punta Cruz.",
+      "advice": "Leave room for devotees and keep photographs outside if an event is underway. Bring a dated historical image for scale and context.",
+      "stay": "Maribojoc is practical for the church and tower. Loon works if continuing north after the coastal stop.",
+      "steps": [
+        "Start on the approach in Maribojoc town, facing the church entrance.",
+        "Walk to a permitted side view for the tower and rebuilt stonework.",
+        "Return to the parish doors only if visitor entry is available."
+      ],
+      "faq": [
+        [
+          "Which name should I use for a shrine appointment?",
+          "Use both Holy Cross Parish and the Diocesan Shrine of San Vicente Ferrer when asking about a service or visit."
+        ],
+        [
+          "Can I walk from the town church to the coastal tower as a short circuit?",
+          "Plan separate transport to Barangay Punta Cruz rather than treating the two as one precinct."
+        ]
+      ],
+      "hoursShort": "Interior access around parish services",
+      "highlight": "A rebuilt church, the diocesan shrine and a town setting distinct from Punta Cruz.",
+      "notice": "Keep services and access routes clear. Ask parish staff before taking photos indoors or entering a side chapel.",
+      "address": "Maribojoc town center, Bohol"
+    },
+    "fil": {
+      "tagline": "Muling itinayong dambana ng diyosesis sa tabi ng kabayanan",
+      "hours": "Magtanong sa Parokya ng Banal na Krus tungkol sa oras sa pagitan ng mga serbisyo. Tingnan mula sa pampublikong lugar bago lumapit sa pinto.",
+      "fees": "Itanong sa parokya ang donasyon at espesyal na pagbisita para sa kasaysayan. Hiwalay ang patakaran sa Punta Cruz.",
+      "advice": "Magbigay-daan sa mga deboto at kumuha ng larawan sa labas kung may pagtitipon. Magdala ng larawang pangkasaysayan na may petsa para sa paghahambing.",
+      "stay": "Maginhawa ang Maribojoc para sa simbahan at tore. Mainam ang Loon kung tutuloy pahilaga.",
+      "steps": [
+        "Magsimula sa daan sa bayan ng Maribojoc, na nakaharap sa pasukan.",
+        "Lumipat sa pinapayagang tanawan sa gilid para makita ang tore at bato.",
+        "Bumalik sa pinto kung pinapayagang pumasok ang bisita."
+      ],
+      "faq": [
+        [
+          "Anong pangalan ang gagamitin para sa pagbisita sa dambana?",
+          "Banggitin ang Banal na Krus at Dambana ni San Vicente Ferrer kapag nagtatanong tungkol sa serbisyo o pagbisita."
+        ],
+        [
+          "Puwede bang maikling lakad lang mula sa simbahan patungo sa tore?",
+          "Mag-ayos ng hiwalay na sasakyan sa Barangay Punta Cruz dahil magkaiba ang lugar."
+        ]
+      ],
+      "hoursShort": "Pagpasok ayon sa oras ng parokya",
+      "highlight": "Muling itinayong simbahan, dambana ng diyosesis at kabayanang hiwalay sa Punta Cruz.",
+      "notice": "Huwag humarang sa mga serbisyo at daanan. Magpaalam bago kumuha ng larawan sa loob o pumasok sa kapilya sa gilid.",
+      "address": "Kabayanan ng Maribojoc, Bohol"
+    }
+  },
+  "panglao-st-augustine-church": {
+    "type": "church",
+    "en": {
+      "tagline": "A shaded church frontage and a neighbouring historic watchtower",
+      "hours": "Ask St. Augustine Parish about entry between services. Keep an exterior walk in your plans if the church is in use.",
+      "fees": "Ask the parish about donations or a guided visit. Follow any separate access arrangement for the watchtower.",
+      "advice": "Photograph the front from allowed public ground before trying to see the tower, and keep the entrance clear for worshippers.",
+      "stay": "Panglao town suits an evening on land after a boat trip. Choose your overnight location around the exact pier if departing early the following morning.",
+      "steps": [
+        "Enter the public forecourt in Panglao town.",
+        "Look at the arches and keep to public ground on the way to the nearby tower.",
+        "Return through the forecourt and ask about worship or entry at the parish."
+      ],
+      "faq": [
+        [
+          "Where can I get a short exterior visit after island hopping?",
+          "Use the public forecourt in town and keep the interior as an option around the parish schedule."
+        ],
+        [
+          "Is the tower entrance the same as the church entrance?",
+          "No. View the tower from permitted public ground and use the parish doors for the church."
+        ]
+      ],
+      "hoursShort": "Interior access around parish services",
+      "highlight": "Sheltering entrance arches and the defensive tower near the church.",
+      "notice": "Keep services and access routes clear. Ask parish staff before taking photos indoors or entering a side chapel.",
+      "address": "Panglao town center, Bohol"
+    },
+    "fil": {
+      "tagline": "Harapang may silong at kalapit na makasaysayang bantayan",
+      "hours": "Itanong sa Parokya ng San Agustin ang pagpasok sa pagitan ng serbisyo. Maglaan ng pagtingin sa labas kung ginagamit ang simbahan.",
+      "fees": "Magtanong sa parokya tungkol sa donasyon o gabay. Sundin ang hiwalay na patakaran sa bantayan.",
+      "advice": "Kunan ang harapan mula sa pampublikong lugar bago tingnan ang tore. Huwag humarang sa mga nagsisimba.",
+      "stay": "Mainam ang bayan ng Panglao para sa gabing susunod sa paglalayag. Kung maaga ang alis kinabukasan, pumili ng tuluyan batay sa eksaktong pantalan.",
+      "steps": [
+        "Pumunta sa pampublikong bakuran sa bayan ng Panglao.",
+        "Tingnan ang mga arko at manatili sa pampublikong daan patungo sa tore.",
+        "Bumalik sa bakuran at magtanong sa parokya tungkol sa serbisyo o pagpasok."
+      ],
+      "faq": [
+        [
+          "Saan puwedeng dumaan sandali pagkatapos ng island hopping?",
+          "Gamitin ang pampublikong bakuran sa kabayanan. Itakda ang loob ayon sa oras ng parokya."
+        ],
+        [
+          "Iisa ba ang pasukan sa tore at simbahan?",
+          "Hindi. Tingnan ang tore mula sa pinapayagang pampublikong lugar at gamitin ang pinto ng parokya para sa simbahan."
+        ]
+      ],
+      "hoursShort": "Pagpasok ayon sa oras ng parokya",
+      "highlight": "Mga arko na sumisilong sa pasukan at kalapit na bantayang tore.",
+      "notice": "Huwag humarang sa mga serbisyo at daanan. Magpaalam bago kumuha ng larawan sa loob o pumasok sa kapilya sa gilid.",
+      "address": "Kabayanan ng Panglao, Bohol"
+    }
+  },
+  "valencia-santo-nino-church": {
+    "type": "church",
+    "en": {
+      "tagline": "Twin towers outside and patterned woodwork inside",
+      "hours": "Check Santo Niño Parish’s timetable for an interval between Masses. Use the exterior when a celebration is underway.",
+      "fees": "Ask the parish about donations and arrangements for a group going inside to see the floor or altarpieces.",
+      "advice": "Keep the floor clear of gear and let parish staff direct you to the aisles visitors may use.",
+      "stay": "Choose Valencia for a focused south-coast visit. Dimiao or Loay make sense as separate stops on a longer westbound drive.",
+      "steps": [
+        "Start at the forecourt with a symmetrical view of both towers.",
+        "Ask the parish about entry and look for the wood pattern and altars from an allowed aisle.",
+        "If a service begins, leave quietly and finish the visit from outside."
+      ],
+      "faq": [
+        [
+          "What colour detail is easiest to spot in the floor?",
+          "From an authorized aisle, look for the alternating light and dark wood rather than crossing into a restricted area."
+        ],
+        [
+          "If I can see only the exterior, where do I start?",
+          "Use the public approach to see both towers, then take a closer look at the central arch without blocking the door."
+        ]
+      ],
+      "hoursShort": "Interior access around parish services",
+      "highlight": "Pointed towers, carved retablos and a patterned hardwood floor.",
+      "notice": "Keep services and access routes clear. Ask parish staff before taking photos indoors or entering a side chapel.",
+      "address": "Poblacion Oriental, Valencia, Bohol"
+    },
+    "fil": {
+      "tagline": "Dalawang tore sa labas at sahig na kahoy na may disenyo sa loob",
+      "hours": "Alamin sa Parokya ng Santo Niño ang oras sa pagitan ng mga misa. Tingnan ang labas kapag may pagdiriwang.",
+      "fees": "Magtanong sa parokya tungkol sa donasyon at pagpasok ng grupong titingin sa sahig o mga retablo.",
+      "advice": "Huwag magpatong ng kagamitan sa sahig at sundin ang kawani sa pagpili ng pasilyong puwedeng daanan.",
+      "stay": "Pumili ng Valencia kung dito nakatuon ang biyahe sa timog. Maaaring maging magkakahiwalay na hinto ang Dimiao o Loay kung tutuloy pakanluran.",
+      "steps": [
+        "Magsimula sa bakuran kung saan pantay ang tanaw sa dalawang tore.",
+        "Magtanong tungkol sa pagpasok at tingnan ang disenyo ng kahoy at mga altar mula sa pinapayagang pasilyo.",
+        "Kung magsimula ang serbisyo, tahimik na lumabas at magpatuloy sa labas."
+      ],
+      "faq": [
+        [
+          "Anong detalye ng kulay ang madaling makita sa sahig?",
+          "Mula sa pinapayagang pasilyo, hanapin ang salit-salit na maliwanag at madilim na kahoy nang hindi pumapasok sa bawal na lugar."
+        ],
+        [
+          "Kung sa labas lang puwedeng tumingin, saan magsisimula?",
+          "Mula sa pampublikong daan, tingnan ang dalawang tore at saka pansinin ang gitnang arko nang hindi humaharang sa pinto."
+        ]
+      ],
+      "hoursShort": "Pagpasok ayon sa oras ng parokya",
+      "highlight": "Matutulis na tore, inukit na retablo at sahig na matigas na kahoy na may disenyo.",
+      "notice": "Huwag humarang sa mga serbisyo at daanan. Magpaalam bago kumuha ng larawan sa loob o pumasok sa kapilya sa gilid.",
+      "address": "Poblacion Oriental, Valencia, Bohol"
+    }
+  }
+}

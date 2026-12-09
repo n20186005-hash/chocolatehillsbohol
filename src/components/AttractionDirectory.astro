@@ -1,0 +1,32 @@
+---
+import groups from '../data/attraction-regions.json';
+import { attractionNotes, type AttractionSlug } from '../data/attraction-visit';
+import { localizePath } from '../i18n';
+
+const { locale } = Astro.props as { locale: 'en' | 'fil' };
+const fil = locale === 'fil';
+---
+<section class="max-w-5xl mx-auto my-10" aria-labelledby="bohol-visit-guides">
+  <h3 id="bohol-visit-guides" class="text-2xl font-display font-bold text-chocolate-900">
+    {fil ? 'Mga gabay sa paglalakbay sa Bohol' : 'Explore more of Bohol'}
+  </h3>
+  <p class="text-chocolate-700 mt-2">
+    {fil ? 'Pumili ng lugar ayon sa direksiyon ng biyahe. Nasa bawat gabay ang tamang destinasyon sa mapa at ang mga dapat alamin bago pumunta.' : 'Pick stops along the direction you are travelling. Each guide has its own map destination and advice for arrival, access and photos.'}
+  </p>
+  {groups.map(group => (
+    <section class="mt-6">
+      <h4 class="font-display font-bold text-lg text-chocolate-900 mb-3">{group[locale]}</h4>
+      <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        {group.slugs.map((slug) => {
+          const place = attractionNotes[slug as AttractionSlug];
+          return (
+            <li class="bg-cream-100 rounded-ch p-4">
+              <a class="block font-semibold text-leaf-700 underline" href={localizePath('/' + slug + '/', locale)}>{place.name[locale]}</a>
+              <span class="block text-xs text-chocolate-600 mt-1">{place.municipality}</span>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  ))}
+</section>

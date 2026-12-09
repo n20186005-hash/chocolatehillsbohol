@@ -1,0 +1,29 @@
+---
+import { attractionMap, type AttractionNotes } from '../data/attraction-visit';
+import type { AttractionPlan, GuideLocale } from '../data/attraction-plan';
+
+const { notes, plan, locale } = Astro.props as { notes: AttractionNotes; plan: AttractionPlan; locale: GuideLocale };
+const fil = locale === 'fil';
+const content = plan[locale];
+const { search, directions } = attractionMap(notes.mapTarget);
+const conditions = ['church', 'house', 'museum', 'marker', 'tower'].includes(plan.type)
+  ? (fil ? 'Hanapin ang mga bagong puna tungkol sa pasukan, pagkuha ng larawan at mga bahaging nakita ng mga bisita.' : 'Look for recent reports on the public entrance, photography and which areas visitors were able to see.')
+  : (fil ? 'Hanapin ang mga bagong puna tungkol sa aktuwal na daan, kondisyon sa lugar at oras ng biyahe pabalik.' : 'Look for recent reports on the final approach, local conditions and the journey back.');
+---
+<section aria-labelledby="where-to-stay">
+  <h2 id="where-to-stay" class="text-2xl font-display font-bold text-chocolate-900">{fil ? 'Saan magandang mamalagi' : 'Where to stay'}</h2>
+  <p class="mt-3">{content.stay}</p>
+</section>
+<section aria-labelledby="visitor-reviews">
+  <h2 id="visitor-reviews" class="text-2xl font-display font-bold text-chocolate-900">{fil ? 'Mga rating at pagsusuri ng bisita' : 'Visitor ratings and reviews'}</h2>
+  <p class="mt-3">{conditions}</p>
+  <a class="inline-block mt-2 font-semibold underline" href={search}>{fil ? 'Tingnan ang mga pagsusuri sa Google Maps' : 'Find visitor reviews on Google Maps'}</a>
+</section>
+<section class="bg-cream-100 rounded-ch p-5" aria-labelledby="transport-guide">
+  <h2 id="transport-guide" class="text-2xl font-display font-bold text-chocolate-900">{fil ? 'Address, mapa at direksiyon' : 'Address, map and directions'}</h2>
+  <address class="mt-3 not-italic">{content.address}, {fil ? 'Pilipinas' : 'Philippines'}</address>
+  <div class="mt-3 flex flex-wrap gap-x-5 gap-y-2">
+    <a class="font-semibold underline" href={search}>{fil ? 'Hanapin ang lugar' : 'Find the place'}</a>
+    <a class="font-semibold underline" href={directions}>{fil ? 'Kunin ang direksiyon' : 'Get directions'}</a>
+  </div>
+</section>

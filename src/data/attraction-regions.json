@@ -1,0 +1,61 @@
+[
+  {
+    "id": "countryside",
+    "en": "Bilar, Loboc and the inland towns",
+    "fil": "Bilar, Loboc at mga bayang nasa loob ng isla",
+    "slugs": [
+      "loboc-church",
+      "sipatan-hanging-bridge",
+      "mag-aso-falls-antequera",
+      "balilihan-belfry",
+      "camugao-falls",
+      "rajah-sikatuna-protected-landscape"
+    ]
+  },
+  {
+    "id": "coastal-heritage",
+    "en": "Tagbilaran, Panglao and the south coast",
+    "fil": "Tagbilaran, Panglao at timog na baybayin",
+    "slugs": [
+      "national-museum-bohol",
+      "clarin-ancestral-house",
+      "loay-holy-trinity-church",
+      "loay-sandugo-site",
+      "santa-monica-church-alburquerque",
+      "dimiao-church",
+      "valencia-santo-nino-church",
+      "dauis-assumption-church",
+      "panglao-st-augustine-church",
+      "balicasag-island"
+    ]
+  },
+  {
+    "id": "west-and-north",
+    "en": "West and north Bohol",
+    "fil": "Kanluran at hilaga ng Bohol",
+    "slugs": [
+      "punta-cruz-watchtower",
+      "maribojoc-holy-cross-church",
+      "loon-church",
+      "loon-coral-garden",
+      "inabanga-rupture-site",
+      "banacon-island-mangrove-forest",
+      "batungay-cave"
+    ]
+  },
+  {
+    "id": "east",
+    "en": "Candijay, Anda and Alicia",
+    "fil": "Candijay, Anda at Alicia",
+    "slugs": [
+      "can-umantad-falls",
+      "canawa-cold-spring",
+      "cabagnow-cave-pool",
+      "combento-cave-pool",
+      "lamanok-point",
+      "alicia-panoramic-park",
+      "princess-manan-aw-cave",
+      "alicia-schist-outcrop"
+    ]
+  }
+]

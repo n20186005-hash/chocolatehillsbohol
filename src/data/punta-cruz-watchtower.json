@@ -1,0 +1,91 @@
+{
+  "slug": "punta-cruz-watchtower",
+  "location": "Barangay Punta Cruz, Maribojoc, Bohol",
+  "source": "https://tourism.bohol.gov.ph/visitbohol-maribojoc/",
+  "sourceLabel": "Bohol Tourism — Maribojoc",
+  "credit": "P199",
+  "photoSource": "https://commons.wikimedia.org/wiki/File:Punta_Cruz_watchtower.jpg",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "width": 1222,
+  "height": 1014,
+  "related": "balilihan-belfry",
+  "date": 2009,
+  "en": {
+    "name": "Punta Cruz Watchtower",
+    "title": "Punta Cruz Watchtower, Maribojoc | Bohol Visitor Guide",
+    "description": "Find the Punta Cruz coastal watchtower in Maribojoc, learn what to look for in its stonework and plan an exterior visit.",
+    "alt": "Stone Punta Cruz Watchtower on the Maribojoc coast",
+    "intro": "The triangular Punta Cruz Watchtower overlooks the coast from Barangay Punta Cruz, Maribojoc. Built in 1796, the tower was part of Bohol’s coastal defences. Take a moment to look at the shape of the stone walls and the narrow openings from the grounds, wherever access is permitted.",
+    "visit": "Ask the Maribojoc tourism office for the approach from the main road, drop-off arrangements and any temporary closure. Plan around an exterior visit and confirm whether the interior is open before promising anyone a climb. The photograph shows the tower in 2009, before the 2013 earthquake.",
+    "relatedName": "Balilihan Belfry",
+    "faq": [
+      [
+        "Which Punta Cruz should I ask for?",
+        "Give your driver the full place name, Punta Cruz Watchtower, and the municipality of Maribojoc. The town’s Holy Cross Parish Church is a separate stop."
+      ],
+      [
+        "Why is the tower triangular?",
+        "The triangular form is one of the most recognisable features of the lookout. If the grounds are open, view it from more than one permitted angle to see the shape."
+      ],
+      [
+        "What can I see from outside?",
+        "Look for the stone doorway, small wall openings and the relationship between the tower and the shoreline. Start with the exterior if you have limited time."
+      ],
+      [
+        "Can I go inside?",
+        "Check with Maribojoc tourism before relying on interior access. Do not climb masonry, pass closed barriers or assume that the entry shown in older photos is open."
+      ],
+      [
+        "What changed along the shore in 2013?",
+        "The earthquake raised a stretch of former seabed near the tower. Look from a public viewing area and stay off rough or slippery coastal rock."
+      ],
+      [
+        "Can I get there without driving?",
+        "Ask local tourism where to find an outbound ride and arrange the return pickup before being dropped off. Give the driver the watchtower name and barangay."
+      ],
+      [
+        "Who can answer questions about access?",
+        "Use the current contact on the provincial Maribojoc tourism page to ask about entrance arrangements, fees and public access."
+      ]
+    ]
+  },
+  "fil": {
+    "name": "Bantayang Tore ng Punta Cruz",
+    "title": "Bantayang Tore ng Punta Cruz, Maribojoc | Gabay sa Bohol",
+    "description": "Hanapin ang bantayang tore sa baybayin ng Maribojoc at alamin ang mga detalyeng makikita sa labas bago bumisita.",
+    "alt": "Batong bantayang tore ng Punta Cruz sa baybayin ng Maribojoc",
+    "intro": "Tanaw mula sa tatsulok na bantayang tore sa Barangay Punta Cruz, Maribojoc ang baybayin. Itinayo ito noong 1796 bilang bahagi ng depensa sa dalampasigan ng Bohol. Mula sa mga bahaging bukas sa publiko, tingnan ang anyo ng mga batong pader at ang makikitid na siwang.",
+    "visit": "Itanong sa tanggapan ng turismo ng Maribojoc ang daan mula sa pangunahing kalsada, lugar ng babaan at anumang pansamantalang pagsasara. Magplano munang tumingin sa labas at alamin kung bukas ang loob bago mangakong makakaakyat ang kasama mo. Kuha noong 2009 ang larawan, bago ang lindol noong 2013.",
+    "relatedName": "Kampanaryo ng Balilihan",
+    "faq": [
+      [
+        "Aling Punta Cruz ang sasabihin sa drayber?",
+        "Sabihin ang buong pangalang Punta Cruz Watchtower at ang bayang Maribojoc. Hiwalay na destinasyon ang Holy Cross Parish Church sa kabayanan."
+      ],
+      [
+        "Ano ang mapapansin sa hugis ng tore?",
+        "Kapansin-pansin ang tatsulok na anyo ng dating himpilan. Kung bukas ang bakuran, tingnan ang tore mula sa iba’t ibang panig na pinapayagang puntahan."
+      ],
+      [
+        "Ano ang makikita sa labas?",
+        "Hanapin ang batong pasukan at maliliit na siwang sa pader. Pansinin din kung paano nakaharap ang tore sa baybayin. Sapat na panimula ang pagtingin sa labas kung maikli ang oras."
+      ],
+      [
+        "Puwede bang pumasok sa loob?",
+        "Magtanong muna sa turismo ng Maribojoc. Huwag akyatin ang batong pader o lumampas sa harang kahit mukhang bukas ang pasukan sa lumang larawan."
+      ],
+      [
+        "Ano ang nagbago sa dalampasigan noong 2013?",
+        "Iniangat ng lindol ang bahagi ng dating sahig ng dagat malapit sa tore. Tumingin mula sa pampublikong lugar at umiwas sa madulas o matalim na bato sa gilid ng tubig."
+      ],
+      [
+        "Paano kung walang dalang sasakyan?",
+        "Itanong sa lokal na turismo kung saan makakasakay at magtakda ng susundo bago bumaba. Ibigay sa drayber ang pangalan ng tore at barangay."
+      ],
+      [
+        "Sino ang matatanungan tungkol sa pagpasok?",
+        "Gamitin ang kasalukuyang contact sa pahina ng turismo ng Maribojoc para itanong ang pasukan, anumang bayad at mga lugar na bukas sa publiko."
+      ]
+    ]
+  }
+}

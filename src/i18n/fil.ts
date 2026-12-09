@@ -164,7 +164,7 @@ export const fil: TranslationShape = {
   },
   map: {
     eyebrow: 'Lokasyon',
-    heading: 'Hanapin Kami sa Mapa',
+    heading: 'Lokasyon sa Mapa',
     iframeTitle: 'Google Map ng Chocolate Hills Complex',
     addressLabel: 'Address',
     coordsLabel: 'Coordinates',
@@ -794,12 +794,12 @@ export const fil: TranslationShape = {
     country: 'Pilipinas',
   },
   footer: {
-    quickLinks: 'Mga Mabilis na Link',
-    findUs: 'Hanapin Kami',
+    quickLinks: 'Mga kaugnay na seksiyon',
+    findUs: 'Lokasyon',
     viewOnMaps: 'Tingnan sa Google Maps',
     disclaimer: 'Independiyenteng gabay sa paglalakbay. Hindi kaanib o kinikilala ng Chocolate Hills Complex o ng pamahalaan ng Pilipinas.',
     reviewNote:
-      'May petsa ang snapshot ng rating sa Google Maps; sundan ang link para sa kasalukuyang review.',
+      'May petsa ang rating sa Google Maps. Sundan ang link para sa pinakabagong mga pagsusuri.',
     copyright: '© {year} Lahat ng karapatan ay nakalaan.',
   },
   freeLabel: 'Libre',

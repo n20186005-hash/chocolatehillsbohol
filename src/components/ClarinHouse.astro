@@ -1,0 +1,52 @@
+---
+import AttractionOpening from './AttractionOpening.astro';
+import AttractionBasics from './AttractionBasics.astro';
+import AttractionTripEnd from './AttractionTripEnd.astro';
+import { attractionPlans } from '../data/attraction-plan';
+import AttractionAbout from './AttractionAbout.astro';
+import AttractionStory from './AttractionStory.astro';
+import { attractionNotes, attractionMap } from '../data/attraction-visit';
+import BaseLayout from '../layouts/BaseLayout.astro';
+const { locale } = Astro.props as {locale: 'en' | 'fil'};
+const fil = locale === 'fil';
+const title = fil ? 'Bahay na Ninuno ng Clarin sa Loay | Gabay sa Bohol' : 'Clarin Ancestral House in Loay | Bohol Guide';
+const description = fil ? 'Kilalanin ang Bahay na Ninuno ng Clarin sa Loay at planuhin ang pagbisita sa makasaysayang tahanang ito sa Bohol.' : 'Discover the Clarin Ancestral House in Loay and plan a visit to this historic Bohol home.';
+const notes = attractionNotes['clarin-ancestral-house'];
+const plan = attractionPlans['clarin-ancestral-house'];
+const { search } = attractionMap(notes.mapTarget);
+const faq = [...(fil ? [
+['Nasaan ang Bahay na Ninuno ng Clarin?', 'Nasa Loay, Bohol ang bahay. Hanapin ang buong pangalan kasama ang Loay sa mapa upang hindi ito mapagkamalan sa bayan ng Clarin.'],
+['Bakit mahalaga ang bahay?', 'Nakarehistro ito bilang heritage house ng pamilyang Clarin sa talaan ng National Historical Commission of the Philippines.'],
+['Maaari bang pumasok?', 'Makipag-ugnayan muna sa turismo ng Loay tungkol sa kasalukuyang pagpasok at anumang kinakailangang pahintulot bago planuhin ang pagbisita.'],
+['Kailan ito bukas at magkano ang bayad?', 'Magtanong sa turismo ng Loay para sa kasalukuyang iskedyul at anumang bayad bago bumiyahe.'],
+['Ano ang makikita rito?', 'Ang bahay ay halimbawa ng arkitekturang Boholano. Kung pinapayagan ang pagpasok, sundin ang gabay at mga tuntunin sa paghawak at pagkuha ng larawan.'],
+['Ano ang maaaring isabay sa pagbisita?', 'Maaaring isama sa plano ang Simbahan ng Loboc sa kalapit na bayan. Maglaan ng hiwalay na oras at suriin ang ruta bago umalis.'],
+] : [
+['Where is Clarin Ancestral House?', 'The house is in Loay, Bohol. Search its full name with Loay on the map so it is not confused with the town of Clarin.'],
+['Why is the house significant?', 'The National Historical Commission of the Philippines registers it as a heritage house of the Clarin family.'],
+['Can I enter the house?', 'Contact Loay Tourism first about current access and any permission needed before planning your visit.'],
+['What are the hours and admission charges?', 'Ask Loay Tourism for the current schedule and any charge before setting out.'],
+['What is there to see?', 'The house is an example of Boholano architecture. If entry is available, follow the guide and local rules on touching objects and photography.'],
+['What can I combine with this visit?', 'Consider Loboc Church in the neighbouring town. Allow separate time and check the route before leaving.'],
+]), notes[locale].faq, ...plan[locale].faq];
+const faqLd = {'@context':'https://schema.org','@type':'FAQPage',inLanguage:locale,mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
+---
+<BaseLayout locale={locale} currentPath="/clarin-ancestral-house/" title={title} description={description} ogTitle={title} ogDescription={description} placePage={true} placeImage="/clarin-house-qaalvin.png" placeImageWidth={766} placeImageHeight={572} placeImageType="image/png" placeImageAlt={fil ? 'Loob ng Bahay na Ninuno ng Clarin sa Loay' : 'Interior of Clarin Ancestral House in Loay'}>
+<article class="bg-white"><header class="bg-chocolate-900 text-cream-50"><div class="max-w-4xl mx-auto px-4 sm:px-6 py-16"><a class="underline" href={fil ? '/fil/' : '/'}>{fil ? 'Chocolate Hills: Tahanan' : 'Chocolate Hills: Home'}</a><h1 class="text-3xl md:text-5xl font-display font-bold mt-6">{fil ? 'Bahay na Ninuno ng Clarin' : 'Clarin Ancestral House'}</h1><p class="mt-4">Loay, Bohol</p>
+        <AttractionOpening notes={notes} plan={plan} locale={locale} hero />
+      </div></header>
+<div class="max-w-3xl mx-auto px-4 sm:px-6 py-12 space-y-8 text-chocolate-700 leading-relaxed">
+<AttractionOpening notes={notes} plan={plan} locale={locale} />
+      <AttractionAbout notes={notes} locale={locale} />
+      <AttractionBasics notes={notes} plan={plan} locale={locale} />
+      <figure id="place-photos"><img src="/clarin-house-qaalvin.png" alt={fil ? 'Loob ng Bahay na Ninuno ng Clarin sa Loay, Bohol' : 'Interior of Clarin Ancestral House in Loay, Bohol'} width="766" height="572" loading="eager" /><figcaption class="text-sm mt-2">{fil ? 'Larawan noong 2012' : 'Photo from 2012'}: <a class="underline" href="https://commons.wikimedia.org/wiki/File:Clarin_Ancestral_Home,_Bohol.png">Qaalvin / Wikimedia Commons</a>, <a class="underline" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> ({fil ? 'walang pagbabago' : 'unchanged'}).</figcaption></figure>
+      <AttractionStory notes={notes} plan={plan} locale={locale} />
+<section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Isang tahanang pangkasaysayan sa Loay' : 'A heritage home in Loay'}</h2><p class="mt-3">{fil ? 'Ang tahanan ng pamilyang Clarin sa Loay ay nakarehistro bilang heritage house ng National Historical Commission of the Philippines. Itinala ng Bohol Provincial Tourism Office ang bahay sa isang heritage itinerary noong 2019, na nagpakilala sa arkitekturang Boholano.' : 'The Clarin family home in Loay is registered as a heritage house by the National Historical Commission of the Philippines. The Bohol Provincial Tourism Office included the house in a 2019 heritage itinerary introducing Boholano architecture.'}</p></section>
+<section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Planuhin ang pagbisita' : 'Plan your visit'}</h2><p class="mt-3">{fil ? 'Hanapin ang bahay sa Loay, hindi sa bayan ng Clarin. Makipag-ugnayan sa turismo ng Loay bago umalis upang alamin kung may pagpasok, kailan bukas at kung kailangan ng pahintulot. Igalang ang mga tagubilin ng may-ari at tagapangasiwa.' : 'Look for the house in Loay, not the town of Clarin. Contact Loay Tourism before leaving to ask whether visits are available, when to come and whether permission is needed. Follow the owner’s and staff’s instructions.'}</p><p class="mt-3"><a class="underline font-semibold" href={search}>{fil ? 'Hanapin sa Google Maps' : 'Find it on Google Maps'}</a> · <a class="underline" href="https://tourism.bohol.gov.ph/visitbohol-loay/">Loay Tourism</a></p></section>
+<section id="place-faq">
+        <h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Mga madalas itanong' : 'Frequently asked questions'}</h2>{faq.map(([q,a]) => <details class="mt-3 bg-cream-100 rounded-ch p-4"><summary class="font-semibold cursor-pointer">{q}</summary><p class="mt-3">{a}</p></details>)}</section>
+<p class="text-sm border-t pt-4">{fil ? 'Mga sanggunian' : 'Sources'}: <a class="underline" href="https://philhistoricsites.nhcp.gov.ph/registry_database/clarin-ancestral-house/">NHCP</a> · <a class="underline" href="https://tourism.bohol.gov.ph/2019/11/15/bohol-suprise-tour-3a/">Bohol Tourism</a> · <a class="underline" href={fil ? '/fil/loboc-church/' : '/loboc-church/'}>{fil ? 'Simbahan ng Loboc' : 'Loboc Church'}</a></p>
+
+      <AttractionTripEnd notes={notes} plan={plan} locale={locale} />
+    </div></article><script is:inline type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+</BaseLayout>

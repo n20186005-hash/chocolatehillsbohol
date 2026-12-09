@@ -7,25 +7,23 @@ const props = Astro.props as {
 };
 const locale = (props.locale ?? 'en') as LocaleCode;
 const currentPath = props.currentPath || '/';
+const languageLabel = locale === 'fil' ? 'Piliin ang wika' : 'Select language';
 ---
 
-<div class="relative group/lang-switcher">
-  <button
-    type="button"
-    class="flex items-center gap-1.5 px-2.5 py-2 rounded-lg text-sm font-medium text-chocolate-700 hover:text-chocolate-900 hover:bg-chocolate-100 transition-colors"
-    aria-haspopup="listbox"
-    aria-expanded="false"
+<details class="relative group/lang-switcher">
+  <summary
+    class="flex items-center gap-1.5 px-2.5 py-2 cursor-pointer list-none rounded-lg text-sm font-medium text-chocolate-700 hover:text-chocolate-900 hover:bg-chocolate-100 transition-colors"
+    aria-label={languageLabel}
   >
     <span class="text-base leading-none">{localeNames[locale].flag}</span>
     <span class="uppercase tracking-wider text-xs">{locale}</span>
     <svg class="w-3.5 h-3.5 opacity-60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
     </svg>
-  </button>
+  </summary>
 
   <ul
-    role="listbox"
-    class="absolute right-0 top-full mt-1 w-40 bg-cream-50 rounded-lg shadow-lg border border-chocolate-100 py-1 opacity-0 invisible -translate-y-1 group-hover/lang-switcher:opacity-100 group-hover/lang-switcher:visible group-hover/lang-switcher:translate-y-0 transition-all duration-200 z-50"
+    class="absolute right-0 top-full mt-1 w-40 bg-cream-50 rounded-lg shadow-lg border border-chocolate-100 py-1 z-50"
   >
     {
       locales.map((code) => {
@@ -41,7 +39,8 @@ const currentPath = props.currentPath || '/';
                   ? 'bg-chocolate-100 text-chocolate-900 font-semibold'
                   : 'text-chocolate-700 hover:bg-chocolate-50 hover:text-chocolate-900'
               }`}
-              aria-selected={active ? 'true' : 'false'}
+              lang={code}
+              aria-current={active ? 'page' : undefined}
             >
               <span class="text-base leading-none">{localeNames[code].flag}</span>
               <span class="flex-1">{localeNames[code].native}</span>
@@ -56,4 +55,4 @@ const currentPath = props.currentPath || '/';
       })
     }
   </ul>
-</div>
+</details>

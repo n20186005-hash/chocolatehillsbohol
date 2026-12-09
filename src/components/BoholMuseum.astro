@@ -1,0 +1,54 @@
+---
+import AttractionOpening from './AttractionOpening.astro';
+import AttractionBasics from './AttractionBasics.astro';
+import AttractionTripEnd from './AttractionTripEnd.astro';
+import { attractionPlans } from '../data/attraction-plan';
+import AttractionAbout from './AttractionAbout.astro';
+import AttractionStory from './AttractionStory.astro';
+import { attractionNotes, attractionMap } from '../data/attraction-visit';
+import BaseLayout from '../layouts/BaseLayout.astro';
+const { locale } = Astro.props as {locale: 'en' | 'fil'};
+const fil = locale === 'fil';
+const title = fil ? 'National Museum of the Philippines – Bohol | Gabay sa Pagbisita' : 'National Museum of the Philippines – Bohol | Visitor Guide';
+const description = fil ? 'Planuhin ang pagbisita sa National Museum of the Philippines – Bohol sa lumang kapitolyo ng Tagbilaran.' : 'Plan a visit to the National Museum of the Philippines – Bohol in Tagbilaran’s former provincial capitol.';
+const notes = attractionNotes['national-museum-bohol'];
+const plan = attractionPlans['national-museum-bohol'];
+const { search } = attractionMap(notes.mapTarget);
+const faq = [...(fil ? [
+['Nasaan ang museo?', 'Nasa lumang kapitolyo ito sa Carlos P. Garcia Avenue, Poblacion 3, Tagbilaran City. Gamitin ang mapa sa pahinang ito upang hanapin ang gusali.'],
+['Ano ang makikita sa museo?', 'Itinatampok ng museo ang sining ni Napoleon Abueva, ang kasaysayan ng lindol noong 2013 at likas na kasaysayan ng Bohol. Maaaring magbago ang mga eksibisyon.'],
+['Kailan ito bukas?', 'Inililista ng sistema ng museo ang 9:00 AM–6:00 PM araw-araw. Tingnan ang opisyal na pahina para sa holiday at pagbabago bago umalis.'],
+['May bayad ba sa pagpasok?', 'Ayon sa mga patakaran ng National Museum, libre ang pagpasok. Tingnan ang kasalukuyang mga anunsiyo bago ang pagbisita.'],
+['Kailangan ba ng reserbasyon?', 'Tumatanggap ang National Museum ng walk-in; ang grupo na 20 o higit pa ay kailangang mag-book nang hindi bababa sa tatlong araw ng trabaho bago bumisita. Tingnan ang opisyal na pahina ng pagpapareserba.'],
+['Maaari bang kumuha ng litrato?', 'Pinapayagan ng pangkalahatang patakaran ang litrato nang walang flash. Kailangan ng paunang pahintulot para sa komersiyal na pagkuha ng larawan; sundin din ang mga karatula sa mga galeriya.'],
+['Ano ang dapat kong dalhin?', 'Magdala ng balidong pagkakakilanlan para makapagparehistro. Suriin ang mga limitasyon sa malalaking bag at ipinagbabawal na gamit sa mga patakaran para sa bisita bago pumunta.'],
+] : [
+['Where is the museum?', 'It is in the old provincial capitol on Carlos P. Garcia Avenue, Poblacion 3, Tagbilaran City. Use the map link on this page to find the building.'],
+['What can I see there?', 'The museum presents art by Napoleon Abueva, the history of the 2013 earthquake and Bohol’s natural history. Exhibitions may change.'],
+['When is it open?', 'The museum booking system lists 9:00 AM–6:00 PM daily. Check the official page for holidays and changes before setting out.'],
+['Is there an admission charge?', 'National Museum visitor guidelines state that admission is free. Check current notices before your visit.'],
+['Do I need to book?', 'The National Museum welcomes walk-ins; groups of 20 or more must book at least three working days ahead. Check the official booking page.'],
+['Can I take photographs?', 'General visitor guidelines allow photography without flash. Commercial photography requires prior approval; also follow signs in the galleries.'],
+['What should I bring?', 'Bring valid ID for registration. Check the visitor guidelines for limits on large bags and prohibited items before arrival.'],
+]), notes[locale].faq, ...plan[locale].faq];
+const faqLd = {'@context':'https://schema.org','@type':'FAQPage',inLanguage:locale,mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
+---
+<BaseLayout locale={locale} currentPath="/national-museum-bohol/" title={title} description={description} ogTitle={title} ogDescription={description} placePage={true} placeImage="/national-museum-bohol-patrickroque01.jpg" placeImageWidth={3552} placeImageHeight={2664} placeImageAlt={fil ? 'Harapan ng National Museum Bohol' : 'Facade of National Museum Bohol'}>
+<article class="bg-white"><header class="bg-chocolate-900 text-cream-50"><div class="max-w-4xl mx-auto px-4 sm:px-6 py-16"><a class="underline" href={fil ? '/fil/' : '/'}>{fil ? 'Chocolate Hills: Tahanan' : 'Chocolate Hills: Home'}</a><h1 class="text-3xl md:text-5xl font-display font-bold mt-6">National Museum of the Philippines – Bohol</h1><p class="mt-4">Tagbilaran City, Bohol</p>
+        <AttractionOpening notes={notes} plan={plan} locale={locale} hero />
+      </div></header>
+<div class="max-w-3xl mx-auto px-4 sm:px-6 py-12 space-y-8 text-chocolate-700 leading-relaxed">
+<AttractionOpening notes={notes} plan={plan} locale={locale} />
+      <AttractionAbout notes={notes} locale={locale} />
+      <AttractionBasics notes={notes} plan={plan} locale={locale} />
+      <figure id="place-photos"><img src="/national-museum-bohol-patrickroque01.jpg" alt={fil ? 'Harapan ng lumang kapitolyo na tahanan ng National Museum Bohol' : 'Facade of the former capitol housing National Museum Bohol'} width="3552" height="2664" loading="eager" /><figcaption class="text-sm mt-2">{fil ? 'Larawan noong 2023' : 'Photo from 2023'}: <a class="underline" href="https://commons.wikimedia.org/wiki/File:Old_Bohol_Capitol_National_Museum_facade_(CPG_Avenue,_Tagbilaran,_Bohol;_01-12-2023).jpg">Patrickroque01 / Wikimedia Commons</a>, <a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ({fil ? 'walang pagbabago' : 'unchanged'}).</figcaption></figure>
+      <AttractionStory notes={notes} plan={plan} locale={locale} />
+<section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Museo sa lumang kapitolyo' : 'A museum in the former capitol'}</h2><p class="mt-3">{fil ? 'Pinamamahalaan ng National Museum of the Philippines ang museong ito sa dating kapitolyo ng Bohol. Nasira ang makasaysayang gusali noong lindol ng 2013 at muling binuksan bilang museo noong 2018. Inilalarawan ng museo ang mga gallery tungkol sa eskultura ni Napoleon Abueva, sa lindol at sa likas na kasaysayan ng Bohol.' : 'The National Museum of the Philippines operates this museum in Bohol’s former provincial capitol. The historic building was damaged in the 2013 earthquake and reopened as a museum in 2018. The museum describes galleries on Napoleon Abueva’s sculpture, the earthquake and Bohol’s natural history.'}</p></section>
+<section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Planuhin ang pagbisita' : 'Plan your visit'}</h2><p class="mt-3">{fil ? 'Hanapin ang museo sa Carlos P. Garcia Avenue sa Poblacion 3, Tagbilaran. Ilista ito bilang hiwalay na hinto sa paglalakbay patungo o mula sa Chocolate Hills. Basahin ang visitor guidelines at tingnan ang mga anunsiyo para sa kasalukuyang oras bago umalis.' : 'Find the museum on Carlos P. Garcia Avenue in Poblacion 3, Tagbilaran. Allow it a separate stop on a journey to or from Chocolate Hills. Read the visitor guidelines and check notices for current hours before leaving.'}</p><p class="mt-3"><a class="underline font-semibold" href={search}>{fil ? 'Hanapin sa Google Maps' : 'Find it on Google Maps'}</a> · <a class="underline" href="https://reservation.nationalmuseum.gov.ph/reservation/book/region-museum">{fil ? 'Mga tuntunin at pagpapareserba sa museo' : 'Museum guidelines and booking'}</a></p></section>
+<section id="place-faq">
+        <h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Mga madalas itanong' : 'Frequently asked questions'}</h2>{faq.map(([q,a]) => <details class="mt-3 bg-cream-100 rounded-ch p-4"><summary class="font-semibold cursor-pointer">{q}</summary><p class="mt-3">{a}</p></details>)}</section>
+<p class="text-sm border-t pt-4">{fil ? 'Mga sanggunian' : 'Sources'}: <a class="underline" href="https://www.nationalmuseum.gov.ph/our-museums/regional-area-and-site-museums/bohol/">National Museum – Bohol</a> · <a class="underline" href="https://reservation.nationalmuseum.gov.ph/reservation/book/region-museum">PAMANA</a> · <a class="underline" href={fil ? '/fil/clarin-ancestral-house/' : '/clarin-ancestral-house/'}>{fil ? 'Bahay na Ninuno ng Clarin' : 'Clarin Ancestral House'}</a></p>
+
+      <AttractionTripEnd notes={notes} plan={plan} locale={locale} />
+    </div></article><script is:inline type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+</BaseLayout>

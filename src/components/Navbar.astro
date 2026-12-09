@@ -1,16 +1,27 @@
 ---
-import { getDictionary, type LocaleCode } from '../i18n';
+import { getDictionary, localizePath, type LocaleCode } from '../i18n';
 import LanguageSwitcher from './LanguageSwitcher.astro';
 
 const props = Astro.props as {
   locale: LocaleCode | string;
   currentPath: string;
   siteTitle: string;
+  placeGuide?: boolean;
 };
 const locale = (props.locale ?? 'en') as LocaleCode;
 const t = getDictionary(locale);
 
-const links = [
+const home = localizePath('/', locale);
+const fil = locale === 'fil';
+const links = props.placeGuide ? [
+  { href: '#attraction-about', label: t.nav.about },
+  { href: '#place-photos', label: t.nav.gallery },
+  { href: '#basic-information', label: fil ? 'Impormasyon' : 'Visitor information' },
+  { href: '#walking-itinerary', label: fil ? 'Ruta ng pagbisita' : 'Itinerary' },
+  { href: '#transport-guide', label: t.nav.map },
+  { href: '#place-faq', label: t.nav.faq },
+  { href: home + '#nearby', label: fil ? 'Mga kalapit na pasyalan' : 'Nearby attractions' },
+] : [
   { href: '#about', label: t.nav.about },
   { href: '#gallery', label: t.nav.gallery },
   { href: '#fees', label: t.nav.fees },
@@ -28,7 +39,7 @@ const links = [
 >
   <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between min-h-14 py-2 gap-2">
     <!-- Logo -->
-    <a href="#top" class="flex items-center gap-2 no-underline group" aria-label="Home">
+    <a href={props.placeGuide ? home : '#top'} class="flex items-center gap-2 no-underline group" aria-label={fil ? 'Tahanan' : 'Home'}>
       <img
         src="/favicon.svg"
         alt=""
@@ -67,7 +78,7 @@ const links = [
         id="menu-toggle"
         aria-controls="mobile-menu"
         class="p-2 rounded-lg text-chocolate-700 hover:bg-chocolate-100 transition-colors"
-        aria-label="Toggle menu"
+        aria-label={fil ? 'Buksan o isara ang menu' : 'Toggle menu'}
         aria-expanded="false"
       >
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

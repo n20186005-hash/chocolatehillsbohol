@@ -1,12 +1,17 @@
 ---
 import { ATTRACTION } from '../consts';
-import { getDictionary, type LocaleCode } from '../i18n';
+import { getDictionary, localizePath, type LocaleCode } from '../i18n';
+
+import { attractionMap, type AttractionNotes } from '../data/attraction-visit';
 
 const props = Astro.props as {
   locale: LocaleCode | string;
+  guide?: AttractionNotes;
 };
 const locale = (props.locale ?? 'en') as LocaleCode;
 const t = getDictionary(locale);
+const { guide } = props;
+const fil = locale === 'fil';
 ---
 
 <footer class="bg-chocolate-900 text-chocolate-200 py-12">
@@ -27,9 +32,11 @@ const t = getDictionary(locale);
           <span class="text-lg font-bold text-cream-300">{t._meta.siteTitleShort}</span>
         </div>
         <p class="text-sm text-chocolate-400 leading-relaxed">
-          {ATTRACTION.name}<br />
-          {ATTRACTION.addressStreet}, {ATTRACTION.addressCity}<br />
-          {ATTRACTION.addressRegion}, {ATTRACTION.addressCountry}
+          {guide ? <>{guide.name[locale]}<br />{guide.municipality}, Bohol</> : <>
+            {ATTRACTION.name}<br />
+            {ATTRACTION.addressStreet}, {ATTRACTION.addressCity}<br />
+            {ATTRACTION.addressRegion}, {ATTRACTION.addressCountry}
+          </>}
         </p>
       </div>
 
@@ -37,11 +44,12 @@ const t = getDictionary(locale);
       <div class="sm:col-span-1">
         <h4 class="text-cream-300 font-semibold mb-2 text-sm uppercase tracking-wider">{t.footer.quickLinks}</h4>
         <ul class="space-y-1 text-sm">
-          <li><a href="#about" class="hover:text-cream-300 transition-colors">{t.nav.about}</a></li>
-          <li><a href="#gallery" class="hover:text-cream-300 transition-colors">{t.nav.gallery}</a></li>
-          <li><a href="#fees" class="hover:text-cream-300 transition-colors">{t.nav.fees}</a></li>
-          <li><a href="#transport" class="hover:text-cream-300 transition-colors">{t.nav.transport}</a></li>
-          <li><a href="#faq" class="hover:text-cream-300 transition-colors">{t.nav.faq}</a></li>
+          <li><a href={guide ? '#attraction-about' : '#about'} class="hover:text-cream-300 transition-colors">{t.nav.about}</a></li>
+          <li><a href={guide ? '#place-photos' : '#gallery'} class="hover:text-cream-300 transition-colors">{t.nav.gallery}</a></li>
+          <li><a href={guide ? '#basic-information' : '#fees'} class="hover:text-cream-300 transition-colors">{t.nav.fees}</a></li>
+          <li><a href={guide ? '#transport-guide' : '#transport'} class="hover:text-cream-300 transition-colors">{t.nav.transport}</a></li>
+          <li><a href={guide ? '#place-faq' : '#faq'} class="hover:text-cream-300 transition-colors">{t.nav.faq}</a></li>
+          {guide && <li><a href={localizePath('/', locale) + '#nearby'} class="hover:text-cream-300 transition-colors">{fil ? 'Mga kalapit na pasyalan' : 'Nearby attractions'}</a></li>}
         </ul>
       </div>
 
@@ -49,7 +57,7 @@ const t = getDictionary(locale);
       <div class="sm:col-span-1">
         <h4 class="text-cream-300 font-semibold mb-2 text-sm uppercase tracking-wider">{t.footer.findUs}</h4>
         <a
-          href={ATTRACTION.maps.share}
+          href={guide ? attractionMap(guide.mapTarget).search : ATTRACTION.maps.share}
           target="_blank"
           rel="noopener noreferrer"
           class="inline-flex items-center gap-2 text-sm text-chocolate-400 hover:text-cream-300 transition-colors"
@@ -72,8 +80,8 @@ const t = getDictionary(locale);
         {t.footer.copyright.replace('{year}', String(new Date().getFullYear()))}
       </p>
     </div>
-    <p class="border-t border-chocolate-700 mt-6 pt-4 text-[11px] text-chocolate-500 leading-relaxed">
+    {!guide && <p class="border-t border-chocolate-700 mt-6 pt-4 text-[11px] text-chocolate-500 leading-relaxed">
       {t.footer.reviewNote}
-    </p>
+    </p>}
   </div>
 </footer>

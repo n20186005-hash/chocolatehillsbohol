@@ -13,6 +13,7 @@ import ResponsibilitySection from './ResponsibilitySection.astro';
 import { ATTRACTION, ENTITY, SITE } from '../consts';
 import { getDictionary, localizePath, type LocaleCode } from '../i18n';
 import { TOPICS, TOPIC_GROUPS } from '../data/topics';
+import AttractionDirectory from './AttractionDirectory.astro';
 
 const props = Astro.props as {
   locale: LocaleCode | string;
@@ -596,6 +597,7 @@ function replace(template: string, vars: Record<string, string | number>): strin
         <!-- 4.3 周边语义集群描述 -->
         <p class="text-chocolate-700 mt-3 max-w-2xl mx-auto text-sm leading-relaxed" set:html={replace(t.nearby.clusterIntro, { landmark1: ATTRACTION.nearbyLandmark1, landmark2: ATTRACTION.nearbyLandmark2 })} />
       </div>
+      <AttractionDirectory locale={locale} />
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
         {nearbyList.map((spot) => (
           <div class="bg-cream-100 rounded-ch shadow-hill p-5 hover:shadow-hill-lg transition-all hover:-translate-y-1">

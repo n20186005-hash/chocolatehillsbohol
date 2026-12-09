@@ -1,0 +1,113 @@
+---
+import AttractionOpening from './AttractionOpening.astro';
+import AttractionBasics from './AttractionBasics.astro';
+import AttractionTripEnd from './AttractionTripEnd.astro';
+import { attractionPlans } from '../data/attraction-plan';
+import AttractionAbout from './AttractionAbout.astro';
+import AttractionStory from './AttractionStory.astro';
+import { attractionNotes, attractionMap } from '../data/attraction-visit';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import guides from '../data/geopark-guides.json';
+import { SITE } from '../consts';
+
+const { slug, locale } = Astro.props as { slug: keyof typeof guides; locale: 'en' | 'fil' };
+const guide = guides[slug];
+const content = guide[locale];
+const filipino = locale === 'fil';
+const prefix = filipino ? '/fil' : '';
+const path = '/' + slug + '/';
+const notes = attractionNotes[slug];
+const plan = attractionPlans[slug];
+const { search, directions } = attractionMap(notes.mapTarget);
+const questions = [...content.faq, notes[locale].faq, ...plan[locale].faq];
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: locale,
+  ...(SITE.url ? { url: new URL(prefix + path, SITE.url).href } : {}),
+  mainEntity: questions.map(([question, answer]) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: { '@type': 'Answer', text: answer },
+  })),
+};
+const relatedHeading = filipino ? 'Iba pang pasyalan sa Bohol' : 'Other places in Bohol';
+---
+<BaseLayout
+  locale={locale} currentPath={path} title={content.title} description={content.description}
+  ogTitle={content.title} ogDescription={content.description} placePage={true}
+  placeImage={guide.image} placeImageType="image/webp" placeImageWidth={guide.imageWidth}
+  placeImageHeight={guide.imageHeight} placeImageAlt={content.alt}
+>
+  <article class="bg-white">
+    <header class="bg-chocolate-900 text-cream-50">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 py-16">
+        <a class="underline" href={prefix + '/#nearby'}>{filipino ? 'Mga pasyalan sa Bohol' : 'Places to visit in Bohol'}</a>
+        <h1 class="text-3xl md:text-5xl font-display font-bold mt-6">{content.name}</h1>
+        <p class="mt-4">{guide.location}</p>
+
+        <AttractionOpening notes={notes} plan={plan} locale={locale} hero />
+      </div>
+    </header>
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12 space-y-8 text-chocolate-700 leading-relaxed">
+      <AttractionOpening notes={notes} plan={plan} locale={locale} intro={content.intro} />
+      <AttractionAbout notes={notes} locale={locale} />
+      <AttractionBasics notes={notes} plan={plan} locale={locale} />
+      <figure id="place-photos">
+        <img class="max-w-full h-auto rounded-ch" src={guide.image} alt={content.alt} width={guide.imageWidth} height={guide.imageHeight} />
+        <figcaption class="text-sm mt-2">
+          <a class="underline" href={guide.photoSource}>
+            {filipino ? 'Larawan mula sa Tanggapan ng Turismo ng Bohol' : 'Photo from Bohol Provincial Tourism'}
+          </a>
+        </figcaption>
+      </figure>
+      <AttractionStory notes={notes} plan={plan} locale={locale} />
+      <section class="bg-cream-100 rounded-ch p-5">
+        <h2 class="text-2xl font-bold text-chocolate-900">{filipino ? 'Bago bumiyahe' : 'Plan your visit'}</h2>
+        <dl class="mt-3 space-y-3">
+          <div>
+            <dt class="font-semibold">{filipino ? 'Lokasyon' : 'Location'}</dt>
+            <dd>{guide.location}</dd>
+          </div>
+          <div>
+            <dt class="font-semibold">{filipino ? 'Daan at babaan' : 'Approach and drop-off'}</dt>
+            <dd class="flex flex-wrap gap-x-4">
+              <a class="underline" href={search}>{filipino ? 'Hanapin ang lugar sa Google Maps' : 'Find the place in Google Maps'}</a>
+              <a class="underline" href={directions}>{filipino ? 'Tingnan ang ruta' : 'Get directions'}</a>
+            </dd>
+          </div>
+          <div>
+            <dt class="font-semibold">{filipino ? 'Tanggapan para sa mga bisita' : 'Visitor enquiries'}</dt>
+            <dd>
+              <a class="underline" href={guide.visitorContact}>{filipino ? 'Magtanong sa turismo ng Bohol' : 'Contact Bohol Tourism'}</a>
+            </dd>
+          </div>
+        </dl>
+      </section>
+      <section id="place-faq">
+        <h2 class="text-2xl font-bold text-chocolate-900">{filipino ? 'Mga madalas itanong' : 'Frequently asked questions'}</h2>
+        {questions.map(([question, answer]) => (
+          <details class="mt-3 bg-cream-100 rounded-ch p-4">
+            <summary class="font-semibold cursor-pointer">{question}</summary>
+            <p class="mt-3">{answer}</p>
+          </details>
+        ))}
+      </section>
+      <nav aria-label={relatedHeading}>
+        <h2 class="text-2xl font-bold text-chocolate-900">{relatedHeading}</h2>
+        <ul class="mt-3 list-disc pl-5">
+          {guide.related.map((place) => (
+            <li><a class="underline" href={prefix + '/' + place.slug + '/'}>{place[locale]}</a></li>
+          ))}
+        </ul>
+      </nav>
+      <p class="text-sm border-t pt-4">
+        <a class="underline" href={guide.source}>{filipino ? 'Opisyal na sanggunian' : 'Official visitor or heritage source'}</a>
+        {guide.source !== guide.catalogue && <> · <a class="underline" href={guide.catalogue}>Bohol Island UNESCO Global Geopark</a></>}
+      </p>
+
+      <AttractionTripEnd notes={notes} plan={plan} locale={locale} />
+    </div>
+  </article>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+</BaseLayout>

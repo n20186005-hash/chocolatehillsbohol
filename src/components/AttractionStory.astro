@@ -1,0 +1,38 @@
+---
+import type { AttractionNotes } from '../data/attraction-visit';
+import type { AttractionPlan, GuideLocale } from '../data/attraction-plan';
+
+const { notes, plan, locale } = Astro.props as { notes: AttractionNotes; plan: AttractionPlan; locale: GuideLocale };
+const fil = locale === 'fil';
+const copy = notes[locale];
+const extra = notes.photoExtra;
+---
+<section class="space-y-5" aria-labelledby="attraction-character">
+  <div>
+    <h2 id="attraction-character" class="text-2xl font-display font-bold text-chocolate-900">{fil ? 'Kasaysayan at mga detalyeng mapapansin' : 'History, character and what to look for'}</h2>
+    <p class="mt-3">{copy.character}</p>
+  </div>
+  <section aria-labelledby="walking-itinerary">
+    <h2 id="walking-itinerary" class="text-2xl font-display font-bold text-chocolate-900">{fil ? 'Ruta ng pagbisita' : 'Suggested visitor route'}</h2>
+    <ol class="mt-3 list-decimal space-y-2 pl-6">
+      {plan[locale].steps.map(step => <li class="pl-2">{step}</li>)}
+    </ol>
+  </section>
+  <section class="bg-cream-100 rounded-ch p-4" aria-labelledby="visitor-rules">
+    <h2 id="visitor-rules" class="text-lg font-bold text-chocolate-900">{fil ? 'Mga dapat tandaan' : 'Visitor guidelines'}</h2>
+    <p class="mt-2">{plan[locale].notice}</p>
+  </section>
+  <div>
+    <h3 class="text-lg font-bold text-chocolate-900">{fil ? 'Saan kukuha ng larawan' : 'Where to take photos'}</h3>
+    <p class="mt-2">{copy.photo}</p>
+  </div>
+  {extra && (
+    <figure>
+      <img class="max-w-full h-auto rounded-ch" src={extra.src} alt={extra[locale]}
+        width={extra.width} height={extra.height} loading="lazy" decoding="async" />
+      <figcaption class="text-sm mt-2">
+        {extra[locale]} · <a class="underline" href={extra.source}>{extra.byline}</a>
+      </figcaption>
+    </figure>
+  )}
+</section>

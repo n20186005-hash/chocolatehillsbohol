@@ -1,0 +1,56 @@
+---
+import AttractionOpening from './AttractionOpening.astro';
+import AttractionBasics from './AttractionBasics.astro';
+import AttractionTripEnd from './AttractionTripEnd.astro';
+import { attractionPlans } from '../data/attraction-plan';
+import AttractionAbout from './AttractionAbout.astro';
+import AttractionStory from './AttractionStory.astro';
+import { attractionNotes, attractionMap } from '../data/attraction-visit';
+import BaseLayout from '../layouts/BaseLayout.astro';
+const { locale } = Astro.props as { locale: 'en' | 'fil' };
+const fil = locale === 'fil';
+const path = '/loboc-church/';
+const title = fil ? 'Simbahan ng Loboc: Kasaysayan at Gabay sa Pagbisita | Bohol' : 'Loboc Church: History and Visitor Guide | Bohol';
+const description = fil ? 'Tuklasin ang Simbahan ni San Pedro Apostol sa Loboc, Bohol, at planuhin ang pagbisita sa makasaysayang simbahan.' : 'Discover San Pedro Apostol Church in Loboc, Bohol, and plan a respectful visit to this historic church.';
+const notes = attractionNotes['loboc-church'];
+const plan = attractionPlans['loboc-church'];
+const { search } = attractionMap(notes.mapTarget);
+const faq = [...(fil ? [
+['Nasaan ang Simbahan ng Loboc?', 'Hanapin ang San Pedro Apostol Parish Church sa Loboc, Bohol, sa Loay Interior Road. Gamitin ang mapa sa pahinang ito upang planuhin ang biyahe.'],
+['Ano ang makikita sa simbahan?', 'Pansinin ang arkitektura ng simbahan at ang hiwalay na kampanaryo. Binabanggit din ng Bohol Tourism ang mga pintura sa kisame at mga ukit.'],
+['Maaari bang pumasok sa loob?', 'Ang simbahan ay lugar ng pagsamba. Tingnan ang mga anunsiyo sa lugar at igalang ang mga misa at iba pang seremonya; maaaring magbago ang pagpasok.'],
+['May bayad ba sa pagpasok?', 'Magtanong sa parokya o sa tanggapan ng turismo ng Loboc tungkol sa anumang kasalukuyang bayad bago bumiyahe.'],
+['Ano ang angkop na asal sa pagbisita?', 'Manamit nang naaangkop sa lugar ng pagsamba, magsalita nang mahina at magtanong bago kumuha ng larawan sa loob.'],
+['Ano pa ang maaaring isama sa paglalakbay?', 'Maaaring pag-isipan ang Loboc River sa parehong bayan. Maglaan ng hiwalay na oras at alamin ang mga kasalukuyang alok bago mag-book.'],
+] : [
+['Where is Loboc Church?', 'Find San Pedro Apostol Parish Church on Loay Interior Road in Loboc, Bohol. Use the map link on this page to plan your journey.'],
+['What should I look for at the church?', 'Look at the church architecture and its separate bell tower. Bohol Tourism also describes ceiling paintings and carvings.'],
+['Can I go inside?', 'This is a place of worship. Follow notices at the church and respect Mass and other services; visitor access can change.'],
+['Is there an entrance fee?', 'Ask the parish or Loboc tourism office about any current charges before travelling.'],
+['How should I behave during a visit?', 'Dress for a place of worship, speak quietly and ask before taking photographs inside.'],
+['What else can I combine with the visit?', 'Consider the Loboc River in the same town. Allow separate time and check current offerings before booking a river trip.'],
+]), notes[locale].faq, ...plan[locale].faq];
+const faqLd = {'@context':'https://schema.org','@type':'FAQPage',inLanguage:locale,mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
+---
+<BaseLayout locale={locale} currentPath={path} title={title} description={description} ogTitle={title} ogDescription={description} placePage={true}>
+  <article class="bg-white">
+    <header class="bg-chocolate-900 text-cream-50"><div class="max-w-4xl mx-auto px-4 sm:px-6 py-16"><a class="underline" href={fil ? '/fil/' : '/'}>{fil ? 'Chocolate Hills: Tahanan' : 'Chocolate Hills: Home'}</a><h1 class="text-3xl md:text-5xl font-display font-bold mt-6">{fil ? 'Simbahan ng Loboc' : 'Loboc Church'}</h1><p class="mt-4">{fil ? 'Simbahan ni San Pedro Apostol · Loboc, Bohol' : 'San Pedro Apostol Parish Church · Loboc, Bohol'}</p>
+        <AttractionOpening notes={notes} plan={plan} locale={locale} hero />
+      </div></header>
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12 space-y-8 text-chocolate-700 leading-relaxed">
+      <AttractionOpening notes={notes} plan={plan} locale={locale} />
+      <AttractionAbout notes={notes} locale={locale} />
+      <AttractionBasics notes={notes} plan={plan} locale={locale} />
+      <figure id="place-photos"><img src="/loboc-church-patrickroque01.jpg" alt={fil ? 'Simbahan ng Loboc sa Bohol' : 'Loboc Church in Bohol'} width="3552" height="2664" loading="eager" /><figcaption class="text-sm mt-2">{fil ? 'Larawan' : 'Photo'}: <a class="underline" href="https://commons.wikimedia.org/wiki/File:Loboc_Church_(Loay_Interior_Road,_Loboc,_Bohol;_01-12-2023).jpg">Patrickroque01 / Wikimedia Commons</a>, <a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ({fil ? 'walang pagbabago' : 'unchanged'}).</figcaption></figure>
+      <AttractionStory notes={notes} plan={plan} locale={locale} />
+      <section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Isang makasaysayang simbahan sa Loboc' : 'A historic church in Loboc'}</h2><p class="mt-3">{fil ? 'Itinatag ang misyon sa Loboc noong 1597. Ayon sa National Historical Commission of the Philippines, natapos ang kasalukuyang simbahan noong 1734; hiwalay ang oktagonal na kampanaryo. Isa itong aktibong lugar ng pagsamba, kaya igalang ang mga seremonya habang bumibisita.' : 'The Loboc mission was established in 1597. According to the National Historical Commission of the Philippines, the present church was completed in 1734; its octagonal bell tower stands separately. It remains a place of worship, so allow services to continue undisturbed.'}</p></section>
+      <section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Pagpunta at pagpaplano' : 'Getting there and planning'}</h2><p class="mt-3">{fil ? 'Hanapin ang simbahan sa Loay Interior Road sa bayan ng Loboc. Bago umalis, makipag-ugnayan sa Loboc Tourism para sa kasalukuyang oras ng pagpasok at mga pagsasaayos sa pagbisita. Isama ang Loboc River sa plano kung nais mong maglaan ng mas maraming oras sa bayan.' : 'Find the church on Loay Interior Road in Loboc town. Before setting out, contact Loboc Tourism for current access and visiting arrangements. Consider pairing the church with time by the Loboc River.'}</p><p class="mt-3"><a class="underline font-semibold" href={search}>{fil ? 'Hanapin ang simbahan sa Google Maps' : 'Find the church on Google Maps'}</a> · <a class="underline" href="https://tourism.bohol.gov.ph/visitbohol-loboc/">{fil ? 'Loboc Tourism' : 'Loboc Tourism'}</a></p></section>
+      <section id="place-faq">
+        <h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Mga madalas itanong' : 'Frequently asked questions'}</h2>{faq.map(([q,a]) => <details class="mt-3 bg-cream-100 rounded-ch p-4"><summary class="font-semibold cursor-pointer">{q}</summary><p class="mt-3">{a}</p></details>)}</section>
+      <p class="text-sm border-t pt-4">{fil ? 'Mga sanggunian' : 'Sources'}: <a class="underline" href="https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-san-pedro-apostol-loboc-church/">NHCP</a> · <a class="underline" href="https://tourism.bohol.gov.ph/visitbohol-loboc/">Bohol Tourism</a></p>
+
+      <AttractionTripEnd notes={notes} plan={plan} locale={locale} />
+    </div>
+  </article>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+</BaseLayout>

@@ -1,0 +1,52 @@
+---
+import AttractionOpening from './AttractionOpening.astro';
+import AttractionBasics from './AttractionBasics.astro';
+import AttractionTripEnd from './AttractionTripEnd.astro';
+import { attractionPlans } from '../data/attraction-plan';
+import AttractionAbout from './AttractionAbout.astro';
+import AttractionStory from './AttractionStory.astro';
+import { attractionNotes, attractionMap } from '../data/attraction-visit';
+import BaseLayout from '../layouts/BaseLayout.astro';
+const { locale } = Astro.props as {locale: 'en' | 'fil'};
+const fil = locale === 'fil';
+const title = fil ? 'Kambal na Tulay ng Sipatan, Sevilla | Gabay sa Bohol' : 'Sipatan Twin Hanging Bridge, Sevilla | Bohol Guide';
+const description = fil ? 'Planuhin ang pagbisita sa kambal na hanging bridge ng Sipatan sa Sevilla, Bohol, at alamin ang kasaysayan at lokasyon nito.' : 'Plan a visit to the Sipatan Twin Hanging Bridge in Sevilla, Bohol, and learn its location and local history.';
+const notes = attractionNotes['sipatan-hanging-bridge'];
+const plan = attractionPlans['sipatan-hanging-bridge'];
+const { search } = attractionMap(notes.mapTarget);
+const faq = [...(fil ? [
+['Nasaan ang kambal na tulay?', 'Nasa Sevilla, Bohol ang tulay at nag-uugnay sa Sitio Sipatan ng Barangay Ewon at Sitio Ilawod ng Barangay Lobgob. Gamitin ang mapa bago bumiyahe.'],
+['Bakit may dalawang tulay?', 'Magkatabing tawiran ang tinutukoy bilang kambal na tulay. Sundin ang mga karatula at direksiyon ng mga tagapangasiwa sa pagdaan.'],
+['Ano ang yari sa tulay?', 'Ayon sa Bohol Tourism, kawayan ang tradisyonal na lapag at bakal na kable ang sumusuporta sa tulay. Maglakad nang maingat at humawak sa gilid.'],
+['Bakit ito itinayo?', 'Ginamit ang orihinal na tulay upang makatawid ang mga residente kasama ang kanilang mga produktong bukid at alagang hayop.'],
+['Magkano ang pagpasok at kailan bukas?', 'Makipag-ugnayan sa Bohol Provincial Tourism Office para sa kasalukuyang bayad at oras bago bumiyahe; maaaring magbago ang mga ito.'],
+['Maaari ba itong isama sa pagbisita sa Chocolate Hills?', 'Oo, inilalarawan ito ng Bohol Tourism bilang hintuan sa daan patungong Carmen. Maglaan ng hiwalay na oras at suriin ang ruta bago umalis.'],
+] : [
+['Where is the twin bridge?', 'The bridge is in Sevilla, Bohol, linking Sitio Sipatan in Barangay Ewon with Sitio Ilawod in Barangay Lobgob. Check the map before setting out.'],
+['Why is it called the twin bridge?', 'The attraction consists of paired crossings. Follow signs and the directions of staff when choosing where to walk.'],
+['What is the bridge made from?', 'Bohol Tourism describes a traditional bamboo deck supported by steel cables. Walk carefully and use the side rails.'],
+['Why was the bridge built?', 'The original crossing helped local residents transport farm and livestock products across the river.'],
+['What are the current hours and charges?', 'Ask the Bohol Provincial Tourism Office about current opening and any fee before travelling; conditions can change.'],
+['Can I combine it with Chocolate Hills?', 'Yes. Bohol Tourism describes it as a stop on the way to Carmen. Allow separate time and check your route before setting off.'],
+]), notes[locale].faq, ...plan[locale].faq];
+const faqLd = {'@context':'https://schema.org','@type':'FAQPage',inLanguage:locale,mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
+---
+<BaseLayout locale={locale} currentPath="/sipatan-hanging-bridge/" title={title} description={description} ogTitle={title} ogDescription={description} placePage={true} placeImage="/sipatan-bridge-andrewhaimerl.jpg" placeImageWidth={4023} placeImageHeight={2672} placeImageAlt={fil ? 'Hanging bridge sa Sipatan, Sevilla' : 'Sipatan hanging bridge in Sevilla'}>
+<article class="bg-white"><header class="bg-chocolate-900 text-cream-50"><div class="max-w-4xl mx-auto px-4 sm:px-6 py-16"><a class="underline" href={fil ? '/fil/' : '/'}>{fil ? 'Chocolate Hills: Tahanan' : 'Chocolate Hills: Home'}</a><h1 class="text-3xl md:text-5xl font-display font-bold mt-6">{fil ? 'Kambal na Tulay ng Sipatan' : 'Sipatan Twin Hanging Bridge'}</h1><p class="mt-4">Sevilla, Bohol</p>
+        <AttractionOpening notes={notes} plan={plan} locale={locale} hero />
+      </div></header>
+<div class="max-w-3xl mx-auto px-4 sm:px-6 py-12 space-y-8 text-chocolate-700 leading-relaxed">
+<AttractionOpening notes={notes} plan={plan} locale={locale} />
+      <AttractionAbout notes={notes} locale={locale} />
+      <AttractionBasics notes={notes} plan={plan} locale={locale} />
+      <figure id="place-photos"><img src="/sipatan-bridge-andrewhaimerl.jpg" alt={fil ? 'Hanging bridge sa Sipatan, Sevilla, Bohol' : 'Sipatan hanging bridge in Sevilla, Bohol'} width="4023" height="2672" loading="eager" /><figcaption class="text-sm mt-2">{fil ? 'Larawan' : 'Photo'}: <a class="underline" href="https://commons.wikimedia.org/wiki/File:Sipatan_Twin_Hanging_Bridge.jpg">Andrewhaimerl / Wikimedia Commons</a>, <a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ({fil ? 'walang pagbabago' : 'unchanged'}).</figcaption></figure>
+      <AttractionStory notes={notes} plan={plan} locale={locale} />
+<section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Isang tawiran sa Sevilla' : 'A crossing in Sevilla'}</h2><p class="mt-3">{fil ? 'Inilalarawan ng Bohol Tourism ang tulay bilang ugnayan ng Sipatan sa Ewon at Ilawod sa Lobgob. Orihinal itong ginamit ng mga residente upang maghatid ng mga produkto sa kabila ng ilog. May tradisyonal na lapag na kawayan ang tawiran at mga kable na bakal.' : 'Bohol Tourism describes the bridge as a link between Sipatan in Ewon and Ilawod in Lobgob. Residents originally used the crossing to transport products across the river. Its traditional bamboo deck is supported by steel cables.'}</p></section>
+<section><h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Planuhin ang pagbisita' : 'Plan your visit'}</h2><p class="mt-3">{fil ? 'Maaari itong isama sa biyahe patungong Chocolate Hills sa Carmen. Tingnan ang lagay ng panahon, sundin ang mga karatula at magtanong tungkol sa kasalukuyang oras at bayad bago umalis.' : 'Consider the bridge as a stop on a journey to Chocolate Hills in Carmen. Check the weather, follow signs on site, and ask about current access and charges before leaving.'}</p><p class="mt-3"><a class="underline font-semibold" href={search}>{fil ? 'Hanapin sa Google Maps' : 'Find it on Google Maps'}</a> · <a class="underline" href="https://tourism.bohol.gov.ph/visitbohol-sevilla/">Bohol Tourism</a></p></section>
+<section id="place-faq">
+        <h2 class="text-2xl font-bold text-chocolate-900">{fil ? 'Mga madalas itanong' : 'Frequently asked questions'}</h2>{faq.map(([q,a]) => <details class="mt-3 bg-cream-100 rounded-ch p-4"><summary class="font-semibold cursor-pointer">{q}</summary><p class="mt-3">{a}</p></details>)}</section>
+<p class="text-sm border-t pt-4">{fil ? 'Sanggunian' : 'Source'}: <a class="underline" href="https://tourism.bohol.gov.ph/visitbohol-sevilla/">Bohol Provincial Tourism Office</a> · <a class="underline" href={fil ? '/fil/loboc-church/' : '/loboc-church/'}>{fil ? 'Simbahan ng Loboc' : 'Loboc Church'}</a></p>
+
+      <AttractionTripEnd notes={notes} plan={plan} locale={locale} />
+    </div></article><script is:inline type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+</BaseLayout>

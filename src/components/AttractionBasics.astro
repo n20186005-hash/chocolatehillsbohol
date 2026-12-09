@@ -1,0 +1,40 @@
+---
+import { attractionMap, type AttractionNotes } from '../data/attraction-visit';
+import { attractionType, type AttractionPlan, type GuideLocale } from '../data/attraction-plan';
+
+const { notes, plan, locale } = Astro.props as { notes: AttractionNotes; plan: AttractionPlan; locale: GuideLocale };
+const fil = locale === 'fil';
+const content = plan[locale];
+const { directions } = attractionMap(notes.mapTarget);
+const byWater = ['island', 'mangrove', 'heritage'].includes(plan.type);
+const typesOfTravel = byWater
+  ? (fil ? 'Sasakyang panlupa patungo sa tagpuan, kasunod ng bangka o tawid na itinakda para sa pagbisita.' : 'Travel by road to the agreed meeting point, then use the assigned boat or crossing arrangement.')
+  : (fil ? 'Mag-ayos ng sasakyan o lokal na drayber hanggang sa pampublikong babaan. Magkasundo kung saan magkikita sa pagbalik.' : 'Arrange a ride or local driver to the public drop-off and agree on where to meet on the return.');
+const source = 'source' in plan ? plan.source : notes.authority;
+---
+<section class="space-y-5" aria-labelledby="basic-information">
+  <h2 id="basic-information" class="text-2xl font-display font-bold text-chocolate-900">{fil ? 'Pangunahing impormasyon' : 'Basic information'}</h2>
+  <dl class="divide-y divide-chocolate-100 border-y border-chocolate-100">
+    <div class="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]"><dt class="font-semibold">{fil ? 'Pangalan' : 'Name'}</dt><dd>{notes.name[locale]}</dd></div>
+    <div class="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]"><dt class="font-semibold">{fil ? 'Uri ng pasyalan' : 'Attraction type'}</dt><dd>{attractionType(plan, locale)}</dd></div>
+    <div class="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]"><dt class="font-semibold">{fil ? 'Address o lugar' : 'Address or area'}</dt><dd>{content.address}, {fil ? 'Pilipinas' : 'Philippines'}</dd></div>
+    <div class="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]"><dt class="font-semibold">{fil ? 'Pamamahala' : 'Management'}</dt><dd><a href="#attraction-about" class="underline">{fil ? 'Tagapangasiwa at opisyal na sanggunian' : 'Site authority and official source'}</a></dd></div>
+  </dl>
+  <div class="grid gap-4 sm:grid-cols-2">
+    <section class="bg-cream-100 rounded-ch p-4">
+      <h3 class="text-lg font-bold text-chocolate-900">{fil ? 'Oras ng pagbisita' : 'Opening hours and access'}</h3>
+      <p class="mt-2">{content.hours}</p>
+    </section>
+    <section class="bg-cream-100 rounded-ch p-4">
+      <h3 class="text-lg font-bold text-chocolate-900">{fil ? 'Bayad sa pagpasok' : 'Tickets and fees'}</h3>
+      <p class="mt-2">{content.fees}</p>
+    </section>
+  </div>
+  <a class="inline-block text-sm underline" href={source}>{fil ? 'Opisyal na oras, pagpasok at pagbisita' : 'Official access and visitor information'}</a>
+  <section aria-labelledby="arrival-options">
+    <h2 id="arrival-options" class="text-2xl font-display font-bold text-chocolate-900">{fil ? 'Sasakyan at pagdating' : 'Transport and arrival'}</h2>
+    <p class="mt-3 font-semibold">{typesOfTravel}</p>
+    <p class="mt-2">{notes[locale].walk}</p>
+    <a class="inline-block mt-3 font-semibold underline" href={directions}>{fil ? 'Tingnan ang ruta sa Google Maps' : 'Get directions in Google Maps'}</a>
+  </section>
+</section>

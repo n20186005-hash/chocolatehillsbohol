@@ -794,7 +794,7 @@ export const en = {
     quickLinks: 'Quick Links',
     findUs: 'Find Us',
     viewOnMaps: 'View on Google Maps',
-    disclaimer: 'Independent travel guide. Not affiliated with or or endorsed by the Chocolate Hills Complex or the Philippine government.',
+    disclaimer: 'Independent travel guide. Not affiliated with or endorsed by the Chocolate Hills Complex or the Philippine government.',
     reviewNote:
       'The Google Maps rating is a dated snapshot; use the source link for current reviews.',
     copyright: '© {year} All rights reserved.',

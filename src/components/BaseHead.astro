@@ -11,6 +11,12 @@ const props = Astro.props as {
   alternates?: 'full' | 'en-only';
   ogTitle?: string;
   ogDescription?: string;
+  placePage?: boolean;
+  placeImage?: string;
+  placeImageWidth?: number;
+  placeImageHeight?: number;
+  placeImageAlt?: string;
+  placeImageType?: string;
 };
 const locale = (props.locale ?? 'en') as LocaleCode;
 const t = getDictionary(locale);
@@ -44,7 +50,7 @@ const ogDescription = props.ogDescription ?? t._meta.ogDescription;
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
 
 <!-- LCP: preload 首屏 Hero 图（WebP） -->
-<link rel="preload" as="image" href={heroWebp} type="image/webp" fetchpriority="high" />
+{!props.placePage && <link rel="preload" as="image" href={heroWebp} type="image/webp" fetchpriority="high" />}
 
 <!-- PWA -->
 <link rel="manifest" href="/manifest.webmanifest" />
@@ -56,10 +62,13 @@ const ogDescription = props.ogDescription ?? t._meta.ogDescription;
 <meta name="mobile-web-app-capable" content="yes" />
 
 <!-- Geo meta (实体坐标绑定) -->
+{!props.placePage && <>
 <meta name="geo.region" content="PH-BOH" />
 <meta name="geo.placename" content={`${ENTITY.cityName}, ${ENTITY.stateProvince}, ${ENTITY.countryName}`} />
 <meta name="geo.position" content={`${ENTITY.latitude};${ENTITY.longitude}`} />
 <meta name="ICBM" content={`${ENTITY.latitude}, ${ENTITY.longitude}`} />
+
+</>}
 
 <!-- Canonical -->
 {
@@ -84,12 +93,12 @@ const ogDescription = props.ogDescription ?? t._meta.ogDescription;
     ? (
       <>
         <meta property="og:url" content={new URL(localizePath(currentPath, locale), SITE.url).href} />
-        <meta property="og:image" content={new URL(ATTRACTION.heroImage, SITE.url).href} />
-        <meta property="og:image:secure_url" content={new URL(ATTRACTION.heroImage, SITE.url).href} />
-        <meta property="og:image:type" content="image/jpeg" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="800" />
-        <meta property="og:image:alt" content={t._meta.ogImageAlt} />
+        <meta property="og:image" content={new URL(props.placePage ? (props.placeImage ?? '/loboc-church-patrickroque01.jpg') : ATTRACTION.heroImage, SITE.url).href} />
+        <meta property="og:image:secure_url" content={new URL(props.placePage ? (props.placeImage ?? '/loboc-church-patrickroque01.jpg') : ATTRACTION.heroImage, SITE.url).href} />
+        <meta property="og:image:type" content={props.placeImageType ?? "image/jpeg"} />
+        <meta property="og:image:width" content={props.placePage ? String(props.placeImageWidth ?? 3552) : "1200"} />
+        <meta property="og:image:height" content={props.placePage ? String(props.placeImageHeight ?? 2664) : "800"} />
+        <meta property="og:image:alt" content={props.placePage ? (props.placeImageAlt ?? "Loboc Church, Bohol") : t._meta.ogImageAlt} />
       </>
     )
     : <meta property="og:image" content="/gallery/chocolate-hills-1.jpg" />
@@ -98,13 +107,14 @@ const ogDescription = props.ogDescription ?? t._meta.ogDescription;
 <meta property="og:title" content={ogTitle} />
 <meta property="og:description" content={ogDescription} />
 <meta property="og:locale" content={t._meta.ogLocale} />
-<meta property="og:locale:alternate" content="fil_PH" />
-<meta property="og:locale:alternate" content="en_PH" />
+{alternates === 'full' && <meta property="og:locale:alternate" content={locale === 'fil' ? 'en_PH' : 'fil_PH'} />}
 <meta property="og:site_name" content={t._meta.siteTitle} />
+{!props.placePage && <>
 <meta property="og:latitude" content={String(ATTRACTION.lat)} />
 <meta property="og:longitude" content={String(ATTRACTION.lng)} />
+</>}
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content={t._meta.ogTitle} />
-<meta name="twitter:description" content={t._meta.ogDescription} />
-<meta name="twitter:image" content={SITE.url ? new URL(ATTRACTION.heroImage, SITE.url).href : ATTRACTION.heroImage} />
-<meta name="twitter:image:alt" content={t._meta.ogImageAlt} />
+<meta name="twitter:title" content={ogTitle} />
+<meta name="twitter:description" content={ogDescription} />
+<meta name="twitter:image" content={SITE.url ? new URL(props.placePage ? (props.placeImage ?? '/loboc-church-patrickroque01.jpg') : ATTRACTION.heroImage, SITE.url).href : ATTRACTION.heroImage} />
+<meta name="twitter:image:alt" content={props.placePage ? (props.placeImageAlt ?? "Loboc Church, Bohol") : t._meta.ogImageAlt} />
