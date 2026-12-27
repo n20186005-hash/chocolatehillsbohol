@@ -517,7 +517,7 @@ export const en = {
     eyebrow: 'Visitor Services',
     heading: 'Visitor Services & Facilities',
     intro:
-      'A type-by-type overview of what to expect at the complex and in Carmen town. This is an independent, non-commercial reference site: we describe categories of service, not individual businesses.',
+      'A type-by-type overview of what to expect at the complex and in Carmen town. This is an independent reference site: we describe categories of service, not individual businesses.',
     note: 'Facilities change with the seasons and during holidays; treat distances and prices as indicative only.',
     items: [
       {
@@ -784,7 +784,7 @@ export const en = {
       'Trampling or cutting vegetation to frame a photo — a single damaged patch can scar for seasons.',
     ],
     closingNote:
-      'This is an independent, non-commercial reference site. We do not sell tickets or tours and are not affiliated with the site operator or any government body.',
+      'This is an independent reference site. We do not sell tickets or tours and are not affiliated with the site operator or any government body.',
   },
 
   location: {

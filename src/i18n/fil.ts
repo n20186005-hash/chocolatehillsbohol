@@ -520,7 +520,7 @@ export const fil: TranslationShape = {
     eyebrow: 'Mga Serbisyo',
     heading: 'Mga Serbisyo at Pasilidad para sa Bisita',
     intro:
-      'Isang pangkalahatang-ideya ayon sa uri ng serbisyo sa loob ng complex at sa bayan ng Carmen. Isang independiyente at hindi pangkalakal na sanggunian ang site na ito: inilalarawan namin ang mga kategorya ng serbisyo, hindi ang mga partikular na negosyo.',
+      'Isang pangkalahatang-ideya ayon sa uri ng serbisyo sa loob ng complex at sa bayan ng Carmen. Isang independiyenteng sanggunian ang site na ito: inilalarawan namin ang mga kategorya ng serbisyo, hindi ang mga partikular na negosyo.',
     note: 'Nagbabago ang mga pasilidad ayon sa panahon at sa mga holiday; ituring na indikasyon lamang ang mga distansya at presyo.',
     items: [
       {
@@ -787,7 +787,7 @@ export const fil: TranslationShape = {
       'Pagtapak o pagputol ng halaman para lang sa magandang kuha — ang isang nasirang bahagi ay maaaring mag-iwan ng peklat nang maraming panahon.',
     ],
     closingNote:
-      'Isang independiyente at hindi pangkalakal na sanggunian ang site na ito. Hindi kami nagbebenta ng ticket o tour at hindi kami kaanib ng operator ng lugar o ng anumang ahensya ng pamahalaan.',
+      'Isang independiyenteng sanggunian ang site na ito. Hindi kami nagbebenta ng ticket o tour at hindi kami kaanib ng operator ng lugar o ng anumang ahensya ng pamahalaan.',
   },
 
   location: {

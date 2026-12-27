@@ -6,7 +6,7 @@
  *  - Navigations (HTML): network-first, fall back to cached shell when offline.
  *  - Never cache the Cloudflare worker-rendered dynamic responses for other methods.
  */
-const VERSION = 'v1';
+const VERSION = 'v1-verify';
 const SHELL_CACHE = `ch-shell-${VERSION}`;
 const ASSET_CACHE = `ch-assets-${VERSION}`;
 
